@@ -1,0 +1,149 @@
+{:en
+ {:container
+  {:search
+   {:placeholder "Search room..."
+    :placeholder-all "Search all rooms..."
+    :scope-room "This Room"
+    :scope-all "All Rooms"}
+   :threads
+   {:empty-hint "Start a thread from any message in this room to keep side conversations organized."}
+   :call
+   {:bridging-context "Bridging room context..."}
+   :timeline
+   {:no-room "Select a room to start chatting."}
+   :header
+   {:room-chat "Room Chat"}}
+
+  :creation
+  {:room
+   {:modal-title "Create Room"
+    :name-label "Room Name"
+    :type-label "Room Type"
+    :type-voice "Voice Chat"
+    :visibility-label "Directory Visibility"
+    :history-label "History Visibility"
+    :encryption-label "Enable End-to-End Encryption"}
+   :space
+   {:modal-title "Create Space"
+    :name-label "Space Name"
+    :topic-label "Topic"
+    :visibility-label "Directory Visibility"
+    :history-label "History Visibility"
+    :encryption-label "Enable End-to-End Encryption"}}
+
+  :composer
+  {:emotes
+   {:no-emotes "No emotes found for this space."}}
+
+  :invites
+  {:empty-rooms "No spaces or rooms found."
+   :add-by-alias-rooms "Add room or space by ID / Alias"
+   :space "Space"
+   :room "Room"
+   :placeholder-users "Search or enter Matrix ID..."
+   :placeholder-rooms "Search for a Space or Room..."}
+
+  :navigation
+  {:actions
+   {:create-room "Create Room"
+    :create-space "Create Space"
+    :duplicate-room "Duplicate Room"
+    :delete-space "Delete Space"
+    :delete-room "Delete Room"
+    :leave-space "Leave Space"
+    :leave-room "Leave Room"
+    :join-space "Join Space"
+    :join-room "Join Room"
+    :knock-room "Knock Room"
+    :invite-here "Invite to Room"
+    :invite-to "Add Room to Space"}
+   :room-list
+   {:room-settings "Room Settings"
+    :empty-states {:no-rooms "No rooms here..."}}
+   :spaces
+   {:bar {:create-group "Create New Space Group..."
+          :edit-group "Edit Space Group..."
+          :ungroup "Ungroup Spaces"
+          :modal-create-title "Create Space Group"
+          :modal-edit-title "Edit Space Group"
+          :group-name-label "Group Name"
+          :group-spaces-label "Included Spaces"
+          :no-spaces "No spaces available."
+          :create "Create Group"}}}
+
+  :quick-switcher
+  {:placeholder "Jump to a room..."
+   :empty "No rooms found."}
+
+  :settings
+  {:accounts
+   {:description "Switch between your active Matrix sessions or add a new one."}
+   :advanced
+   {:search-status-active "%1 messages indexed • %2/%3 rooms scanned"}
+   :emotes
+   {:target-server "Space"
+    :no-servers "Join or create a space to manage custom space emojis."}}
+
+  :room-settings
+  {:space-title "Space Settings"
+   :room-title "Room Settings"
+   :overview-space-desc "Configure this space's name, topic, and icon."
+   :overview-room-desc "Configure this room's name, topic, and avatar."
+   :roles-desc "Define named power-level role badges for this room or space."
+   :permissions-desc "Configure join rules, history visibility, and power-level thresholds."
+   :roles
+   {:lead "Define named role badges and numeric power levels for this room or space."
+    :power-level-label "Numeric Power Level"
+    :unlocked-heading "Capabilities at This Power Level"
+    :configure-thresholds "Edit Thresholds →"}
+   :perms
+   {:lead "Configure who can join, history visibility, and power-level thresholds."
+    :access-heading "Access & Visibility"
+    :join-rule-label "Who Can Join"
+    :thresholds-heading "Action Power-Level Thresholds"
+    :power-prefix "PL %1"}
+   :matrix
+   {:preset-member "Member (0)"
+    :preset-vip "VIP (25)"
+    :preset-mod "Mod (50)"
+    :preset-coadmin "Co-Admin (75)"
+    :preset-admin "Admin (100)"
+    :jr-invite "Invite Only"
+    :jr-invite-desc "Only invited users can join."
+    :jr-public "Public"
+    :jr-public-desc "Anyone can find and join."
+    :jr-knock "Ask to Join (Knock)"
+    :jr-knock-desc "Anyone can request an invite."
+    :jr-restricted "Space Members"
+    :jr-restricted-desc "Members of the parent Space can join without an invite."
+    :history-label "Message History Visibility"
+    :hv-shared "Members (Shared)"
+    :hv-shared-desc "Messages visible to members from when they were sent."
+    :hv-invited "Since Invited"
+    :hv-invited-desc "Messages visible from the moment a user is invited."
+    :hv-joined "Since Joined"
+    :hv-joined-desc "Messages visible only after a user joins."
+    :hv-world "World Readable"
+    :hv-world-desc "Anyone can preview history without joining."
+    :send-messages "Send Messages"
+    :events-default-desc "Minimum power level required to send timeline messages."
+    :mention-room "Mention @room"
+    :room-notify-desc "Minimum power level required to notify the entire room."
+    :invite-users "Invite Users"
+    :invite-desc "Minimum power level required to invite new users."
+    :kick-members "Kick Members"
+    :kick-desc "Minimum power level required to remove users from the room."
+    :ban-members "Ban Members"
+    :ban-desc "Minimum power level required to ban users from the room."
+    :redact-messages "Delete Others' Messages"
+    :redact-desc "Minimum power level required to redact messages sent by others."
+    :room-meta "Edit Name, Topic, & Avatar"
+    :room-meta-desc "Minimum power level required to modify room identity state."
+    :manage-emotes "Manage Custom Emojis"
+    :manage-emotes-desc "Minimum power level required to edit room or space emoji packs."
+    :manage-space "Manage Space Rooms"
+    :manage-space-desc "Minimum power level required to link or unlink rooms in a Space."
+    :state-default "Modify Other Room State"
+    :state-default-desc "Default power level required to send state events."
+    :manage-roles "Manage Roles & Power Levels"
+    :manage-roles-desc "Minimum power level required to alter role tags and power levels."}}}}
