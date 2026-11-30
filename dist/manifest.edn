@@ -29,9 +29,9 @@
  :engine-config
  {:login
   {:fields
-   [{:id :homeserver :label "Homeserver" :type :text :default "https://matrix.org"}
-    {:id :username   :label "Username" :type :text}
-    {:id :password   :label "Password" :type :password}
+   [{:id :homeserver :label "Homeserver" :type :text :default "https://matrix.org" :autocomplete "url" :input-mode "url"}
+    {:id :username   :label "Username" :type :text :autocomplete "username"}
+    {:id :password   :label "Password" :type :password :autocomplete "current-password"}
     {:id :qr-login   :label "Log in with QR Code" :type :action :action-id :qr-login :platforms [:desktop]}
     ;; Action is intended to inform the UI what method to trigger in the engine
     ;; So, great for complex flows
