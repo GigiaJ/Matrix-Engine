@@ -7,7 +7,20 @@
  :deps-sym paradise/matrix-engine
  :config-key "matrix"
  :path "/engine-matrix.js"
+ :native {:linux-x86_64   {:path "./engine-matrix-linux-x86_64.so"
+                           :libs ["./libmatrix_sdk_ffi.so"]}
+          :windows-x86_64 {:path "./engine-matrix-windows-x86_64.dll"
+                           :libs ["./matrix_sdk_ffi.dll"]}}
  :i18n "./i18n-matrix.edn"
+ :plugins [{:id               :matrix-core-settings
+            :manifest         "./plugins/matrix-core-settings/manifest.edn"
+            :default-enabled? true}
+           {:id               :matrix-sable-extras
+            :manifest         "./plugins/matrix-sable-extras/manifest.edn"
+            :default-enabled? false}
+           {:id               :per-message-profiles
+            :manifest         "./plugins/per-message-profiles/manifest.edn"
+            :default-enabled? false}]
  :shadow-module {:entries [paradise.engine.matrix.core]
                  :web-worker true
                  :depends-on #{:engine}
@@ -15,7 +28,7 @@
 
  ;; For dev, these files need to be readily available without needing Vite
  ;; Probably move these out of this entirely and instead use the build.clj
- :copy-files [{:from "node_modules/ffi-bindings/src/generated-compat/wasm-bindgen/index_bg.wasm"
+ :copy-files [{:from "wasm/index_bg.wasm"
                :to "index_bg.wasm"}
               ;; might find a better handling for these, but this'll do for now
               {:from "dist/push-matrix.js"
@@ -44,6 +57,7 @@
   {:notification-script "./push-matrix.js"}
   ;; maybe suffix these with the protocol name
   :calling
-  {:driver-script "./call-driver.js"
+  {:driver-script  "./call-driver.js"
    :encoder-script "./call-encoder.js"
-   }}}
+   :native-driver  :livekit
+   :native-e2ee    :matrix-rtc}}}

@@ -1,4 +1,152 @@
+var __defProp = Object.defineProperty;
+var __export = (target, all) => {
+  for (var name in all)
+    __defProp(target, name, { get: all[name], enumerable: true });
+};
+
 // node_modules/.pnpm/livekit-client@2.23.0_@types+dom-mediacapture-record@1.0.22/node_modules/livekit-client/dist/livekit-client.esm.mjs
+var livekit_client_esm_exports = {};
+__export(livekit_client_esm_exports, {
+  AudioPresets: () => AudioPresets,
+  BackupCodecPolicy: () => BackupCodecPolicy,
+  BaseKeyProvider: () => BaseKeyProvider,
+  CLIENT_PROTOCOL_DATA_STREAM_RPC: () => CLIENT_PROTOCOL_DATA_STREAM_RPC,
+  CLIENT_PROTOCOL_DATA_STREAM_V2: () => CLIENT_PROTOCOL_DATA_STREAM_V2,
+  CLIENT_PROTOCOL_DEFAULT: () => CLIENT_PROTOCOL_DEFAULT,
+  CheckStatus: () => CheckStatus,
+  Checker: () => Checker,
+  ConnectionCheck: () => ConnectionCheck,
+  ConnectionError: () => ConnectionError,
+  ConnectionErrorReason: () => ConnectionErrorReason,
+  ConnectionQuality: () => ConnectionQuality,
+  ConnectionState: () => ConnectionState,
+  CriticalTimers: () => CriticalTimers,
+  CryptorError: () => CryptorError,
+  CryptorErrorReason: () => CryptorErrorReason,
+  CryptorEvent: () => CryptorEvent,
+  DataPacket_Kind: () => DataPacket_Kind,
+  DataStreamError: () => DataStreamError,
+  DataStreamErrorReason: () => DataStreamErrorReason,
+  DataTrackPacket: () => DataTrackPacket,
+  DefaultReconnectPolicy: () => DefaultReconnectPolicy,
+  DeviceUnsupportedError: () => DeviceUnsupportedError,
+  DisconnectReason: () => DisconnectReason,
+  EncryptionEvent: () => EncryptionEvent,
+  Encryption_Type: () => Encryption_Type,
+  EngineEvent: () => EngineEvent,
+  ExternalE2EEKeyProvider: () => ExternalE2EEKeyProvider,
+  FrameMetadataManager: () => FrameMetadataManager,
+  KeyHandlerEvent: () => KeyHandlerEvent,
+  KeyProviderEvent: () => KeyProviderEvent,
+  LivekitError: () => LivekitError,
+  LivekitReasonedError: () => LivekitReasonedError,
+  LocalAudioTrack: () => LocalAudioTrack,
+  LocalDataTrack: () => LocalDataTrack,
+  LocalParticipant: () => LocalParticipant,
+  LocalTrack: () => LocalTrack,
+  LocalTrackPublication: () => LocalTrackPublication,
+  LocalTrackRecorder: () => LocalTrackRecorder,
+  LocalVideoTrack: () => LocalVideoTrack,
+  LogLevel: () => LogLevel,
+  LoggerNames: () => LoggerNames,
+  MediaDeviceFailure: () => MediaDeviceFailure,
+  Mutex: () => _,
+  NegotiationError: () => NegotiationError,
+  PacketTrailerManager: () => PacketTrailerManager,
+  Participant: () => Participant,
+  ParticipantEvent: () => ParticipantEvent,
+  ParticipantKind: () => ParticipantInfo_Kind,
+  PublishDataError: () => PublishDataError,
+  PublishTrackError: () => PublishTrackError,
+  RemoteAudioTrack: () => RemoteAudioTrack,
+  RemoteDataTrack: () => RemoteDataTrack,
+  RemoteParticipant: () => RemoteParticipant,
+  RemoteTrack: () => RemoteTrack,
+  RemoteTrackPublication: () => RemoteTrackPublication,
+  RemoteVideoTrack: () => RemoteVideoTrack,
+  Room: () => Room,
+  RoomEvent: () => RoomEvent,
+  RpcError: () => RpcError,
+  ScreenSharePresets: () => ScreenSharePresets,
+  SignalReconnectError: () => SignalReconnectError,
+  SignalRequestError: () => SignalRequestError,
+  SimulatedError: () => SimulatedError,
+  SubscriptionError: () => SubscriptionError,
+  TokenSource: () => TokenSource,
+  TokenSourceConfigurable: () => TokenSourceConfigurable,
+  TokenSourceFixed: () => TokenSourceFixed,
+  Track: () => Track,
+  TrackEvent: () => TrackEvent,
+  TrackInvalidError: () => TrackInvalidError,
+  TrackPublication: () => TrackPublication,
+  TrackType: () => TrackType,
+  UnexpectedConnectionState: () => UnexpectedConnectionState,
+  UnsupportedServer: () => UnsupportedServer,
+  VideoPreset: () => VideoPreset,
+  VideoPresets: () => VideoPresets,
+  VideoPresets43: () => VideoPresets43,
+  VideoQuality: () => VideoQuality,
+  areTokenSourceFetchOptionsEqual: () => areTokenSourceFetchOptionsEqual,
+  asEncryptablePacket: () => asEncryptablePacket,
+  attachToElement: () => attachToElement,
+  attributes: () => attributeTypings,
+  audioCodecs: () => audioCodecs,
+  canFailOverToAnotherRegion: () => canFailOverToAnotherRegion,
+  clientProtocol: () => clientProtocol,
+  compareVersions: () => compareVersions,
+  createAudioAnalyser: () => createAudioAnalyser,
+  createE2EEKey: () => createE2EEKey,
+  createKeyMaterialFromBuffer: () => createKeyMaterialFromBuffer,
+  createKeyMaterialFromString: () => createKeyMaterialFromString,
+  createLocalAudioTrack: () => createLocalAudioTrack,
+  createLocalScreenTracks: () => createLocalScreenTracks,
+  createLocalTracks: () => createLocalTracks,
+  createLocalVideoTrack: () => createLocalVideoTrack,
+  decodeTokenPayload: () => decodeTokenPayload,
+  deriveKeys: () => deriveKeys,
+  detachTrack: () => detachTrack,
+  facingModeFromDeviceLabel: () => facingModeFromDeviceLabel,
+  facingModeFromLocalTrack: () => facingModeFromLocalTrack,
+  getBrowser: () => getBrowser,
+  getEmptyAudioStreamTrack: () => getEmptyAudioStreamTrack,
+  getEmptyVideoStreamTrack: () => getEmptyVideoStreamTrack,
+  getLogger: () => getLogger,
+  importKey: () => importKey,
+  isAudioCodec: () => isAudioCodec,
+  isAudioTrack: () => isAudioTrack,
+  isBackupCodec: () => isBackupCodec,
+  isBackupVideoCodec: () => isBackupVideoCodec,
+  isBrowserSupported: () => isBrowserSupported,
+  isE2EESupported: () => isE2EESupported,
+  isInsertableStreamSupported: () => isInsertableStreamSupported,
+  isLocalParticipant: () => isLocalParticipant,
+  isLocalTrack: () => isLocalTrack,
+  isRemoteParticipant: () => isRemoteParticipant,
+  isRemoteTrack: () => isRemoteTrack,
+  isSVCCodec: () => isSVCCodec,
+  isScriptTransformSupported: () => isScriptTransformSupported,
+  isSerializer: () => isSerializer,
+  isVideoCodec: () => isVideoCodec,
+  isVideoFrame: () => isVideoFrame,
+  isVideoTrack: () => isVideoTrack,
+  needsRbspUnescaping: () => needsRbspUnescaping,
+  parseRbsp: () => parseRbsp,
+  protocolVersion: () => protocolVersion,
+  ratchet: () => ratchet,
+  releaseEmptyAudioStreamTrack: () => releaseEmptyAudioStreamTrack,
+  serializers: () => serializers,
+  setLogExtension: () => setLogExtension,
+  setLogLevel: () => setLogLevel,
+  supportsAV1: () => supportsAV1,
+  supportsAdaptiveStream: () => supportsAdaptiveStream,
+  supportsAudioOutputSelection: () => supportsAudioOutputSelection,
+  supportsDynacast: () => supportsDynacast,
+  supportsH265: () => supportsH265,
+  supportsVP9: () => supportsVP9,
+  version: () => version,
+  videoCodecs: () => videoCodecs,
+  writeRbsp: () => writeRbsp
+});
 function _mergeNamespaces(n, m) {
   m.forEach(function(e2) {
     e2 && typeof e2 !== "string" && !Array.isArray(e2) && Object.keys(e2).forEach(function(k) {
@@ -155,13 +303,13 @@ var Message = class {
    * Parse a message from a JSON string.
    */
   fromJsonString(jsonString, options) {
-    let json;
+    let json2;
     try {
-      json = JSON.parse(jsonString);
+      json2 = JSON.parse(jsonString);
     } catch (e2) {
       throw new Error("cannot decode ".concat(this.getType().typeName, " from JSON: ").concat(e2 instanceof Error ? e2.message : String(e2)));
     }
-    return this.fromJson(json, options);
+    return this.fromJson(json2, options);
   }
   /**
    * Serialize the message to binary data.
@@ -176,8 +324,8 @@ var Message = class {
    * passed to JSON.stringify().
    */
   toJson(options) {
-    const type = this.getType(), json = type.runtime.json, opt = json.makeWriteOptions(options);
-    return json.writeMessage(this, opt);
+    const type = this.getType(), json2 = type.runtime.json, opt = json2.makeWriteOptions(options);
+    return json2.writeMessage(this, opt);
   }
   /**
    * Serialize the message to a JSON string.
@@ -306,13 +454,13 @@ function int64FromString(dec) {
   if (minus) {
     dec = dec.slice(1);
   }
-  const base = 1e6;
+  const base2 = 1e6;
   let lowBits = 0;
   let highBits = 0;
   function add1e6digit(begin, end) {
     const digit1e6 = Number(dec.slice(begin, end));
-    highBits *= base;
-    lowBits = lowBits * base + digit1e6;
+    highBits *= base2;
+    lowBits = lowBits * base2 + digit1e6;
     if (lowBits >= TWO_PWR_32_DBL) {
       highBits = highBits + (lowBits / TWO_PWR_32_DBL | 0);
       lowBits = lowBits % TWO_PWR_32_DBL;
@@ -346,14 +494,14 @@ function uInt64ToString(lo, hi) {
   let digitA = low + mid * 6777216 + high * 6710656;
   let digitB = mid + high * 8147497;
   let digitC = high * 2;
-  const base = 1e7;
-  if (digitA >= base) {
-    digitB += Math.floor(digitA / base);
-    digitA %= base;
+  const base2 = 1e7;
+  if (digitA >= base2) {
+    digitB += Math.floor(digitA / base2);
+    digitA %= base2;
   }
-  if (digitB >= base) {
-    digitC += Math.floor(digitB / base);
-    digitB %= base;
+  if (digitB >= base2) {
+    digitC += Math.floor(digitB / base2);
+    digitB %= base2;
   }
   return digitC.toString() + decimalFrom1e7WithLeadingZeros(digitB) + decimalFrom1e7WithLeadingZeros(digitA);
 }
@@ -1435,14 +1583,14 @@ function makeJsonFormat() {
   return {
     makeReadOptions: makeReadOptions$1,
     makeWriteOptions: makeWriteOptions$1,
-    readMessage(type, json, options, message) {
-      if (json == null || Array.isArray(json) || typeof json != "object") {
-        throw new Error("cannot decode message ".concat(type.typeName, " from JSON: ").concat(debugJsonValue(json)));
+    readMessage(type, json2, options, message) {
+      if (json2 == null || Array.isArray(json2) || typeof json2 != "object") {
+        throw new Error("cannot decode message ".concat(type.typeName, " from JSON: ").concat(debugJsonValue(json2)));
       }
       message = message !== null && message !== void 0 ? message : new type();
       const oneofSeen = /* @__PURE__ */ new Map();
       const registry = options.typeRegistry;
-      for (const _ref of Object.entries(json)) {
+      for (const _ref of Object.entries(json2)) {
         var _ref2 = _slicedToArray(_ref, 2);
         const jsonKey = _ref2[0];
         const jsonValue = _ref2[1];
@@ -1479,7 +1627,7 @@ function makeJsonFormat() {
     },
     writeMessage(message, options) {
       const type = message.getType();
-      const json = {};
+      const json2 = {};
       let field;
       try {
         for (field of type.fields.byNumber()) {
@@ -1497,7 +1645,7 @@ function makeJsonFormat() {
           const value = field.oneof ? message[field.oneof.localName].value : message[field.localName];
           const jsonValue = writeField$1(field, value, options);
           if (jsonValue !== void 0) {
-            json[options.useProtoFieldName ? field.name : field.jsonName] = jsonValue;
+            json2[options.useProtoFieldName ? field.name : field.jsonName] = jsonValue;
           }
         }
         const registry = options.typeRegistry;
@@ -1508,7 +1656,7 @@ function makeJsonFormat() {
               const value = getExtension(message, ext, options);
               const jsonValue = writeField$1(ext.field, value, options);
               if (jsonValue !== void 0) {
-                json[ext.field.jsonName] = jsonValue;
+                json2[ext.field.jsonName] = jsonValue;
               }
             }
           }
@@ -1518,10 +1666,10 @@ function makeJsonFormat() {
         const r = e2 instanceof Error ? e2.message : String(e2);
         throw new Error(m + (r.length > 0 ? ": ".concat(r) : ""));
       }
-      return json;
+      return json2;
     },
-    readScalar(type, json, longType) {
-      return readScalar$1(type, json, longType !== null && longType !== void 0 ? longType : LongType.BIGINT, true);
+    readScalar(type, json2, longType) {
+      return readScalar$1(type, json2, longType !== null && longType !== void 0 ? longType : LongType.BIGINT, true);
     },
     writeScalar(type, value, emitDefaultValues) {
       if (value === void 0) {
@@ -1535,17 +1683,17 @@ function makeJsonFormat() {
     debug: debugJsonValue
   };
 }
-function debugJsonValue(json) {
-  if (json === null) {
+function debugJsonValue(json2) {
+  if (json2 === null) {
     return "null";
   }
-  switch (typeof json) {
+  switch (typeof json2) {
     case "object":
-      return Array.isArray(json) ? "array" : "object";
+      return Array.isArray(json2) ? "array" : "object";
     case "string":
-      return json.length > 100 ? "string" : '"'.concat(json.split('"').join('\\"'), '"');
+      return json2.length > 100 ? "string" : '"'.concat(json2.split('"').join('\\"'), '"');
     default:
-      return String(json);
+      return String(json2);
   }
 }
 function readField$1(target, jsonValue, field, options, parentType) {
@@ -1692,21 +1840,21 @@ function readField$1(target, jsonValue, field, options, parentType) {
     }
   }
 }
-function readMapKey(type, json) {
+function readMapKey(type, json2) {
   if (type === ScalarType.BOOL) {
-    switch (json) {
+    switch (json2) {
       case "true":
-        json = true;
+        json2 = true;
         break;
       case "false":
-        json = false;
+        json2 = false;
         break;
     }
   }
-  return readScalar$1(type, json, LongType.BIGINT, true).toString();
+  return readScalar$1(type, json2, LongType.BIGINT, true).toString();
 }
-function readScalar$1(type, json, longType, nullAsZeroValue) {
-  if (json === null) {
+function readScalar$1(type, json2, longType, nullAsZeroValue) {
+  if (json2 === null) {
     if (nullAsZeroValue) {
       return scalarZeroValue(type, longType);
     }
@@ -1717,19 +1865,19 @@ function readScalar$1(type, json, longType, nullAsZeroValue) {
     // Either numbers or strings are accepted. Exponent notation is also accepted.
     case ScalarType.DOUBLE:
     case ScalarType.FLOAT:
-      if (json === "NaN") return Number.NaN;
-      if (json === "Infinity") return Number.POSITIVE_INFINITY;
-      if (json === "-Infinity") return Number.NEGATIVE_INFINITY;
-      if (json === "") {
+      if (json2 === "NaN") return Number.NaN;
+      if (json2 === "Infinity") return Number.POSITIVE_INFINITY;
+      if (json2 === "-Infinity") return Number.NEGATIVE_INFINITY;
+      if (json2 === "") {
         break;
       }
-      if (typeof json == "string" && json.trim().length !== json.length) {
+      if (typeof json2 == "string" && json2.trim().length !== json2.length) {
         break;
       }
-      if (typeof json != "string" && typeof json != "number") {
+      if (typeof json2 != "string" && typeof json2 != "number") {
         break;
       }
-      const float = Number(json);
+      const float = Number(json2);
       if (Number.isNaN(float)) {
         break;
       }
@@ -1745,9 +1893,9 @@ function readScalar$1(type, json, longType, nullAsZeroValue) {
     case ScalarType.SINT32:
     case ScalarType.UINT32:
       let int32;
-      if (typeof json == "number") int32 = json;
-      else if (typeof json == "string" && json.length > 0) {
-        if (json.trim().length === json.length) int32 = Number(json);
+      if (typeof json2 == "number") int32 = json2;
+      else if (typeof json2 == "string" && json2.length > 0) {
+        if (json2.trim().length === json2.length) int32 = Number(json2);
       }
       if (int32 === void 0) break;
       if (type == ScalarType.UINT32 || type == ScalarType.FIXED32) assertUInt32(int32);
@@ -1757,53 +1905,53 @@ function readScalar$1(type, json, longType, nullAsZeroValue) {
     case ScalarType.INT64:
     case ScalarType.SFIXED64:
     case ScalarType.SINT64:
-      if (typeof json != "number" && typeof json != "string") break;
-      const long = protoInt64.parse(json);
+      if (typeof json2 != "number" && typeof json2 != "string") break;
+      const long = protoInt64.parse(json2);
       return longType ? long.toString() : long;
     case ScalarType.FIXED64:
     case ScalarType.UINT64:
-      if (typeof json != "number" && typeof json != "string") break;
-      const uLong = protoInt64.uParse(json);
+      if (typeof json2 != "number" && typeof json2 != "string") break;
+      const uLong = protoInt64.uParse(json2);
       return longType ? uLong.toString() : uLong;
     // bool:
     case ScalarType.BOOL:
-      if (typeof json !== "boolean") break;
-      return json;
+      if (typeof json2 !== "boolean") break;
+      return json2;
     // string:
     case ScalarType.STRING:
-      if (typeof json !== "string") {
+      if (typeof json2 !== "string") {
         break;
       }
       try {
-        encodeURIComponent(json);
+        encodeURIComponent(json2);
       } catch (e2) {
         throw new Error("invalid UTF8");
       }
-      return json;
+      return json2;
     // bytes: JSON value will be the data encoded as a string using standard base64 encoding with paddings.
     // Either standard or URL-safe base64 encoding with/without paddings are accepted.
     case ScalarType.BYTES:
-      if (json === "") return new Uint8Array(0);
-      if (typeof json !== "string") break;
-      return protoBase64.dec(json);
+      if (json2 === "") return new Uint8Array(0);
+      if (typeof json2 !== "string") break;
+      return protoBase64.dec(json2);
   }
   throw new Error();
 }
-function readEnum(type, json, ignoreUnknownFields, nullAsZeroValue) {
-  if (json === null) {
+function readEnum(type, json2, ignoreUnknownFields, nullAsZeroValue) {
+  if (json2 === null) {
     if (type.typeName == "google.protobuf.NullValue") {
       return 0;
     }
     return nullAsZeroValue ? type.values[0].no : tokenNull;
   }
-  switch (typeof json) {
+  switch (typeof json2) {
     case "number":
-      if (Number.isInteger(json)) {
-        return json;
+      if (Number.isInteger(json2)) {
+        return json2;
       }
       break;
     case "string":
-      const value = type.findName(json);
+      const value = type.findName(json2);
       if (value !== void 0) {
         return value.no;
       }
@@ -1812,7 +1960,7 @@ function readEnum(type, json, ignoreUnknownFields, nullAsZeroValue) {
       }
       break;
   }
-  throw new Error("cannot decode enum ".concat(type.typeName, " from JSON: ").concat(debugJsonValue(json)));
+  throw new Error("cannot decode enum ".concat(type.typeName, " from JSON: ").concat(debugJsonValue(json2)));
 }
 function canEmitFieldDefaultValue(field) {
   if (field.repeated || field.kind == "map") {
@@ -2784,11 +2932,11 @@ var Timestamp = class _Timestamp extends Message {
     this.nanos = 0;
     proto3.util.initPartial(data, this);
   }
-  fromJson(json, options) {
-    if (typeof json !== "string") {
-      throw new Error("cannot decode google.protobuf.Timestamp from JSON: ".concat(proto3.json.debug(json)));
+  fromJson(json2, options) {
+    if (typeof json2 !== "string") {
+      throw new Error("cannot decode google.protobuf.Timestamp from JSON: ".concat(proto3.json.debug(json2)));
     }
-    const matches = json.match(/^([0-9]{4})-([0-9]{2})-([0-9]{2})T([0-9]{2}):([0-9]{2}):([0-9]{2})(?:Z|\.([0-9]{3,9})Z|([+-][0-9][0-9]:[0-9][0-9]))$/);
+    const matches = json2.match(/^([0-9]{4})-([0-9]{2})-([0-9]{2})T([0-9]{2}):([0-9]{2}):([0-9]{2})(?:Z|\.([0-9]{3,9})Z|([+-][0-9][0-9]:[0-9][0-9]))$/);
     if (!matches) {
       throw new Error("cannot decode google.protobuf.Timestamp from JSON: invalid RFC 3339 string");
     }
@@ -3000,6 +3148,42 @@ var EventMetric = /* @__PURE__ */ proto3.makeMessageType("livekit.EventMetric", 
   kind: "scalar",
   T: 13
   /* ScalarType.UINT32 */
+}]);
+var AudioCodec = /* @__PURE__ */ proto3.makeEnum("livekit.AudioCodec", [{
+  no: 0,
+  name: "DEFAULT_AC"
+}, {
+  no: 1,
+  name: "OPUS"
+}, {
+  no: 2,
+  name: "AAC"
+}, {
+  no: 3,
+  name: "AC_MP3"
+}]);
+var VideoCodec = /* @__PURE__ */ proto3.makeEnum("livekit.VideoCodec", [{
+  no: 0,
+  name: "DEFAULT_VC"
+}, {
+  no: 1,
+  name: "H264_BASELINE"
+}, {
+  no: 2,
+  name: "H264_MAIN"
+}, {
+  no: 3,
+  name: "H264_HIGH"
+}, {
+  no: 4,
+  name: "VP8"
+}]);
+var ImageCodec = /* @__PURE__ */ proto3.makeEnum("livekit.ImageCodec", [{
+  no: 0,
+  name: "IC_DEFAULT"
+}, {
+  no: 1,
+  name: "IC_JPEG"
 }]);
 var BackupCodecPolicy$1 = /* @__PURE__ */ proto3.makeEnum("livekit.BackupCodecPolicy", [{
   no: 0,
@@ -4827,6 +5011,37 @@ var DataStream_Trailer = /* @__PURE__ */ proto3.makeMessageType("livekit.DataStr
 }], {
   localName: "DataStream_Trailer"
 });
+var FilterParams = /* @__PURE__ */ proto3.makeMessageType("livekit.FilterParams", () => [{
+  no: 1,
+  name: "include_events",
+  kind: "scalar",
+  T: 9,
+  repeated: true
+}, {
+  no: 2,
+  name: "exclude_events",
+  kind: "scalar",
+  T: 9,
+  repeated: true
+}]);
+var WebhookConfig = /* @__PURE__ */ proto3.makeMessageType("livekit.WebhookConfig", () => [{
+  no: 1,
+  name: "url",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "signing_key",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "filter_params",
+  kind: "message",
+  T: FilterParams
+}]);
 var SubscribedAudioCodec = /* @__PURE__ */ proto3.makeMessageType("livekit.SubscribedAudioCodec", () => [{
   no: 1,
   name: "codec",
@@ -4839,6 +5054,803 @@ var SubscribedAudioCodec = /* @__PURE__ */ proto3.makeMessageType("livekit.Subsc
   kind: "scalar",
   T: 8
   /* ScalarType.BOOL */
+}]);
+var JobRestartPolicy = /* @__PURE__ */ proto3.makeEnum("livekit.JobRestartPolicy", [{
+  no: 0,
+  name: "JRP_ON_FAILURE"
+}, {
+  no: 1,
+  name: "JRP_NEVER"
+}]);
+var RoomAgentDispatch = /* @__PURE__ */ proto3.makeMessageType("livekit.RoomAgentDispatch", () => [{
+  no: 1,
+  name: "agent_name",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "metadata",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "restart_policy",
+  kind: "enum",
+  T: proto3.getEnumType(JobRestartPolicy)
+}, {
+  no: 4,
+  name: "deployment",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 5,
+  name: "attributes",
+  kind: "map",
+  K: 9,
+  V: {
+    kind: "scalar",
+    T: 9
+    /* ScalarType.STRING */
+  }
+}]);
+var EncodingOptionsPreset = /* @__PURE__ */ proto3.makeEnum("livekit.EncodingOptionsPreset", [{
+  no: 0,
+  name: "H264_720P_30"
+}, {
+  no: 1,
+  name: "H264_720P_60"
+}, {
+  no: 2,
+  name: "H264_1080P_30"
+}, {
+  no: 3,
+  name: "H264_1080P_60"
+}, {
+  no: 4,
+  name: "PORTRAIT_H264_720P_30"
+}, {
+  no: 5,
+  name: "PORTRAIT_H264_720P_60"
+}, {
+  no: 6,
+  name: "PORTRAIT_H264_1080P_30"
+}, {
+  no: 7,
+  name: "PORTRAIT_H264_1080P_60"
+}, {
+  no: 8,
+  name: "PASSTHROUGH"
+}]);
+var EncodedFileType = /* @__PURE__ */ proto3.makeEnum("livekit.EncodedFileType", [{
+  no: 0,
+  name: "DEFAULT_FILETYPE"
+}, {
+  no: 1,
+  name: "MP4"
+}, {
+  no: 2,
+  name: "OGG"
+}, {
+  no: 3,
+  name: "MP3"
+}]);
+var StreamProtocol = /* @__PURE__ */ proto3.makeEnum("livekit.StreamProtocol", [{
+  no: 0,
+  name: "DEFAULT_PROTOCOL"
+}, {
+  no: 1,
+  name: "RTMP"
+}, {
+  no: 2,
+  name: "SRT"
+}, {
+  no: 3,
+  name: "WEBSOCKET"
+}]);
+var SegmentedFileProtocol = /* @__PURE__ */ proto3.makeEnum("livekit.SegmentedFileProtocol", [{
+  no: 0,
+  name: "DEFAULT_SEGMENTED_FILE_PROTOCOL"
+}, {
+  no: 1,
+  name: "HLS_PROTOCOL"
+}]);
+var SegmentedFileSuffix = /* @__PURE__ */ proto3.makeEnum("livekit.SegmentedFileSuffix", [{
+  no: 0,
+  name: "INDEX"
+}, {
+  no: 1,
+  name: "TIMESTAMP"
+}]);
+var ImageFileSuffix = /* @__PURE__ */ proto3.makeEnum("livekit.ImageFileSuffix", [{
+  no: 0,
+  name: "IMAGE_SUFFIX_INDEX"
+}, {
+  no: 1,
+  name: "IMAGE_SUFFIX_TIMESTAMP"
+}, {
+  no: 2,
+  name: "IMAGE_SUFFIX_NONE_OVERWRITE"
+}]);
+var AudioMixing = /* @__PURE__ */ proto3.makeEnum("livekit.AudioMixing", [{
+  no: 0,
+  name: "DEFAULT_MIXING"
+}, {
+  no: 1,
+  name: "DUAL_CHANNEL_AGENT"
+}, {
+  no: 2,
+  name: "DUAL_CHANNEL_ALTERNATE"
+}]);
+var EncodingOptions = /* @__PURE__ */ proto3.makeMessageType("livekit.EncodingOptions", () => [{
+  no: 1,
+  name: "width",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 2,
+  name: "height",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 3,
+  name: "depth",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 4,
+  name: "framerate",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 5,
+  name: "audio_codec",
+  kind: "enum",
+  T: proto3.getEnumType(AudioCodec)
+}, {
+  no: 6,
+  name: "audio_bitrate",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 7,
+  name: "audio_frequency",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 8,
+  name: "video_codec",
+  kind: "enum",
+  T: proto3.getEnumType(VideoCodec)
+}, {
+  no: 9,
+  name: "video_bitrate",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 10,
+  name: "key_frame_interval",
+  kind: "scalar",
+  T: 1
+  /* ScalarType.DOUBLE */
+}, {
+  no: 11,
+  name: "audio_quality",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 12,
+  name: "video_quality",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}]);
+var StreamOutput = /* @__PURE__ */ proto3.makeMessageType("livekit.StreamOutput", () => [{
+  no: 1,
+  name: "protocol",
+  kind: "enum",
+  T: proto3.getEnumType(StreamProtocol)
+}, {
+  no: 2,
+  name: "urls",
+  kind: "scalar",
+  T: 9,
+  repeated: true
+}]);
+var SegmentedFileOutput = /* @__PURE__ */ proto3.makeMessageType("livekit.SegmentedFileOutput", () => [{
+  no: 1,
+  name: "protocol",
+  kind: "enum",
+  T: proto3.getEnumType(SegmentedFileProtocol)
+}, {
+  no: 2,
+  name: "filename_prefix",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "playlist_name",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 11,
+  name: "live_playlist_name",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 4,
+  name: "segment_duration",
+  kind: "scalar",
+  T: 13
+  /* ScalarType.UINT32 */
+}, {
+  no: 10,
+  name: "filename_suffix",
+  kind: "enum",
+  T: proto3.getEnumType(SegmentedFileSuffix)
+}, {
+  no: 8,
+  name: "disable_manifest",
+  kind: "scalar",
+  T: 8
+  /* ScalarType.BOOL */
+}, {
+  no: 5,
+  name: "s3",
+  kind: "message",
+  T: S3Upload,
+  oneof: "output"
+}, {
+  no: 6,
+  name: "gcp",
+  kind: "message",
+  T: GCPUpload,
+  oneof: "output"
+}, {
+  no: 7,
+  name: "azure",
+  kind: "message",
+  T: AzureBlobUpload,
+  oneof: "output"
+}, {
+  no: 9,
+  name: "aliOSS",
+  kind: "message",
+  T: AliOSSUpload,
+  oneof: "output"
+}]);
+var ImageOutput = /* @__PURE__ */ proto3.makeMessageType("livekit.ImageOutput", () => [{
+  no: 1,
+  name: "capture_interval",
+  kind: "scalar",
+  T: 13
+  /* ScalarType.UINT32 */
+}, {
+  no: 2,
+  name: "width",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 3,
+  name: "height",
+  kind: "scalar",
+  T: 5
+  /* ScalarType.INT32 */
+}, {
+  no: 4,
+  name: "filename_prefix",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 5,
+  name: "filename_suffix",
+  kind: "enum",
+  T: proto3.getEnumType(ImageFileSuffix)
+}, {
+  no: 6,
+  name: "image_codec",
+  kind: "enum",
+  T: proto3.getEnumType(ImageCodec)
+}, {
+  no: 7,
+  name: "disable_manifest",
+  kind: "scalar",
+  T: 8
+  /* ScalarType.BOOL */
+}, {
+  no: 8,
+  name: "s3",
+  kind: "message",
+  T: S3Upload,
+  oneof: "output"
+}, {
+  no: 9,
+  name: "gcp",
+  kind: "message",
+  T: GCPUpload,
+  oneof: "output"
+}, {
+  no: 10,
+  name: "azure",
+  kind: "message",
+  T: AzureBlobUpload,
+  oneof: "output"
+}, {
+  no: 11,
+  name: "aliOSS",
+  kind: "message",
+  T: AliOSSUpload,
+  oneof: "output"
+}]);
+var S3Upload = /* @__PURE__ */ proto3.makeMessageType("livekit.S3Upload", () => [{
+  no: 1,
+  name: "access_key",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "secret",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 11,
+  name: "session_token",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 12,
+  name: "assume_role_arn",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 13,
+  name: "assume_role_external_id",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "region",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 4,
+  name: "endpoint",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 5,
+  name: "bucket",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 6,
+  name: "force_path_style",
+  kind: "scalar",
+  T: 8
+  /* ScalarType.BOOL */
+}, {
+  no: 7,
+  name: "metadata",
+  kind: "map",
+  K: 9,
+  V: {
+    kind: "scalar",
+    T: 9
+    /* ScalarType.STRING */
+  }
+}, {
+  no: 8,
+  name: "tagging",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 9,
+  name: "content_disposition",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 10,
+  name: "proxy",
+  kind: "message",
+  T: ProxyConfig
+}]);
+var GCPUpload = /* @__PURE__ */ proto3.makeMessageType("livekit.GCPUpload", () => [{
+  no: 1,
+  name: "credentials",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "bucket",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "proxy",
+  kind: "message",
+  T: ProxyConfig
+}]);
+var AzureBlobUpload = /* @__PURE__ */ proto3.makeMessageType("livekit.AzureBlobUpload", () => [{
+  no: 1,
+  name: "account_name",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "account_key",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "container_name",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}]);
+var AliOSSUpload = /* @__PURE__ */ proto3.makeMessageType("livekit.AliOSSUpload", () => [{
+  no: 1,
+  name: "access_key",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "secret",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "region",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 4,
+  name: "endpoint",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 5,
+  name: "bucket",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}]);
+var ProxyConfig = /* @__PURE__ */ proto3.makeMessageType("livekit.ProxyConfig", () => [{
+  no: 1,
+  name: "url",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "username",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "password",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}]);
+var AutoParticipantEgress = /* @__PURE__ */ proto3.makeMessageType("livekit.AutoParticipantEgress", () => [{
+  no: 1,
+  name: "preset",
+  kind: "enum",
+  T: proto3.getEnumType(EncodingOptionsPreset),
+  oneof: "options"
+}, {
+  no: 2,
+  name: "advanced",
+  kind: "message",
+  T: EncodingOptions,
+  oneof: "options"
+}, {
+  no: 3,
+  name: "file_outputs",
+  kind: "message",
+  T: EncodedFileOutput,
+  repeated: true
+}, {
+  no: 4,
+  name: "segment_outputs",
+  kind: "message",
+  T: SegmentedFileOutput,
+  repeated: true
+}]);
+var AutoTrackEgress = /* @__PURE__ */ proto3.makeMessageType("livekit.AutoTrackEgress", () => [{
+  no: 1,
+  name: "filepath",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 5,
+  name: "disable_manifest",
+  kind: "scalar",
+  T: 8
+  /* ScalarType.BOOL */
+}, {
+  no: 2,
+  name: "s3",
+  kind: "message",
+  T: S3Upload,
+  oneof: "output"
+}, {
+  no: 3,
+  name: "gcp",
+  kind: "message",
+  T: GCPUpload,
+  oneof: "output"
+}, {
+  no: 4,
+  name: "azure",
+  kind: "message",
+  T: AzureBlobUpload,
+  oneof: "output"
+}, {
+  no: 6,
+  name: "aliOSS",
+  kind: "message",
+  T: AliOSSUpload,
+  oneof: "output"
+}]);
+var RoomCompositeEgressRequest = /* @__PURE__ */ proto3.makeMessageType("livekit.RoomCompositeEgressRequest", () => [{
+  no: 1,
+  name: "room_name",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "layout",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 3,
+  name: "audio_only",
+  kind: "scalar",
+  T: 8
+  /* ScalarType.BOOL */
+}, {
+  no: 15,
+  name: "audio_mixing",
+  kind: "enum",
+  T: proto3.getEnumType(AudioMixing)
+}, {
+  no: 4,
+  name: "video_only",
+  kind: "scalar",
+  T: 8
+  /* ScalarType.BOOL */
+}, {
+  no: 5,
+  name: "custom_base_url",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 6,
+  name: "file",
+  kind: "message",
+  T: EncodedFileOutput,
+  oneof: "output"
+}, {
+  no: 7,
+  name: "stream",
+  kind: "message",
+  T: StreamOutput,
+  oneof: "output"
+}, {
+  no: 10,
+  name: "segments",
+  kind: "message",
+  T: SegmentedFileOutput,
+  oneof: "output"
+}, {
+  no: 8,
+  name: "preset",
+  kind: "enum",
+  T: proto3.getEnumType(EncodingOptionsPreset),
+  oneof: "options"
+}, {
+  no: 9,
+  name: "advanced",
+  kind: "message",
+  T: EncodingOptions,
+  oneof: "options"
+}, {
+  no: 11,
+  name: "file_outputs",
+  kind: "message",
+  T: EncodedFileOutput,
+  repeated: true
+}, {
+  no: 12,
+  name: "stream_outputs",
+  kind: "message",
+  T: StreamOutput,
+  repeated: true
+}, {
+  no: 13,
+  name: "segment_outputs",
+  kind: "message",
+  T: SegmentedFileOutput,
+  repeated: true
+}, {
+  no: 14,
+  name: "image_outputs",
+  kind: "message",
+  T: ImageOutput,
+  repeated: true
+}, {
+  no: 16,
+  name: "webhooks",
+  kind: "message",
+  T: WebhookConfig,
+  repeated: true
+}]);
+var EncodedFileOutput = /* @__PURE__ */ proto3.makeMessageType("livekit.EncodedFileOutput", () => [{
+  no: 1,
+  name: "file_type",
+  kind: "enum",
+  T: proto3.getEnumType(EncodedFileType)
+}, {
+  no: 2,
+  name: "filepath",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 6,
+  name: "disable_manifest",
+  kind: "scalar",
+  T: 8
+  /* ScalarType.BOOL */
+}, {
+  no: 3,
+  name: "s3",
+  kind: "message",
+  T: S3Upload,
+  oneof: "output"
+}, {
+  no: 4,
+  name: "gcp",
+  kind: "message",
+  T: GCPUpload,
+  oneof: "output"
+}, {
+  no: 5,
+  name: "azure",
+  kind: "message",
+  T: AzureBlobUpload,
+  oneof: "output"
+}, {
+  no: 7,
+  name: "aliOSS",
+  kind: "message",
+  T: AliOSSUpload,
+  oneof: "output"
+}]);
+var RoomEgress = /* @__PURE__ */ proto3.makeMessageType("livekit.RoomEgress", () => [{
+  no: 1,
+  name: "room",
+  kind: "message",
+  T: RoomCompositeEgressRequest
+}, {
+  no: 3,
+  name: "participant",
+  kind: "message",
+  T: AutoParticipantEgress
+}, {
+  no: 2,
+  name: "tracks",
+  kind: "message",
+  T: AutoTrackEgress
+}]);
+var RoomConfiguration = /* @__PURE__ */ proto3.makeMessageType("livekit.RoomConfiguration", () => [{
+  no: 1,
+  name: "name",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "empty_timeout",
+  kind: "scalar",
+  T: 13
+  /* ScalarType.UINT32 */
+}, {
+  no: 3,
+  name: "departure_timeout",
+  kind: "scalar",
+  T: 13
+  /* ScalarType.UINT32 */
+}, {
+  no: 4,
+  name: "max_participants",
+  kind: "scalar",
+  T: 13
+  /* ScalarType.UINT32 */
+}, {
+  no: 11,
+  name: "metadata",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 5,
+  name: "egress",
+  kind: "message",
+  T: RoomEgress
+}, {
+  no: 7,
+  name: "min_playout_delay",
+  kind: "scalar",
+  T: 13
+  /* ScalarType.UINT32 */
+}, {
+  no: 8,
+  name: "max_playout_delay",
+  kind: "scalar",
+  T: 13
+  /* ScalarType.UINT32 */
+}, {
+  no: 9,
+  name: "sync_streams",
+  kind: "scalar",
+  T: 8
+  /* ScalarType.BOOL */
+}, {
+  no: 10,
+  name: "agents",
+  kind: "message",
+  T: RoomAgentDispatch,
+  repeated: true
+}, {
+  no: 12,
+  name: "tags",
+  kind: "map",
+  K: 9,
+  V: {
+    kind: "scalar",
+    T: 9
+    /* ScalarType.STRING */
+  }
 }]);
 var SignalTarget = /* @__PURE__ */ proto3.makeEnum("livekit.SignalTarget", [{
   no: 0,
@@ -6484,6 +7496,60 @@ var MediaSectionsRequirement = /* @__PURE__ */ proto3.makeMessageType("livekit.M
   T: 13
   /* ScalarType.UINT32 */
 }]);
+var TokenSourceRequest = /* @__PURE__ */ proto3.makeMessageType("livekit.TokenSourceRequest", () => [{
+  no: 1,
+  name: "room_name",
+  kind: "scalar",
+  T: 9,
+  opt: true
+}, {
+  no: 2,
+  name: "participant_name",
+  kind: "scalar",
+  T: 9,
+  opt: true
+}, {
+  no: 3,
+  name: "participant_identity",
+  kind: "scalar",
+  T: 9,
+  opt: true
+}, {
+  no: 4,
+  name: "participant_metadata",
+  kind: "scalar",
+  T: 9,
+  opt: true
+}, {
+  no: 5,
+  name: "participant_attributes",
+  kind: "map",
+  K: 9,
+  V: {
+    kind: "scalar",
+    T: 9
+    /* ScalarType.STRING */
+  }
+}, {
+  no: 6,
+  name: "room_config",
+  kind: "message",
+  T: RoomConfiguration,
+  opt: true
+}]);
+var TokenSourceResponse = /* @__PURE__ */ proto3.makeMessageType("livekit.TokenSourceResponse", () => [{
+  no: 1,
+  name: "server_url",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}, {
+  no: 2,
+  name: "participant_token",
+  kind: "scalar",
+  T: 9
+  /* ScalarType.STRING */
+}]);
 function getDefaultExportFromCjs(x) {
   return x && x.__esModule && Object.prototype.hasOwnProperty.call(x, "default") ? x["default"] : x;
 }
@@ -6766,19 +7832,47 @@ function getLogger(name, ctxFn) {
   }
   return wrapWithContext(logger, ctxFn);
 }
-function wrapWithContext(base, ctxFn) {
+function wrapWithContext(base2, ctxFn) {
   const wrap = (method) => (msg, extra) => {
     const ctx = ctxFn();
     const merged = ctx || extra ? Object.assign(Object.assign({}, ctx), extra) : void 0;
-    base[method](msg, merged);
+    base2[method](msg, merged);
   };
-  const proxy = Object.create(base);
+  const proxy = Object.create(base2);
   proxy.trace = wrap("trace");
   proxy.debug = wrap("debug");
   proxy.info = wrap("info");
   proxy.warn = wrap("warn");
   proxy.error = wrap("error");
   return proxy;
+}
+function setLogLevel(level, loggerName) {
+  if (loggerName) {
+    loglevelExports.getLogger(loggerName).setLevel(level);
+  } else {
+    for (const logger of livekitLoggers) {
+      logger.setLevel(level);
+    }
+  }
+}
+function setLogExtension(extension, logger) {
+  const loggers = logger ? [logger] : livekitLoggers;
+  loggers.forEach((logR) => {
+    const originalFactory = logR.methodFactory;
+    logR.methodFactory = (methodName, configLevel, loggerName) => {
+      const rawMethod = originalFactory(methodName, configLevel, loggerName);
+      const logLevel = LogLevel[methodName];
+      const needLog = logLevel >= configLevel && logLevel < LogLevel.silent;
+      return (msg, context) => {
+        if (context) rawMethod(msg, context);
+        else rawMethod(msg);
+        if (needLog) {
+          extension(logLevel, msg, context);
+        }
+      };
+    };
+    logR.setLevel(logR.getLevel());
+  });
 }
 var workerLogger = loglevelExports.getLogger(LoggerNames.E2EE);
 var workerLogLevelListeners = /* @__PURE__ */ new Set();
@@ -7450,16 +8544,16 @@ function compactObject(data) {
     });
   }, {});
 }
-function walkStats(stats, base, resultSet) {
-  if (!base || resultSet.has(base.id)) {
+function walkStats(stats, base2, resultSet) {
+  if (!base2 || resultSet.has(base2.id)) {
     return;
   }
-  resultSet.set(base.id, base);
-  Object.keys(base).forEach((name) => {
+  resultSet.set(base2.id, base2);
+  Object.keys(base2).forEach((name) => {
     if (name.endsWith("Id")) {
-      walkStats(stats, stats.get(base[name]), resultSet);
+      walkStats(stats, stats.get(base2[name]), resultSet);
     } else if (name.endsWith("Ids")) {
-      base[name].forEach((id) => {
+      base2[name].forEach((id) => {
         walkStats(stats, stats.get(id), resultSet);
       });
     }
@@ -9925,6 +11019,13 @@ var LivekitError = class extends Error {
 };
 var LivekitReasonedError = class extends LivekitError {
 };
+var SimulatedError = class extends LivekitError {
+  constructor() {
+    let message = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : "Simulated failure";
+    super(-1, message);
+    this.name = "simulated";
+  }
+};
 var ConnectionErrorReason;
 (function(ConnectionErrorReason2) {
   ConnectionErrorReason2[ConnectionErrorReason2["NotAllowed"] = 0] = "NotAllowed";
@@ -10449,6 +11550,7 @@ var VideoPreset = class {
     };
   }
 };
+var audioCodecs = ["opus", "red"];
 var backupVideoCodecs = ["vp8", "h264"];
 var videoCodecs = ["vp8", "h264", "vp9", "av1", "h265"];
 function isBackupVideoCodec(codec) {
@@ -11274,6 +12376,12 @@ function supportsTransceiver() {
 function supportsAddTrack() {
   return "addTrack" in RTCPeerConnection.prototype;
 }
+function supportsAdaptiveStream() {
+  return typeof ResizeObserver !== "undefined" && typeof IntersectionObserver !== "undefined";
+}
+function supportsDynacast() {
+  return supportsTransceiver();
+}
 function supportsAV1() {
   if (!("getCapabilities" in RTCRtpSender)) {
     return false;
@@ -11320,6 +12428,22 @@ function supportsVP9() {
     }
   }
   return hasVP9;
+}
+function supportsH265() {
+  if (!("getCapabilities" in RTCRtpSender)) {
+    return false;
+  }
+  const capabilities = RTCRtpSender.getCapabilities("video");
+  let hasH265 = false;
+  if (capabilities) {
+    for (const codec of capabilities.codecs) {
+      if (codec.mimeType.toLowerCase() === "video/h265") {
+        hasH265 = true;
+        break;
+      }
+    }
+  }
+  return hasH265;
 }
 function isSVCCodec(codec) {
   return codec === "av1" || codec === "vp9";
@@ -11371,6 +12495,9 @@ function supportsSetSinkId(elm) {
     elm = document.createElement("audio");
   }
   return "setSinkId" in elm;
+}
+function supportsAudioOutputSelection() {
+  return supportsSetSinkId();
 }
 function isBrowserSupported() {
   if (typeof RTCPeerConnection === "undefined") {
@@ -11542,6 +12669,13 @@ function getClientInfo(capabilities) {
   }
   return info;
 }
+var emptyVideoStreamTrack;
+function getEmptyVideoStreamTrack() {
+  if (!emptyVideoStreamTrack) {
+    emptyVideoStreamTrack = createDummyVideoStreamTrack();
+  }
+  return emptyVideoStreamTrack.clone();
+}
 function createDummyVideoStreamTrack() {
   let width = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : 16;
   let height = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : 16;
@@ -11631,6 +12765,58 @@ var Future = class {
     });
   }
 };
+function createAudioAnalyser(track, options) {
+  const opts = Object.assign({
+    cloneTrack: false,
+    fftSize: 2048,
+    smoothingTimeConstant: 0.8,
+    minDecibels: -100,
+    maxDecibels: -80
+  }, options);
+  const audioContext = getNewAudioContext();
+  if (!audioContext) {
+    throw new Error("Audio Context not supported on this browser");
+  }
+  const streamTrack = opts.cloneTrack ? track.mediaStreamTrack.clone() : track.mediaStreamTrack;
+  const mediaStreamSource = audioContext.createMediaStreamSource(new MediaStream([streamTrack]));
+  const analyser = audioContext.createAnalyser();
+  analyser.minDecibels = opts.minDecibels;
+  analyser.maxDecibels = opts.maxDecibels;
+  analyser.fftSize = opts.fftSize;
+  analyser.smoothingTimeConstant = opts.smoothingTimeConstant;
+  mediaStreamSource.connect(analyser);
+  const dataArray = new Uint8Array(analyser.frequencyBinCount);
+  const calculateVolume = () => {
+    analyser.getByteFrequencyData(dataArray);
+    let sum = 0;
+    for (const amplitude of dataArray) {
+      sum += Math.pow(amplitude / 255, 2);
+    }
+    const volume = Math.sqrt(sum / dataArray.length);
+    return volume;
+  };
+  let isCleanedUp = false;
+  const cleanup = () => __awaiter(this, void 0, void 0, function* () {
+    if (isCleanedUp) {
+      return;
+    }
+    isCleanedUp = true;
+    mediaStreamSource.disconnect();
+    analyser.disconnect();
+    if (opts.cloneTrack) {
+      streamTrack.stop();
+    }
+    yield audioContext.close();
+  });
+  return {
+    calculateVolume,
+    analyser,
+    cleanup
+  };
+}
+function isAudioCodec(maybeCodec) {
+  return audioCodecs.includes(maybeCodec);
+}
 function isVideoCodec(maybeCodec) {
   return videoCodecs.includes(maybeCodec);
 }
@@ -11757,6 +12943,9 @@ function isRemoteVideoTrack(track) {
 }
 function isLocalParticipant(p) {
   return p.isLocal;
+}
+function isRemoteParticipant(p) {
+  return !p.isLocal;
 }
 function splitUtf8(s, n) {
   const result = [];
@@ -11925,6 +13114,7 @@ function getErrorDescription(error, errorCategory) {
   }
   return "Encountered unknown ".concat(errorCategory, " error: ").concat(String(error));
 }
+var ENCRYPTION_ALGORITHM = "AES-GCM";
 var DECRYPTION_FAILURE_TOLERANCE = 10;
 var E2EE_FLAG = "lk_e2ee";
 var E2EE_TRACK_ID = "lk_e2ee_track_id";
@@ -11965,6 +13155,120 @@ function isScriptTransformSupported() {
 function isInsertableStreamSupported() {
   return typeof window !== "undefined" && typeof window.RTCRtpSender !== "undefined" && // @ts-ignore
   typeof window.RTCRtpSender.prototype.createEncodedStreams !== "undefined";
+}
+function isVideoFrame(frame) {
+  return "type" in frame;
+}
+function importKey(keyBytes_1) {
+  return __awaiter(this, arguments, void 0, function(keyBytes) {
+    let algorithm = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {
+      name: ENCRYPTION_ALGORITHM
+    };
+    let usage = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : "encrypt";
+    return (function* () {
+      return crypto.subtle.importKey("raw", keyBytes, algorithm, false, usage === "derive" ? ["deriveBits", "deriveKey"] : ["encrypt", "decrypt"]);
+    })();
+  });
+}
+function createKeyMaterialFromString(password) {
+  return __awaiter(this, void 0, void 0, function* () {
+    let enc = new TextEncoder();
+    const keyMaterial = yield crypto.subtle.importKey("raw", enc.encode(password), {
+      name: "PBKDF2"
+    }, false, ["deriveBits", "deriveKey"]);
+    return keyMaterial;
+  });
+}
+function createKeyMaterialFromBuffer(cryptoBuffer) {
+  return __awaiter(this, void 0, void 0, function* () {
+    const keyMaterial = yield crypto.subtle.importKey("raw", cryptoBuffer, "HKDF", false, ["deriveBits", "deriveKey"]);
+    return keyMaterial;
+  });
+}
+function getAlgoOptions(algorithmName, salt) {
+  const textEncoder2 = new TextEncoder();
+  const encodedSalt = textEncoder2.encode(salt);
+  switch (algorithmName) {
+    case "HKDF":
+      return {
+        name: "HKDF",
+        salt: encodedSalt,
+        hash: "SHA-256",
+        info: new ArrayBuffer(128)
+      };
+    case "PBKDF2": {
+      return {
+        name: "PBKDF2",
+        salt: encodedSalt,
+        hash: "SHA-256",
+        iterations: 1e5
+      };
+    }
+    default:
+      throw new Error("algorithm ".concat(algorithmName, " is currently unsupported"));
+  }
+}
+function deriveKeys(material, options) {
+  return __awaiter(this, void 0, void 0, function* () {
+    const algorithmOptions = getAlgoOptions(material.algorithm.name, options.ratchetSalt);
+    const encryptionKey = yield crypto.subtle.deriveKey(algorithmOptions, material, {
+      name: ENCRYPTION_ALGORITHM,
+      length: options.keySize
+    }, false, ["encrypt", "decrypt"]);
+    return {
+      material,
+      encryptionKey
+    };
+  });
+}
+function createE2EEKey() {
+  return window.crypto.getRandomValues(new Uint8Array(32));
+}
+function ratchet(material, salt) {
+  return __awaiter(this, void 0, void 0, function* () {
+    const algorithmOptions = getAlgoOptions(material.algorithm.name, salt);
+    return crypto.subtle.deriveBits(algorithmOptions, material, 256);
+  });
+}
+function needsRbspUnescaping(frameData) {
+  for (var i = 0; i < frameData.length - 3; i++) {
+    if (frameData[i] == 0 && frameData[i + 1] == 0 && frameData[i + 2] == 3) return true;
+  }
+  return false;
+}
+function parseRbsp(stream) {
+  const dataOut = [];
+  var length = stream.length;
+  for (var i = 0; i < stream.length; ) {
+    if (length - i >= 3 && !stream[i] && !stream[i + 1] && stream[i + 2] == 3) {
+      dataOut.push(stream[i++]);
+      dataOut.push(stream[i++]);
+      i++;
+    } else {
+      dataOut.push(stream[i++]);
+    }
+  }
+  return new Uint8Array(dataOut);
+}
+var kZerosInStartSequence = 2;
+var kEmulationByte = 3;
+function writeRbsp(data_in) {
+  const dataOut = [];
+  var numConsecutiveZeros = 0;
+  for (var i = 0; i < data_in.length; ++i) {
+    var byte = data_in[i];
+    if (byte <= kEmulationByte && numConsecutiveZeros >= kZerosInStartSequence) {
+      dataOut.push(kEmulationByte);
+      numConsecutiveZeros = 0;
+    }
+    dataOut.push(byte);
+    if (byte == 0) {
+      ++numConsecutiveZeros;
+    } else {
+      numConsecutiveZeros = 0;
+    }
+  }
+  return new Uint8Array(dataOut);
 }
 function asEncryptablePacket(packet) {
   var _a2, _b2, _c, _d, _e;
@@ -12023,6 +13327,34 @@ var BaseKeyProvider = class extends eventsExports.EventEmitter {
   }
   ratchetKey(participantIdentity, keyIndex) {
     this.emit(KeyProviderEvent.RatchetRequest, participantIdentity, keyIndex);
+  }
+};
+var ExternalE2EEKeyProvider = class extends BaseKeyProvider {
+  constructor() {
+    let options = arguments.length > 0 && arguments[0] !== void 0 ? arguments[0] : {};
+    const opts = Object.assign(Object.assign({}, options), {
+      sharedKey: true,
+      // for a shared key provider failing to decrypt for a specific participant
+      // should not mark the key as invalid, so we accept wrong keys forever
+      // and won't try to auto-ratchet
+      ratchetWindowSize: 0,
+      failureTolerance: -1
+    });
+    super(opts);
+  }
+  /**
+   * Accepts a passphrase that's used to create the crypto keys.
+   * When passing in a string, PBKDF2 is used. (recommended for maximum compatibility across SDKs)
+   * When passing in an ArrayBuffer of cryptographically random numbers, HKDF is used.
+   *
+   * Note: Not all client SDKS support HKDF.
+   * @param key
+   */
+  setKey(key) {
+    return __awaiter(this, void 0, void 0, function* () {
+      const derivedKey = typeof key === "string" ? yield createKeyMaterialFromString(key) : yield createKeyMaterialFromBuffer(key);
+      this.onSetEncryptionKey(derivedKey);
+    });
   }
 };
 var CryptorErrorReason;
@@ -13372,6 +14704,7 @@ var FrameMetadataManager = class {
     (_a2 = this.worker) === null || _a2 === void 0 ? void 0 : _a2.terminate();
   }
 };
+var PacketTrailerManager = FrameMetadataManager;
 var CONNECTION_BACKOFF_MIN_MS = 500;
 var CONNECTION_BACKOFF_MAX_MS = 15e3;
 var BackOffStrategy = class _BackOffStrategy {
@@ -13509,15 +14842,15 @@ DeviceManager.userMediaPromiseMap = /* @__PURE__ */ new Map();
 var U16_MAX_SIZE = 65535;
 var U32_MAX_SIZE = 4294967295;
 var WrapAroundUnsignedInt = class _WrapAroundUnsignedInt {
-  static u16(raw) {
-    return new _WrapAroundUnsignedInt(raw, U16_MAX_SIZE);
+  static u16(raw2) {
+    return new _WrapAroundUnsignedInt(raw2, U16_MAX_SIZE);
   }
-  static u32(raw) {
-    return new _WrapAroundUnsignedInt(raw, U32_MAX_SIZE);
+  static u32(raw2) {
+    return new _WrapAroundUnsignedInt(raw2, U32_MAX_SIZE);
   }
-  constructor(raw, maxSize) {
-    this.value = raw;
-    if (raw < 0) {
+  constructor(raw2, maxSize) {
+    this.value = raw2;
+    if (raw2 < 0) {
       throw new Error("WrapAroundUnsignedInt: cannot faithfully represent an integer smaller than 0");
     }
     if (maxSize > Number.MAX_SAFE_INTEGER) {
@@ -13578,8 +14911,8 @@ var DataTrackTimestamp = class _DataTrackTimestamp {
     const randomValue = Math.round(Math.random() * U32_MAX_SIZE);
     return _DataTrackTimestamp.fromRtpTicks(randomValue);
   }
-  constructor(raw, rateInHz) {
-    this.timestamp = WrapAroundUnsignedInt.u32(raw);
+  constructor(raw2, rateInHz) {
+    this.timestamp = WrapAroundUnsignedInt.u32(raw2);
     this.rateInHz = rateInHz;
   }
   asTicks() {
@@ -13597,23 +14930,23 @@ var DataTrackTimestamp = class _DataTrackTimestamp {
   }
 };
 var DataTrackClock = class _DataTrackClock {
-  constructor(rateInHz, epoch, base) {
+  constructor(rateInHz, epoch, base2) {
     this.epoch = epoch;
-    this.base = base;
-    this.previous = base.clone();
+    this.base = base2;
+    this.previous = base2.clone();
     this.rateInHz = rateInHz;
   }
-  static startingNow(base, rateInHz) {
-    return new _DataTrackClock(rateInHz, /* @__PURE__ */ new Date(), base);
+  static startingNow(base2, rateInHz) {
+    return new _DataTrackClock(rateInHz, /* @__PURE__ */ new Date(), base2);
   }
-  static startingAtTime(epoch, base, rateInHz) {
-    return new _DataTrackClock(rateInHz, epoch, base);
+  static startingAtTime(epoch, base2, rateInHz) {
+    return new _DataTrackClock(rateInHz, epoch, base2);
   }
-  static rtpStartingNow(base) {
-    return _DataTrackClock.startingNow(base, 9e4);
+  static rtpStartingNow(base2) {
+    return _DataTrackClock.startingNow(base2, 9e4);
   }
-  static rtpStartingAtTime(epoch, base) {
-    return _DataTrackClock.startingAtTime(epoch, base, 9e4);
+  static rtpStartingAtTime(epoch, base2) {
+    return _DataTrackClock.startingAtTime(epoch, base2, 9e4);
   }
   now() {
     return this.at(/* @__PURE__ */ new Date());
@@ -13670,14 +15003,14 @@ var DataTrackHandleError = class _DataTrackHandleError extends LivekitReasonedEr
   }
 };
 var DataTrackHandle = {
-  fromNumber(raw) {
-    if (raw === 0) {
-      throw DataTrackHandleError.reserved(raw);
+  fromNumber(raw2) {
+    if (raw2 === 0) {
+      throw DataTrackHandleError.reserved(raw2);
     }
-    if (raw > U16_MAX_SIZE) {
+    if (raw2 > U16_MAX_SIZE) {
       throw DataTrackHandleError.tooLarge();
     }
-    return raw;
+    return raw2;
   }
 };
 var DataTrackHandleAllocator = class {
@@ -23147,11 +24480,11 @@ function bytesToDecodedUtf8(streamId) {
     }
   });
 }
-function inflateRawByteChunkStream(raw, streamId, maxPayloadByteLength) {
-  return raw.pipeThrough(ensureOrderedChunks(streamId)).pipeThrough(chunksToBytes()).pipeThrough(inflateRawTransform()).pipeThrough(maxDecompressedLengthGuard(streamId, maxPayloadByteLength)).pipeThrough(bytesToChunks(streamId));
+function inflateRawByteChunkStream(raw2, streamId, maxPayloadByteLength) {
+  return raw2.pipeThrough(ensureOrderedChunks(streamId)).pipeThrough(chunksToBytes()).pipeThrough(inflateRawTransform()).pipeThrough(maxDecompressedLengthGuard(streamId, maxPayloadByteLength)).pipeThrough(bytesToChunks(streamId));
 }
-function inflateRawChunkStream(raw, streamId, maxPayloadByteLength) {
-  return raw.pipeThrough(ensureOrderedChunks(streamId)).pipeThrough(chunksToBytes()).pipeThrough(inflateRawTransform()).pipeThrough(maxDecompressedLengthGuard(streamId, maxPayloadByteLength)).pipeThrough(bytesToDecodedUtf8(streamId));
+function inflateRawChunkStream(raw2, streamId, maxPayloadByteLength) {
+  return raw2.pipeThrough(ensureOrderedChunks(streamId)).pipeThrough(chunksToBytes()).pipeThrough(inflateRawTransform()).pipeThrough(maxDecompressedLengthGuard(streamId, maxPayloadByteLength)).pipeThrough(bytesToDecodedUtf8(streamId));
 }
 function maxDecompressedLengthGuard(streamId, maxByteLength) {
   let total = 0;
@@ -26784,6 +28117,34 @@ function createLocalAudioTrack(options) {
       video: false
     });
     return tracks[0];
+  });
+}
+function createLocalScreenTracks(options) {
+  return __awaiter(this, void 0, void 0, function* () {
+    if (options === void 0) {
+      options = {};
+    }
+    if (options.resolution === void 0 && !isSafari17Based()) {
+      options.resolution = ScreenSharePresets.h1080fps30.resolution;
+    }
+    if (navigator.mediaDevices.getDisplayMedia === void 0) {
+      throw new DeviceUnsupportedError("getDisplayMedia not supported");
+    }
+    const constraints = screenCaptureToDisplayMediaStreamOptions(options);
+    const stream = yield navigator.mediaDevices.getDisplayMedia(constraints);
+    const tracks = stream.getVideoTracks();
+    if (tracks.length === 0) {
+      throw new TrackInvalidError("no video track found");
+    }
+    const screenVideo = new LocalVideoTrack(tracks[0], void 0, false);
+    screenVideo.source = Track.Source.ScreenShare;
+    const localTracks = [screenVideo];
+    if (stream.getAudioTracks().length > 0) {
+      const screenAudio = new LocalAudioTrack(stream.getAudioTracks()[0], void 0, false);
+      screenAudio.source = Track.Source.ScreenShareAudio;
+      localTracks.push(screenAudio);
+    }
+    return localTracks;
   });
 }
 var ConnectionQuality;
@@ -31644,6 +33005,21 @@ function mapArgs(args) {
     return arg;
   });
 }
+var Convert = class {
+  static toAgentAttributes(json2) {
+    return JSON.parse(json2);
+  }
+  static agentAttributesToJson(value) {
+    return JSON.stringify(value);
+  }
+  static toTranscriptionAttributes(json2) {
+    return JSON.parse(json2);
+  }
+  static transcriptionAttributesToJson(value) {
+    return JSON.stringify(value);
+  }
+};
+var attributeTypings = /* @__PURE__ */ Object.freeze({ __proto__: null, Convert });
 var CheckStatus;
 (function(CheckStatus2) {
   CheckStatus2[CheckStatus2["IDLE"] = 0] = "IDLE";
@@ -32375,11 +33751,28 @@ var ConnectionCheck = class extends eventsExports.EventEmitter {
     });
   }
 };
+var TokenSourceFixed = class {
+};
+var TokenSourceConfigurable = class {
+};
 new TextEncoder();
 var decoder = new TextDecoder();
 var strictDecoder = new TextDecoder("utf-8", {
   fatal: true
 });
+function decodeBase64(encoded) {
+  let url = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : false;
+  if (Uint8Array.fromBase64) return Uint8Array.fromBase64(encoded, {
+    alphabet: url ? "base64url" : "base64"
+  });
+  if (url) {
+    if (encoded.includes("+") || encoded.includes("/")) throw new TypeError("Invalid base64url");
+    encoded = encoded.replace(/-/g, "+").replace(/_/g, "/");
+  }
+  const binary = atob(encoded), bytes = new Uint8Array(binary.length);
+  for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+  return bytes;
+}
 var JOSEError = class extends Error {
   constructor(message, options) {
     var _Error$captureStackTr;
@@ -32511,8 +33904,402 @@ var JWSSignatureVerificationFailed = class extends JOSEError {
   }
 };
 _defineProperty(JWSSignatureVerificationFailed, "code", "ERR_JWS_SIGNATURE_VERIFICATION_FAILED");
+var invalid = "The input to be decoded is not correctly encoded.";
+function decode(input) {
+  try {
+    return decodeBase64(typeof input == "string" ? input : decoder.decode(input), true);
+  } catch (cause) {
+    throw new TypeError(invalid, {
+      cause
+    });
+  }
+}
+function isObject(input) {
+  if (typeof input != "object" || input === null || Object.prototype.toString.call(input) !== "[object Object]") return false;
+  const prototype = Object.getPrototypeOf(input);
+  return prototype === null || Object.getPrototypeOf(prototype) === null;
+}
+function decodeJwt(jwt) {
+  if (typeof jwt != "string") throw new JWTInvalid("JWTs must use Compact JWS serialization, JWT must be a string");
+  const _jwt$split = jwt.split("."), payload = _jwt$split[1], length = _jwt$split.length;
+  if (length === 5) throw new JWTInvalid("Only JWTs using Compact JWS serialization can be decoded");
+  if (length !== 3) throw new JWTInvalid("Invalid JWT");
+  if (!payload) throw new JWTInvalid("JWTs must contain a payload");
+  let decoded;
+  try {
+    decoded = decode(payload);
+  } catch (_unused) {
+    throw new JWTInvalid("Failed to base64url decode the payload");
+  }
+  let result;
+  try {
+    result = JSON.parse(strictDecoder.decode(decoded));
+  } catch (_unused2) {
+    throw new JWTInvalid("Failed to parse the decoded payload as JSON");
+  }
+  if (!isObject(result)) throw new JWTInvalid("Invalid JWT Claims Set");
+  return result;
+}
 var ONE_SECOND_IN_MILLISECONDS = 1e3;
 var ONE_MINUTE_IN_MILLISECONDS = 60 * ONE_SECOND_IN_MILLISECONDS;
+function isResponseTokenValid(response) {
+  const jwtPayload = decodeTokenPayload(response.participantToken);
+  if (!(jwtPayload === null || jwtPayload === void 0 ? void 0 : jwtPayload.exp)) {
+    return false;
+  }
+  const now = /* @__PURE__ */ new Date();
+  if (jwtPayload.nbf) {
+    const nbfInMilliseconds = jwtPayload.nbf * ONE_SECOND_IN_MILLISECONDS;
+    const nbfDate = new Date(nbfInMilliseconds);
+    if (nbfDate > now) {
+      return false;
+    }
+  }
+  const expInMilliseconds = jwtPayload.exp * ONE_SECOND_IN_MILLISECONDS;
+  const expDate = new Date(expInMilliseconds - ONE_MINUTE_IN_MILLISECONDS);
+  return expDate > now;
+}
+function decodeTokenPayload(token) {
+  const payload = decodeJwt(token);
+  payload.roomConfig;
+  const rest = __rest(payload, ["roomConfig"]);
+  const mappedPayload = Object.assign(Object.assign({}, rest), {
+    roomConfig: payload.roomConfig ? RoomConfiguration.fromJson(payload.roomConfig, {
+      ignoreUnknownFields: true
+    }) : void 0
+  });
+  return mappedPayload;
+}
+function areTokenSourceFetchOptionsEqual(a2, b2) {
+  const allKeysSet = /* @__PURE__ */ new Set([...Object.keys(a2), ...Object.keys(b2)]);
+  for (const key of allKeysSet) {
+    switch (key) {
+      case "roomName":
+      case "participantName":
+      case "participantIdentity":
+      case "participantMetadata":
+      case "participantAttributes":
+      case "agentName":
+      case "agentMetadata":
+      case "deployment":
+        if (a2[key] !== b2[key]) {
+          return false;
+        }
+        break;
+      default:
+        const exhaustiveCheckedKey = key;
+        throw new Error("Options key ".concat(exhaustiveCheckedKey, " not being checked for equality!"));
+    }
+  }
+  return true;
+}
+var TokenSourceCached = class extends TokenSourceConfigurable {
+  constructor() {
+    super(...arguments);
+    this.cachedFetchOptions = null;
+    this.cachedResponse = null;
+    this.fetchMutex = new _();
+  }
+  isSameAsCachedFetchOptions(options) {
+    if (!this.cachedFetchOptions) {
+      return false;
+    }
+    return areTokenSourceFetchOptionsEqual(options, this.cachedFetchOptions);
+  }
+  shouldReturnCachedValueFromFetch(fetchOptions) {
+    if (!this.cachedResponse) {
+      return false;
+    }
+    if (!isResponseTokenValid(this.cachedResponse)) {
+      return false;
+    }
+    if (!this.isSameAsCachedFetchOptions(fetchOptions)) {
+      return false;
+    }
+    return true;
+  }
+  getCachedResponseJwtPayload() {
+    if (!this.cachedResponse) {
+      return null;
+    }
+    return decodeTokenPayload(this.cachedResponse.participantToken);
+  }
+  fetch(options, force) {
+    return __awaiter(this, void 0, void 0, function* () {
+      const unlock = yield this.fetchMutex.lock();
+      try {
+        if (force) {
+          this.cachedResponse = null;
+        }
+        if (this.shouldReturnCachedValueFromFetch(options)) {
+          return this.cachedResponse.toJson();
+        }
+        this.cachedFetchOptions = options;
+        const tokenResponse = yield this.update(options);
+        this.cachedResponse = tokenResponse;
+        return tokenResponse.toJson();
+      } finally {
+        unlock();
+      }
+    });
+  }
+};
+var TokenSourceLiteral = class extends TokenSourceFixed {
+  constructor(literalOrFn) {
+    super();
+    this.literalOrFn = literalOrFn;
+  }
+  fetch() {
+    return __awaiter(this, void 0, void 0, function* () {
+      if (typeof this.literalOrFn === "function") {
+        return this.literalOrFn();
+      } else {
+        return this.literalOrFn;
+      }
+    });
+  }
+};
+var TokenSourceCustom = class extends TokenSourceCached {
+  constructor(customFn) {
+    super();
+    this.customFn = customFn;
+  }
+  update(options) {
+    return __awaiter(this, void 0, void 0, function* () {
+      const resultMaybePromise = this.customFn(options);
+      let result;
+      if (resultMaybePromise instanceof Promise) {
+        result = yield resultMaybePromise;
+      } else {
+        result = resultMaybePromise;
+      }
+      return TokenSourceResponse.fromJson(result, {
+        // NOTE: it could be possible that the response body could contain more fields than just
+        // what's in TokenSourceResponse depending on the implementation
+        ignoreUnknownFields: true
+      });
+    });
+  }
+};
+var TokenSourceEndpoint = class extends TokenSourceCached {
+  constructor(url) {
+    let options = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
+    super();
+    this.url = url;
+    this.endpointOptions = options;
+  }
+  createRequestFromOptions(options) {
+    var _a2, _b2, _c, _d;
+    const request = new TokenSourceRequest();
+    for (const key of Object.keys(options)) {
+      switch (key) {
+        case "roomName":
+        case "participantName":
+        case "participantIdentity":
+        case "participantMetadata":
+          request[key] = options[key];
+          break;
+        case "participantAttributes":
+          request.participantAttributes = (_a2 = options.participantAttributes) !== null && _a2 !== void 0 ? _a2 : {};
+          break;
+        case "agentName":
+          request.roomConfig = (_b2 = request.roomConfig) !== null && _b2 !== void 0 ? _b2 : new RoomConfiguration();
+          if (request.roomConfig.agents.length === 0) {
+            request.roomConfig.agents.push(new RoomAgentDispatch());
+          }
+          request.roomConfig.agents[0].agentName = options.agentName;
+          break;
+        case "agentMetadata":
+          request.roomConfig = (_c = request.roomConfig) !== null && _c !== void 0 ? _c : new RoomConfiguration();
+          if (request.roomConfig.agents.length === 0) {
+            request.roomConfig.agents.push(new RoomAgentDispatch());
+          }
+          request.roomConfig.agents[0].metadata = options.agentMetadata;
+          break;
+        case "deployment":
+          request.roomConfig = (_d = request.roomConfig) !== null && _d !== void 0 ? _d : new RoomConfiguration();
+          if (request.roomConfig.agents.length === 0) {
+            request.roomConfig.agents.push(new RoomAgentDispatch());
+          }
+          request.roomConfig.agents[0].deployment = options.deployment;
+          break;
+        default:
+          const exhaustiveCheckedKey = key;
+          throw new Error("Options key ".concat(exhaustiveCheckedKey, " not being included in forming request!"));
+      }
+    }
+    return request;
+  }
+  update(options) {
+    return __awaiter(this, void 0, void 0, function* () {
+      var _a2;
+      const request = this.createRequestFromOptions(options);
+      const response = yield fetch(this.url, Object.assign(Object.assign({}, this.endpointOptions), {
+        method: (_a2 = this.endpointOptions.method) !== null && _a2 !== void 0 ? _a2 : "POST",
+        headers: Object.assign({
+          "Content-Type": "application/json"
+        }, this.endpointOptions.headers),
+        body: request.toJsonString({
+          useProtoFieldName: true
+        })
+      }));
+      if (!response.ok) {
+        throw new Error("Error generating token from endpoint ".concat(this.url, ": received ").concat(response.status, " / ").concat(yield response.text()));
+      }
+      const body = yield response.json();
+      return TokenSourceResponse.fromJson(body, {
+        // NOTE: it could be possible that the response body could contain more fields than just
+        // what's in TokenSourceResponse depending on the implementation (ie, DevelopmentTokenServer)
+        ignoreUnknownFields: true
+      });
+    });
+  }
+};
+var TokenSourceDevelopmentTokenServer = class extends TokenSourceEndpoint {
+  constructor(tokenServerId, options) {
+    const _options$baseUrl = options.baseUrl, baseUrl = _options$baseUrl === void 0 ? "https://cloud-api.livekit.io" : _options$baseUrl, rest = __rest(options, ["baseUrl"]);
+    super("".concat(baseUrl, "/api/v2/sandbox/connection-details"), Object.assign(Object.assign({}, rest), {
+      headers: {
+        "X-Sandbox-ID": tokenServerId
+      }
+    }));
+  }
+};
+var TokenSourceSandboxTokenServer = class extends TokenSourceDevelopmentTokenServer {
+};
+var TokenSource = {
+  /** TokenSource.literal contains a single, literal set of {@link TokenSourceResponseObject}
+   * credentials, either provided directly or returned from a provided function. */
+  literal(literalOrFn) {
+    return new TokenSourceLiteral(literalOrFn);
+  },
+  /**
+   * TokenSource.custom allows a user to define a manual function which generates new
+   * {@link TokenSourceResponseObject} values on demand.
+   *
+   * Use this to get credentials from custom backends / etc.
+   */
+  custom(customFn) {
+    return new TokenSourceCustom(customFn);
+  },
+  /**
+   * TokenSource.endpoint creates a token source that fetches credentials from a given URL using
+   * the standard endpoint format:
+   * @see https://docs.livekit.io/frontends/build/authentication/endpoint/
+   */
+  endpoint(url) {
+    let options = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
+    return new TokenSourceEndpoint(url, options);
+  },
+  /**
+   * @deprecated Use {@link TokenSource.developmentTokenServer} instead
+   */
+  sandboxTokenServer(sandboxId) {
+    let options = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
+    return new TokenSourceSandboxTokenServer(sandboxId, options);
+  },
+  /**
+   * TokenSource.developmentTokenServer queries a development token server for credentials,
+   * which supports quick prototyping / getting started types of use cases.
+   *
+   * This token provider is INSECURE and should NOT be used in production.
+   *
+   * For more info:
+   * @see https://docs.livekit.io/frontends/build/authentication/sandbox-token-server/
+   */
+  developmentTokenServer(tokenServerId) {
+    let options = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
+    return new TokenSourceDevelopmentTokenServer(tokenServerId, options);
+  }
+};
+function facingModeFromLocalTrack(localTrack) {
+  let options = arguments.length > 1 && arguments[1] !== void 0 ? arguments[1] : {};
+  var _a2;
+  const track = isLocalTrack(localTrack) ? localTrack.mediaStreamTrack : localTrack;
+  const trackSettings = track.getSettings();
+  let result = {
+    facingMode: (_a2 = options.defaultFacingMode) !== null && _a2 !== void 0 ? _a2 : "user",
+    confidence: "low"
+  };
+  if ("facingMode" in trackSettings) {
+    const rawFacingMode = trackSettings.facingMode;
+    livekitLogger.trace("rawFacingMode", {
+      rawFacingMode
+    });
+    if (rawFacingMode && typeof rawFacingMode === "string" && isFacingModeValue(rawFacingMode)) {
+      result = {
+        facingMode: rawFacingMode,
+        confidence: "high"
+      };
+    }
+  }
+  if (["low", "medium"].includes(result.confidence)) {
+    livekitLogger.trace("Try to get facing mode from device label: (".concat(track.label, ")"));
+    const labelAnalysisResult = facingModeFromDeviceLabel(track.label);
+    if (labelAnalysisResult !== void 0) {
+      result = labelAnalysisResult;
+    }
+  }
+  return result;
+}
+var knownDeviceLabels = /* @__PURE__ */ new Map([["obs virtual camera", {
+  facingMode: "environment",
+  confidence: "medium"
+}]]);
+var knownDeviceLabelSections = /* @__PURE__ */ new Map([["iphone", {
+  facingMode: "environment",
+  confidence: "medium"
+}], ["ipad", {
+  facingMode: "environment",
+  confidence: "medium"
+}]]);
+function facingModeFromDeviceLabel(deviceLabel) {
+  var _a2;
+  const label = deviceLabel.trim().toLowerCase();
+  if (label === "") {
+    return void 0;
+  }
+  if (knownDeviceLabels.has(label)) {
+    return knownDeviceLabels.get(label);
+  }
+  return (_a2 = Array.from(knownDeviceLabelSections.entries()).find((_ref) => {
+    let _ref2 = _slicedToArray(_ref, 1), section = _ref2[0];
+    return label.includes(section);
+  })) === null || _a2 === void 0 ? void 0 : _a2[1];
+}
+function isFacingModeValue(item) {
+  const allowedValues = ["user", "environment", "left", "right"];
+  return item === void 0 || allowedValues.includes(item);
+}
+var SerializerSymbol = /* @__PURE__ */ Symbol.for("lk.serializer");
+function isSerializer(v) {
+  return typeof v === "object" && v !== null && "symbol" in v && v.symbol === SerializerSymbol;
+}
+function base(params) {
+  return Object.assign(Object.assign({}, params), {
+    symbol: SerializerSymbol
+  });
+}
+function json() {
+  return base({
+    parse: (rawString) => JSON.parse(rawString),
+    serialize: (val) => JSON.stringify(val)
+  });
+}
+function raw() {
+  return base({
+    parse: (rawString) => rawString,
+    serialize: (val) => val
+  });
+}
+function custom(params) {
+  return base(params);
+}
+var serializers = {
+  json,
+  raw,
+  custom
+};
 
 // build/driver.js
 var $APP = {};
@@ -37800,347 +39587,347 @@ cljs.core.IFn = function() {
 };
 var cljs$core$IFn$_invoke$dyn_21700 = (function() {
   var a2 = null, b2 = function(u) {
-    var v = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != v) return v.cljs$core$IFn$_invoke$arity$1 ? v.cljs$core$IFn$_invoke$arity$1(u) : v.call(null, u);
-    v = cljs.core._invoke._;
-    if (null != v) return v.cljs$core$IFn$_invoke$arity$1 ? v.cljs$core$IFn$_invoke$arity$1(u) : v.call(null, u);
-    throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, c2 = function(u, v) {
-    var w = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != w) return w.cljs$core$IFn$_invoke$arity$2 ? w.cljs$core$IFn$_invoke$arity$2(u, v) : w.call(null, u, v);
-    w = cljs.core._invoke._;
-    if (null != w) return w.cljs$core$IFn$_invoke$arity$2 ? w.cljs$core$IFn$_invoke$arity$2(u, v) : w.call(null, u, v);
-    throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, d = function(u, v, w) {
     var y = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != y) return y.cljs$core$IFn$_invoke$arity$3 ? y.cljs$core$IFn$_invoke$arity$3(u, v, w) : y.call(null, u, v, w);
+    if (null != y) return y.cljs$core$IFn$_invoke$arity$1 ? y.cljs$core$IFn$_invoke$arity$1(u) : y.call(null, u);
     y = cljs.core._invoke._;
-    if (null != y) return y.cljs$core$IFn$_invoke$arity$3 ? y.cljs$core$IFn$_invoke$arity$3(
-      u,
-      v,
-      w
-    ) : y.call(null, u, v, w);
+    if (null != y) return y.cljs$core$IFn$_invoke$arity$1 ? y.cljs$core$IFn$_invoke$arity$1(u) : y.call(null, u);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, e2 = function(u, v, w, y) {
-    var z = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != z) return z.cljs$core$IFn$_invoke$arity$4 ? z.cljs$core$IFn$_invoke$arity$4(u, v, w, y) : z.call(null, u, v, w, y);
-    z = cljs.core._invoke._;
-    if (null != z) return z.cljs$core$IFn$_invoke$arity$4 ? z.cljs$core$IFn$_invoke$arity$4(u, v, w, y) : z.call(null, u, v, w, y);
+  }, c2 = function(u, y) {
+    var A = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != A) return A.cljs$core$IFn$_invoke$arity$2 ? A.cljs$core$IFn$_invoke$arity$2(u, y) : A.call(null, u, y);
+    A = cljs.core._invoke._;
+    if (null != A) return A.cljs$core$IFn$_invoke$arity$2 ? A.cljs$core$IFn$_invoke$arity$2(u, y) : A.call(null, u, y);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, f = function(u, v, w, y, z) {
-    var B = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != B) return B.cljs$core$IFn$_invoke$arity$5 ? B.cljs$core$IFn$_invoke$arity$5(u, v, w, y, z) : B.call(null, u, v, w, y, z);
-    B = cljs.core._invoke._;
-    if (null != B) return B.cljs$core$IFn$_invoke$arity$5 ? B.cljs$core$IFn$_invoke$arity$5(u, v, w, y, z) : B.call(null, u, v, w, y, z);
-    throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, g = function(u, v, w, y, z, B) {
-    var C = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != C) return C.cljs$core$IFn$_invoke$arity$6 ? C.cljs$core$IFn$_invoke$arity$6(u, v, w, y, z, B) : C.call(
-      null,
-      u,
-      v,
-      w,
-      y,
-      z,
-      B
-    );
-    C = cljs.core._invoke._;
-    if (null != C) return C.cljs$core$IFn$_invoke$arity$6 ? C.cljs$core$IFn$_invoke$arity$6(u, v, w, y, z, B) : C.call(null, u, v, w, y, z, B);
-    throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, h2 = function(u, v, w, y, z, B, C) {
+  }, d = function(u, y, A) {
     var D = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != D) return D.cljs$core$IFn$_invoke$arity$7 ? D.cljs$core$IFn$_invoke$arity$7(u, v, w, y, z, B, C) : D.call(null, u, v, w, y, z, B, C);
+    if (null != D) return D.cljs$core$IFn$_invoke$arity$3 ? D.cljs$core$IFn$_invoke$arity$3(u, y, A) : D.call(null, u, y, A);
     D = cljs.core._invoke._;
-    if (null != D) return D.cljs$core$IFn$_invoke$arity$7 ? D.cljs$core$IFn$_invoke$arity$7(
+    if (null != D) return D.cljs$core$IFn$_invoke$arity$3 ? D.cljs$core$IFn$_invoke$arity$3(
       u,
-      v,
-      w,
       y,
-      z,
-      B,
-      C
-    ) : D.call(null, u, v, w, y, z, B, C);
+      A
+    ) : D.call(null, u, y, A);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, k = function(u, v, w, y, z, B, C, D) {
-    var E = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != E) return E.cljs$core$IFn$_invoke$arity$8 ? E.cljs$core$IFn$_invoke$arity$8(u, v, w, y, z, B, C, D) : E.call(null, u, v, w, y, z, B, C, D);
-    E = cljs.core._invoke._;
-    if (null != E) return E.cljs$core$IFn$_invoke$arity$8 ? E.cljs$core$IFn$_invoke$arity$8(u, v, w, y, z, B, C, D) : E.call(null, u, v, w, y, z, B, C, D);
+  }, e2 = function(u, y, A, D) {
+    var C = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != C) return C.cljs$core$IFn$_invoke$arity$4 ? C.cljs$core$IFn$_invoke$arity$4(u, y, A, D) : C.call(null, u, y, A, D);
+    C = cljs.core._invoke._;
+    if (null != C) return C.cljs$core$IFn$_invoke$arity$4 ? C.cljs$core$IFn$_invoke$arity$4(u, y, A, D) : C.call(null, u, y, A, D);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, l = function(u, v, w, y, z, B, C, D, E) {
+  }, f = function(u, y, A, D, C) {
+    var F = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != F) return F.cljs$core$IFn$_invoke$arity$5 ? F.cljs$core$IFn$_invoke$arity$5(u, y, A, D, C) : F.call(null, u, y, A, D, C);
+    F = cljs.core._invoke._;
+    if (null != F) return F.cljs$core$IFn$_invoke$arity$5 ? F.cljs$core$IFn$_invoke$arity$5(u, y, A, D, C) : F.call(null, u, y, A, D, C);
+    throw cljs.core.missing_protocol("IFn.-invoke", u);
+  }, g = function(u, y, A, D, C, F) {
     var G = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != G) return G.cljs$core$IFn$_invoke$arity$9 ? G.cljs$core$IFn$_invoke$arity$9(u, v, w, y, z, B, C, D, E) : G.call(null, u, v, w, y, z, B, C, D, E);
-    G = cljs.core._invoke._;
-    if (null != G) return G.cljs$core$IFn$_invoke$arity$9 ? G.cljs$core$IFn$_invoke$arity$9(u, v, w, y, z, B, C, D, E) : G.call(null, u, v, w, y, z, B, C, D, E);
-    throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, m = function(u, v, w, y, z, B, C, D, E, G) {
-    var H = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != H) return H.cljs$core$IFn$_invoke$arity$10 ? H.cljs$core$IFn$_invoke$arity$10(u, v, w, y, z, B, C, D, E, G) : H.call(null, u, v, w, y, z, B, C, D, E, G);
-    H = cljs.core._invoke._;
-    if (null != H) return H.cljs$core$IFn$_invoke$arity$10 ? H.cljs$core$IFn$_invoke$arity$10(u, v, w, y, z, B, C, D, E, G) : H.call(null, u, v, w, y, z, B, C, D, E, G);
-    throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, n = function(u, v, w, y, z, B, C, D, E, G, H) {
-    var I = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != I) return I.cljs$core$IFn$_invoke$arity$11 ? I.cljs$core$IFn$_invoke$arity$11(
-      u,
-      v,
-      w,
-      y,
-      z,
-      B,
-      C,
-      D,
-      E,
-      G,
-      H
-    ) : I.call(null, u, v, w, y, z, B, C, D, E, G, H);
-    I = cljs.core._invoke._;
-    if (null != I) return I.cljs$core$IFn$_invoke$arity$11 ? I.cljs$core$IFn$_invoke$arity$11(u, v, w, y, z, B, C, D, E, G, H) : I.call(null, u, v, w, y, z, B, C, D, E, G, H);
-    throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, p = function(u, v, w, y, z, B, C, D, E, G, H, I) {
-    var K = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != K) return K.cljs$core$IFn$_invoke$arity$12 ? K.cljs$core$IFn$_invoke$arity$12(u, v, w, y, z, B, C, D, E, G, H, I) : K.call(
+    if (null != G) return G.cljs$core$IFn$_invoke$arity$6 ? G.cljs$core$IFn$_invoke$arity$6(u, y, A, D, C, F) : G.call(
       null,
       u,
-      v,
-      w,
       y,
-      z,
-      B,
-      C,
+      A,
       D,
-      E,
-      G,
-      H,
-      I
+      C,
+      F
     );
+    G = cljs.core._invoke._;
+    if (null != G) return G.cljs$core$IFn$_invoke$arity$6 ? G.cljs$core$IFn$_invoke$arity$6(u, y, A, D, C, F) : G.call(null, u, y, A, D, C, F);
+    throw cljs.core.missing_protocol("IFn.-invoke", u);
+  }, h2 = function(u, y, A, D, C, F, G) {
+    var H = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != H) return H.cljs$core$IFn$_invoke$arity$7 ? H.cljs$core$IFn$_invoke$arity$7(u, y, A, D, C, F, G) : H.call(null, u, y, A, D, C, F, G);
+    H = cljs.core._invoke._;
+    if (null != H) return H.cljs$core$IFn$_invoke$arity$7 ? H.cljs$core$IFn$_invoke$arity$7(
+      u,
+      y,
+      A,
+      D,
+      C,
+      F,
+      G
+    ) : H.call(null, u, y, A, D, C, F, G);
+    throw cljs.core.missing_protocol("IFn.-invoke", u);
+  }, k = function(u, y, A, D, C, F, G, H) {
+    var I = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != I) return I.cljs$core$IFn$_invoke$arity$8 ? I.cljs$core$IFn$_invoke$arity$8(u, y, A, D, C, F, G, H) : I.call(null, u, y, A, D, C, F, G, H);
+    I = cljs.core._invoke._;
+    if (null != I) return I.cljs$core$IFn$_invoke$arity$8 ? I.cljs$core$IFn$_invoke$arity$8(u, y, A, D, C, F, G, H) : I.call(null, u, y, A, D, C, F, G, H);
+    throw cljs.core.missing_protocol("IFn.-invoke", u);
+  }, l = function(u, y, A, D, C, F, G, H, I) {
+    var K = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != K) return K.cljs$core$IFn$_invoke$arity$9 ? K.cljs$core$IFn$_invoke$arity$9(u, y, A, D, C, F, G, H, I) : K.call(null, u, y, A, D, C, F, G, H, I);
     K = cljs.core._invoke._;
-    if (null != K) return K.cljs$core$IFn$_invoke$arity$12 ? K.cljs$core$IFn$_invoke$arity$12(u, v, w, y, z, B, C, D, E, G, H, I) : K.call(null, u, v, w, y, z, B, C, D, E, G, H, I);
+    if (null != K) return K.cljs$core$IFn$_invoke$arity$9 ? K.cljs$core$IFn$_invoke$arity$9(u, y, A, D, C, F, G, H, I) : K.call(null, u, y, A, D, C, F, G, H, I);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, q = function(u, v, w, y, z, B, C, D, E, G, H, I, K) {
-    var M = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != M) return M.cljs$core$IFn$_invoke$arity$13 ? M.cljs$core$IFn$_invoke$arity$13(u, v, w, y, z, B, C, D, E, G, H, I, K) : M.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K);
-    M = cljs.core._invoke._;
-    if (null != M) return M.cljs$core$IFn$_invoke$arity$13 ? M.cljs$core$IFn$_invoke$arity$13(u, v, w, y, z, B, C, D, E, G, H, I, K) : M.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K);
+  }, m = function(u, y, A, D, C, F, G, H, I, K) {
+    var N = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != N) return N.cljs$core$IFn$_invoke$arity$10 ? N.cljs$core$IFn$_invoke$arity$10(u, y, A, D, C, F, G, H, I, K) : N.call(null, u, y, A, D, C, F, G, H, I, K);
+    N = cljs.core._invoke._;
+    if (null != N) return N.cljs$core$IFn$_invoke$arity$10 ? N.cljs$core$IFn$_invoke$arity$10(u, y, A, D, C, F, G, H, I, K) : N.call(null, u, y, A, D, C, F, G, H, I, K);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, r = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M) {
+  }, n = function(u, y, A, D, C, F, G, H, I, K, N) {
     var O = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != O) return O.cljs$core$IFn$_invoke$arity$14 ? O.cljs$core$IFn$_invoke$arity$14(u, v, w, y, z, B, C, D, E, G, H, I, K, M) : O.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M);
+    if (null != O) return O.cljs$core$IFn$_invoke$arity$11 ? O.cljs$core$IFn$_invoke$arity$11(
+      u,
+      y,
+      A,
+      D,
+      C,
+      F,
+      G,
+      H,
+      I,
+      K,
+      N
+    ) : O.call(null, u, y, A, D, C, F, G, H, I, K, N);
     O = cljs.core._invoke._;
-    if (null != O) return O.cljs$core$IFn$_invoke$arity$14 ? O.cljs$core$IFn$_invoke$arity$14(
-      u,
-      v,
-      w,
-      y,
-      z,
-      B,
-      C,
-      D,
-      E,
-      G,
-      H,
-      I,
-      K,
-      M
-    ) : O.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M);
+    if (null != O) return O.cljs$core$IFn$_invoke$arity$11 ? O.cljs$core$IFn$_invoke$arity$11(u, y, A, D, C, F, G, H, I, K, N) : O.call(null, u, y, A, D, C, F, G, H, I, K, N);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, t = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O) {
-    var P = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != P) return P.cljs$core$IFn$_invoke$arity$15 ? P.cljs$core$IFn$_invoke$arity$15(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O) : P.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O);
-    P = cljs.core._invoke._;
-    if (null != P) return P.cljs$core$IFn$_invoke$arity$15 ? P.cljs$core$IFn$_invoke$arity$15(
+  }, p = function(u, y, A, D, C, F, G, H, I, K, N, O) {
+    var w = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != w) return w.cljs$core$IFn$_invoke$arity$12 ? w.cljs$core$IFn$_invoke$arity$12(u, y, A, D, C, F, G, H, I, K, N, O) : w.call(
+      null,
       u,
-      v,
-      w,
       y,
-      z,
-      B,
-      C,
+      A,
       D,
-      E,
+      C,
+      F,
       G,
       H,
       I,
       K,
-      M,
+      N,
       O
-    ) : P.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O);
+    );
+    w = cljs.core._invoke._;
+    if (null != w) return w.cljs$core$IFn$_invoke$arity$12 ? w.cljs$core$IFn$_invoke$arity$12(u, y, A, D, C, F, G, H, I, K, N, O) : w.call(null, u, y, A, D, C, F, G, H, I, K, N, O);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, x = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P) {
-    var R = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != R) return R.cljs$core$IFn$_invoke$arity$16 ? R.cljs$core$IFn$_invoke$arity$16(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P) : R.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P);
-    R = cljs.core._invoke._;
-    if (null != R) return R.cljs$core$IFn$_invoke$arity$16 ? R.cljs$core$IFn$_invoke$arity$16(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P) : R.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P);
+  }, q = function(u, y, A, D, C, F, G, H, I, K, N, O, w) {
+    var x = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != x) return x.cljs$core$IFn$_invoke$arity$13 ? x.cljs$core$IFn$_invoke$arity$13(u, y, A, D, C, F, G, H, I, K, N, O, w) : x.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w);
+    x = cljs.core._invoke._;
+    if (null != x) return x.cljs$core$IFn$_invoke$arity$13 ? x.cljs$core$IFn$_invoke$arity$13(u, y, A, D, C, F, G, H, I, K, N, O, w) : x.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, A = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R) {
-    var S = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != S) return S.cljs$core$IFn$_invoke$arity$17 ? S.cljs$core$IFn$_invoke$arity$17(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R) : S.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R);
-    S = cljs.core._invoke._;
-    if (null != S) return S.cljs$core$IFn$_invoke$arity$17 ? S.cljs$core$IFn$_invoke$arity$17(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R) : S.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R);
+  }, r = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x) {
+    var z = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != z) return z.cljs$core$IFn$_invoke$arity$14 ? z.cljs$core$IFn$_invoke$arity$14(u, y, A, D, C, F, G, H, I, K, N, O, w, x) : z.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x);
+    z = cljs.core._invoke._;
+    if (null != z) return z.cljs$core$IFn$_invoke$arity$14 ? z.cljs$core$IFn$_invoke$arity$14(
+      u,
+      y,
+      A,
+      D,
+      C,
+      F,
+      G,
+      H,
+      I,
+      K,
+      N,
+      O,
+      w,
+      x
+    ) : z.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, F = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S) {
+  }, t = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z) {
+    var E = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != E) return E.cljs$core$IFn$_invoke$arity$15 ? E.cljs$core$IFn$_invoke$arity$15(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z) : E.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z);
+    E = cljs.core._invoke._;
+    if (null != E) return E.cljs$core$IFn$_invoke$arity$15 ? E.cljs$core$IFn$_invoke$arity$15(
+      u,
+      y,
+      A,
+      D,
+      C,
+      F,
+      G,
+      H,
+      I,
+      K,
+      N,
+      O,
+      w,
+      x,
+      z
+    ) : E.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z);
+    throw cljs.core.missing_protocol("IFn.-invoke", u);
+  }, v = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E) {
+    var M = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != M) return M.cljs$core$IFn$_invoke$arity$16 ? M.cljs$core$IFn$_invoke$arity$16(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E) : M.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E);
+    M = cljs.core._invoke._;
+    if (null != M) return M.cljs$core$IFn$_invoke$arity$16 ? M.cljs$core$IFn$_invoke$arity$16(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E) : M.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E);
+    throw cljs.core.missing_protocol("IFn.-invoke", u);
+  }, B = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M) {
+    var Q = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != Q) return Q.cljs$core$IFn$_invoke$arity$17 ? Q.cljs$core$IFn$_invoke$arity$17(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M) : Q.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M);
+    Q = cljs.core._invoke._;
+    if (null != Q) return Q.cljs$core$IFn$_invoke$arity$17 ? Q.cljs$core$IFn$_invoke$arity$17(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M) : Q.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M);
+    throw cljs.core.missing_protocol("IFn.-invoke", u);
+  }, J = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q) {
     var T = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != T) return T.cljs$core$IFn$_invoke$arity$18 ? T.cljs$core$IFn$_invoke$arity$18(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S) : T.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S);
+    if (null != T) return T.cljs$core$IFn$_invoke$arity$18 ? T.cljs$core$IFn$_invoke$arity$18(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q) : T.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q);
     T = cljs.core._invoke._;
     if (null != T) return T.cljs$core$IFn$_invoke$arity$18 ? T.cljs$core$IFn$_invoke$arity$18(
       u,
-      v,
-      w,
       y,
-      z,
-      B,
-      C,
+      A,
       D,
-      E,
+      C,
+      F,
       G,
       H,
       I,
       K,
-      M,
+      N,
       O,
-      P,
-      R,
-      S
-    ) : T.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S);
+      w,
+      x,
+      z,
+      E,
+      M,
+      Q
+    ) : T.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, J = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T) {
+  }, P = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T) {
     var U = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != U) return U.cljs$core$IFn$_invoke$arity$19 ? U.cljs$core$IFn$_invoke$arity$19(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T) : U.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T);
+    if (null != U) return U.cljs$core$IFn$_invoke$arity$19 ? U.cljs$core$IFn$_invoke$arity$19(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T) : U.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T);
     U = cljs.core._invoke._;
     if (null != U) return U.cljs$core$IFn$_invoke$arity$19 ? U.cljs$core$IFn$_invoke$arity$19(
       u,
-      v,
-      w,
       y,
-      z,
-      B,
-      C,
+      A,
       D,
-      E,
+      C,
+      F,
       G,
       H,
       I,
       K,
-      M,
+      N,
       O,
-      P,
-      R,
-      S,
+      w,
+      x,
+      z,
+      E,
+      M,
+      Q,
       T
-    ) : U.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T);
+    ) : U.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, N = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U) {
-    var W = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != W) return W.cljs$core$IFn$_invoke$arity$20 ? W.cljs$core$IFn$_invoke$arity$20(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U) : W.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U);
-    W = cljs.core._invoke._;
-    if (null != W) return W.cljs$core$IFn$_invoke$arity$20 ? W.cljs$core$IFn$_invoke$arity$20(
+  }, S = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U) {
+    var V = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != V) return V.cljs$core$IFn$_invoke$arity$20 ? V.cljs$core$IFn$_invoke$arity$20(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U) : V.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U);
+    V = cljs.core._invoke._;
+    if (null != V) return V.cljs$core$IFn$_invoke$arity$20 ? V.cljs$core$IFn$_invoke$arity$20(
       u,
-      v,
-      w,
       y,
-      z,
-      B,
-      C,
+      A,
       D,
-      E,
+      C,
+      F,
       G,
       H,
       I,
       K,
-      M,
+      N,
       O,
-      P,
-      R,
-      S,
+      w,
+      x,
+      z,
+      E,
+      M,
+      Q,
       T,
       U
-    ) : W.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U);
+    ) : V.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, Q = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W) {
+  }, R = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V) {
     var X = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != X) return X.cljs$core$IFn$_invoke$arity$21 ? X.cljs$core$IFn$_invoke$arity$21(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W) : X.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W);
+    if (null != X) return X.cljs$core$IFn$_invoke$arity$21 ? X.cljs$core$IFn$_invoke$arity$21(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V) : X.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V);
     X = cljs.core._invoke._;
-    if (null != X) return X.cljs$core$IFn$_invoke$arity$21 ? X.cljs$core$IFn$_invoke$arity$21(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W) : X.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W);
+    if (null != X) return X.cljs$core$IFn$_invoke$arity$21 ? X.cljs$core$IFn$_invoke$arity$21(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V) : X.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
-  }, V = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W, X) {
-    var Y = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
-    if (null != Y) return Y.cljs$core$IFn$_invoke$arity$22 ? Y.cljs$core$IFn$_invoke$arity$22(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W, X) : Y.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W, X);
-    Y = cljs.core._invoke._;
-    if (null != Y) return Y.cljs$core$IFn$_invoke$arity$22 ? Y.cljs$core$IFn$_invoke$arity$22(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W, X) : Y.call(null, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W, X);
+  }, Y = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V, X) {
+    var W = cljs.core._invoke[goog.typeOf(null == u ? null : u)];
+    if (null != W) return W.cljs$core$IFn$_invoke$arity$22 ? W.cljs$core$IFn$_invoke$arity$22(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V, X) : W.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V, X);
+    W = cljs.core._invoke._;
+    if (null != W) return W.cljs$core$IFn$_invoke$arity$22 ? W.cljs$core$IFn$_invoke$arity$22(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V, X) : W.call(null, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V, X);
     throw cljs.core.missing_protocol("IFn.-invoke", u);
   };
-  a2 = function(u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W, X) {
+  a2 = function(u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V, X) {
     switch (arguments.length) {
       case 1:
         return b2.call(this, u);
       case 2:
-        return c2.call(this, u, v);
+        return c2.call(this, u, y);
       case 3:
-        return d.call(this, u, v, w);
+        return d.call(this, u, y, A);
       case 4:
-        return e2.call(this, u, v, w, y);
+        return e2.call(this, u, y, A, D);
       case 5:
-        return f.call(this, u, v, w, y, z);
+        return f.call(this, u, y, A, D, C);
       case 6:
         return g.call(
           this,
           u,
-          v,
-          w,
           y,
-          z,
-          B
+          A,
+          D,
+          C,
+          F
         );
       case 7:
-        return h2.call(this, u, v, w, y, z, B, C);
+        return h2.call(this, u, y, A, D, C, F, G);
       case 8:
-        return k.call(this, u, v, w, y, z, B, C, D);
+        return k.call(this, u, y, A, D, C, F, G, H);
       case 9:
-        return l.call(this, u, v, w, y, z, B, C, D, E);
+        return l.call(this, u, y, A, D, C, F, G, H, I);
       case 10:
-        return m.call(this, u, v, w, y, z, B, C, D, E, G);
+        return m.call(this, u, y, A, D, C, F, G, H, I, K);
       case 11:
-        return n.call(this, u, v, w, y, z, B, C, D, E, G, H);
+        return n.call(this, u, y, A, D, C, F, G, H, I, K, N);
       case 12:
-        return p.call(this, u, v, w, y, z, B, C, D, E, G, H, I);
+        return p.call(this, u, y, A, D, C, F, G, H, I, K, N, O);
       case 13:
-        return q.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K);
+        return q.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w);
       case 14:
-        return r.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K, M);
+        return r.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w, x);
       case 15:
-        return t.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O);
+        return t.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z);
       case 16:
-        return x.call(
+        return v.call(
           this,
           u,
-          v,
-          w,
           y,
-          z,
-          B,
-          C,
+          A,
           D,
-          E,
+          C,
+          F,
           G,
           H,
           I,
           K,
-          M,
+          N,
           O,
-          P
+          w,
+          x,
+          z,
+          E
         );
       case 17:
-        return A.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R);
+        return B.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M);
       case 18:
-        return F.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S);
+        return J.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q);
       case 19:
-        return J.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T);
+        return P.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T);
       case 20:
-        return N.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U);
+        return S.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U);
       case 21:
-        return Q.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W);
+        return R.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V);
       case 22:
-        return V.call(this, u, v, w, y, z, B, C, D, E, G, H, I, K, M, O, P, R, S, T, U, W, X);
+        return Y.call(this, u, y, A, D, C, F, G, H, I, K, N, O, w, x, z, E, M, Q, T, U, V, X);
     }
     throw Error("Invalid arity: " + arguments.length);
   };
@@ -38159,13 +39946,13 @@ var cljs$core$IFn$_invoke$dyn_21700 = (function() {
   a2.cljs$core$IFn$_invoke$arity$13 = q;
   a2.cljs$core$IFn$_invoke$arity$14 = r;
   a2.cljs$core$IFn$_invoke$arity$15 = t;
-  a2.cljs$core$IFn$_invoke$arity$16 = x;
-  a2.cljs$core$IFn$_invoke$arity$17 = A;
-  a2.cljs$core$IFn$_invoke$arity$18 = F;
-  a2.cljs$core$IFn$_invoke$arity$19 = J;
-  a2.cljs$core$IFn$_invoke$arity$20 = N;
-  a2.cljs$core$IFn$_invoke$arity$21 = Q;
-  a2.cljs$core$IFn$_invoke$arity$22 = V;
+  a2.cljs$core$IFn$_invoke$arity$16 = v;
+  a2.cljs$core$IFn$_invoke$arity$17 = B;
+  a2.cljs$core$IFn$_invoke$arity$18 = J;
+  a2.cljs$core$IFn$_invoke$arity$19 = P;
+  a2.cljs$core$IFn$_invoke$arity$20 = S;
+  a2.cljs$core$IFn$_invoke$arity$21 = R;
+  a2.cljs$core$IFn$_invoke$arity$22 = Y;
   return a2;
 })();
 cljs.core._invoke = function(a2) {
@@ -38405,23 +40192,23 @@ cljs.core._invoke.cljs$core$IFn$_invoke$arity$15 = function(a2, b2, c2, d, e2, f
 cljs.core._invoke.cljs$core$IFn$_invoke$arity$16 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) {
   return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$16 ? a2.cljs$core$IFn$_invoke$arity$16(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t);
 };
-cljs.core._invoke.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) {
-  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$17 ? a2.cljs$core$IFn$_invoke$arity$17(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x);
+cljs.core._invoke.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) {
+  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$17 ? a2.cljs$core$IFn$_invoke$arity$17(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v);
 };
-cljs.core._invoke.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) {
-  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$18 ? a2.cljs$core$IFn$_invoke$arity$18(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A);
+cljs.core._invoke.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) {
+  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$18 ? a2.cljs$core$IFn$_invoke$arity$18(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B);
 };
-cljs.core._invoke.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) {
-  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$19 ? a2.cljs$core$IFn$_invoke$arity$19(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F);
+cljs.core._invoke.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) {
+  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$19 ? a2.cljs$core$IFn$_invoke$arity$19(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J);
 };
-cljs.core._invoke.cljs$core$IFn$_invoke$arity$20 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) {
-  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$20 ? a2.cljs$core$IFn$_invoke$arity$20(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J);
+cljs.core._invoke.cljs$core$IFn$_invoke$arity$20 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) {
+  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$20 ? a2.cljs$core$IFn$_invoke$arity$20(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P);
 };
-cljs.core._invoke.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) {
-  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$21 ? a2.cljs$core$IFn$_invoke$arity$21(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N);
+cljs.core._invoke.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) {
+  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$21 ? a2.cljs$core$IFn$_invoke$arity$21(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S);
 };
-cljs.core._invoke.cljs$core$IFn$_invoke$arity$22 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N, Q) {
-  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$22 ? a2.cljs$core$IFn$_invoke$arity$22(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N, Q) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N, Q);
+cljs.core._invoke.cljs$core$IFn$_invoke$arity$22 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S, R) {
+  return null != a2 && null != a2.cljs$core$IFn$_invoke$arity$22 ? a2.cljs$core$IFn$_invoke$arity$22(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S, R) : cljs$core$IFn$_invoke$dyn_21700(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S, R);
 };
 cljs.core._invoke.cljs$lang$maxFixedArity = 22;
 cljs.core.ICloneable = function() {
@@ -39783,28 +41570,28 @@ cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$15 = function(a2, b2, c2, d,
   return t.cljs$core$IFn$_invoke$arity$15 ? t.cljs$core$IFn$_invoke$arity$15(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r) : t.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r);
 };
 cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$16 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) {
-  var x = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
-  return x.cljs$core$IFn$_invoke$arity$16 ? x.cljs$core$IFn$_invoke$arity$16(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) : x.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t);
+  var v = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
+  return v.cljs$core$IFn$_invoke$arity$16 ? v.cljs$core$IFn$_invoke$arity$16(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) : v.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t);
 };
-cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) {
-  var A = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
-  return A.cljs$core$IFn$_invoke$arity$17 ? A.cljs$core$IFn$_invoke$arity$17(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) : A.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x);
+cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) {
+  var B = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
+  return B.cljs$core$IFn$_invoke$arity$17 ? B.cljs$core$IFn$_invoke$arity$17(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) : B.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v);
 };
-cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) {
-  var F = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
-  return F.cljs$core$IFn$_invoke$arity$18 ? F.cljs$core$IFn$_invoke$arity$18(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) : F.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A);
-};
-cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) {
+cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) {
   var J = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
-  return J.cljs$core$IFn$_invoke$arity$19 ? J.cljs$core$IFn$_invoke$arity$19(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) : J.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F);
+  return J.cljs$core$IFn$_invoke$arity$18 ? J.cljs$core$IFn$_invoke$arity$18(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) : J.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B);
 };
-cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$20 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) {
-  var N = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
-  return N.cljs$core$IFn$_invoke$arity$20 ? N.cljs$core$IFn$_invoke$arity$20(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) : N.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J);
+cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) {
+  var P = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
+  return P.cljs$core$IFn$_invoke$arity$19 ? P.cljs$core$IFn$_invoke$arity$19(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) : P.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J);
 };
-cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) {
-  var Q = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
-  return cljs.core.apply.cljs$core$IFn$_invoke$arity$22 ? cljs.core.apply.cljs$core$IFn$_invoke$arity$22(Q, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) : cljs.core.apply.call(null, Q, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N);
+cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$20 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) {
+  var S = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
+  return S.cljs$core$IFn$_invoke$arity$20 ? S.cljs$core$IFn$_invoke$arity$20(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) : S.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P);
+};
+cljs.core.Var.prototype.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) {
+  var R = this.val.cljs$core$IFn$_invoke$arity$0 ? this.val.cljs$core$IFn$_invoke$arity$0() : this.val.call(null);
+  return cljs.core.apply.cljs$core$IFn$_invoke$arity$22 ? cljs.core.apply.cljs$core$IFn$_invoke$arity$22(R, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) : cljs.core.apply.call(null, R, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S);
 };
 cljs.core.Var.getBasis = function() {
   return new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$12$val, cljs$cst$13$sym, cljs$cst$11$_meta], null);
@@ -40913,20 +42700,20 @@ cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$15 = function(a2, b2, c2,
 cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$16 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) {
   return this.afn.cljs$core$IFn$_invoke$arity$16 ? this.afn.cljs$core$IFn$_invoke$arity$16(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t);
 };
-cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) {
-  return this.afn.cljs$core$IFn$_invoke$arity$17 ? this.afn.cljs$core$IFn$_invoke$arity$17(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x);
+cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) {
+  return this.afn.cljs$core$IFn$_invoke$arity$17 ? this.afn.cljs$core$IFn$_invoke$arity$17(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v);
 };
-cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) {
-  return this.afn.cljs$core$IFn$_invoke$arity$18 ? this.afn.cljs$core$IFn$_invoke$arity$18(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A);
+cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) {
+  return this.afn.cljs$core$IFn$_invoke$arity$18 ? this.afn.cljs$core$IFn$_invoke$arity$18(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B);
 };
-cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) {
-  return this.afn.cljs$core$IFn$_invoke$arity$19 ? this.afn.cljs$core$IFn$_invoke$arity$19(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F);
+cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) {
+  return this.afn.cljs$core$IFn$_invoke$arity$19 ? this.afn.cljs$core$IFn$_invoke$arity$19(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J);
 };
-cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$20 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) {
-  return this.afn.cljs$core$IFn$_invoke$arity$20 ? this.afn.cljs$core$IFn$_invoke$arity$20(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J);
+cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$20 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) {
+  return this.afn.cljs$core$IFn$_invoke$arity$20 ? this.afn.cljs$core$IFn$_invoke$arity$20(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) : this.afn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P);
 };
-cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) {
-  return cljs.core.apply.cljs$core$IFn$_invoke$arity$22 ? cljs.core.apply.cljs$core$IFn$_invoke$arity$22(this.afn, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) : cljs.core.apply.call(null, this.afn, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N);
+cljs.core.MetaFn.prototype.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) {
+  return cljs.core.apply.cljs$core$IFn$_invoke$arity$22 ? cljs.core.apply.cljs$core$IFn$_invoke$arity$22(this.afn, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) : cljs.core.apply.call(null, this.afn, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S);
 };
 cljs.core.MetaFn.getBasis = function() {
   return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs$cst$22$afn, cljs$cst$20$meta], null);
@@ -43605,10 +45392,10 @@ cljs.core.apply_to = function(a2, b2, c2) {
   var t = cljs.core._rest(r);
   if (12 === b2) return a2.cljs$core$IFn$_invoke$arity$12 ? a2.cljs$core$IFn$_invoke$arity$12(c2, d, e2, f, g, h2, k, l, m, n, p, q) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q);
   r = cljs.core._first(t);
-  var x = cljs.core._rest(t);
+  var v = cljs.core._rest(t);
   if (13 === b2) return a2.cljs$core$IFn$_invoke$arity$13 ? a2.cljs$core$IFn$_invoke$arity$13(c2, d, e2, f, g, h2, k, l, m, n, p, q, r) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r);
-  t = cljs.core._first(x);
-  var A = cljs.core._rest(x);
+  t = cljs.core._first(v);
+  var B = cljs.core._rest(v);
   if (14 === b2) return a2.cljs$core$IFn$_invoke$arity$14 ? a2.cljs$core$IFn$_invoke$arity$14(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) : a2.call(
     null,
     c2,
@@ -43626,21 +45413,21 @@ cljs.core.apply_to = function(a2, b2, c2) {
     r,
     t
   );
-  x = cljs.core._first(A);
-  var F = cljs.core._rest(A);
-  if (15 === b2) return a2.cljs$core$IFn$_invoke$arity$15 ? a2.cljs$core$IFn$_invoke$arity$15(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x);
-  A = cljs.core._first(F);
-  var J = cljs.core._rest(F);
-  if (16 === b2) return a2.cljs$core$IFn$_invoke$arity$16 ? a2.cljs$core$IFn$_invoke$arity$16(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A);
-  F = cljs.core._first(J);
-  var N = cljs.core._rest(J);
-  if (17 === b2) return a2.cljs$core$IFn$_invoke$arity$17 ? a2.cljs$core$IFn$_invoke$arity$17(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F);
-  J = cljs.core._first(N);
-  var Q = cljs.core._rest(N);
-  if (18 === b2) return a2.cljs$core$IFn$_invoke$arity$18 ? a2.cljs$core$IFn$_invoke$arity$18(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J);
-  N = cljs.core._first(Q);
-  Q = cljs.core._rest(Q);
-  if (19 === b2) return a2.cljs$core$IFn$_invoke$arity$19 ? a2.cljs$core$IFn$_invoke$arity$19(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) : a2.call(
+  v = cljs.core._first(B);
+  var J = cljs.core._rest(B);
+  if (15 === b2) return a2.cljs$core$IFn$_invoke$arity$15 ? a2.cljs$core$IFn$_invoke$arity$15(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v);
+  B = cljs.core._first(J);
+  var P = cljs.core._rest(J);
+  if (16 === b2) return a2.cljs$core$IFn$_invoke$arity$16 ? a2.cljs$core$IFn$_invoke$arity$16(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B);
+  J = cljs.core._first(P);
+  var S = cljs.core._rest(P);
+  if (17 === b2) return a2.cljs$core$IFn$_invoke$arity$17 ? a2.cljs$core$IFn$_invoke$arity$17(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J);
+  P = cljs.core._first(S);
+  var R = cljs.core._rest(S);
+  if (18 === b2) return a2.cljs$core$IFn$_invoke$arity$18 ? a2.cljs$core$IFn$_invoke$arity$18(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P);
+  S = cljs.core._first(R);
+  R = cljs.core._rest(R);
+  if (19 === b2) return a2.cljs$core$IFn$_invoke$arity$19 ? a2.cljs$core$IFn$_invoke$arity$19(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) : a2.call(
     null,
     c2,
     d,
@@ -43656,15 +45443,15 @@ cljs.core.apply_to = function(a2, b2, c2) {
     q,
     r,
     t,
-    x,
-    A,
-    F,
+    v,
+    B,
     J,
-    N
+    P,
+    S
   );
-  var V = cljs.core._first(Q);
-  cljs.core._rest(Q);
-  if (20 === b2) return a2.cljs$core$IFn$_invoke$arity$20 ? a2.cljs$core$IFn$_invoke$arity$20(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N, V) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N, V);
+  var Y = cljs.core._first(R);
+  cljs.core._rest(R);
+  if (20 === b2) return a2.cljs$core$IFn$_invoke$arity$20 ? a2.cljs$core$IFn$_invoke$arity$20(c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S, Y) : a2.call(null, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S, Y);
   throw Error("Only up to 20 arguments supported on functions");
 };
 cljs.core.next_STAR_ = function(a2) {
@@ -43765,17 +45552,17 @@ cljs.core.apply_to_simple.cljs$core$IFn$_invoke$arity$6 = function(a2, b2, c2, d
   var t = cljs.core.next(r);
   if (null == t) return a2.cljs$core$IFn$_invoke$arity$13 ? a2.cljs$core$IFn$_invoke$arity$13(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q);
   r = cljs.core._first(t);
-  var x = cljs.core.next(t);
-  if (null == x) return a2.cljs$core$IFn$_invoke$arity$14 ? a2.cljs$core$IFn$_invoke$arity$14(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r);
-  t = cljs.core._first(x);
-  var A = cljs.core.next(x);
-  if (null == A) return a2.cljs$core$IFn$_invoke$arity$15 ? a2.cljs$core$IFn$_invoke$arity$15(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t);
-  x = cljs.core._first(A);
-  var F = cljs.core.next(A);
-  if (null == F) return a2.cljs$core$IFn$_invoke$arity$16 ? a2.cljs$core$IFn$_invoke$arity$16(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x);
-  A = cljs.core._first(F);
-  var J = cljs.core.next(F);
-  if (null == J) return a2.cljs$core$IFn$_invoke$arity$17 ? a2.cljs$core$IFn$_invoke$arity$17(
+  var v = cljs.core.next(t);
+  if (null == v) return a2.cljs$core$IFn$_invoke$arity$14 ? a2.cljs$core$IFn$_invoke$arity$14(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r);
+  t = cljs.core._first(v);
+  var B = cljs.core.next(v);
+  if (null == B) return a2.cljs$core$IFn$_invoke$arity$15 ? a2.cljs$core$IFn$_invoke$arity$15(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t);
+  v = cljs.core._first(B);
+  var J = cljs.core.next(B);
+  if (null == J) return a2.cljs$core$IFn$_invoke$arity$16 ? a2.cljs$core$IFn$_invoke$arity$16(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v);
+  B = cljs.core._first(J);
+  var P = cljs.core.next(J);
+  if (null == P) return a2.cljs$core$IFn$_invoke$arity$17 ? a2.cljs$core$IFn$_invoke$arity$17(
     b2,
     c2,
     d,
@@ -43791,20 +45578,20 @@ cljs.core.apply_to_simple.cljs$core$IFn$_invoke$arity$6 = function(a2, b2, c2, d
     q,
     r,
     t,
-    x,
-    A
-  ) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x, A);
-  F = cljs.core._first(J);
-  var N = cljs.core.next(J);
-  if (null == N) return a2.cljs$core$IFn$_invoke$arity$18 ? a2.cljs$core$IFn$_invoke$arity$18(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x, A, F) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x, A, F);
-  J = cljs.core._first(N);
-  var Q = cljs.core.next(N);
-  if (null == Q) return a2.cljs$core$IFn$_invoke$arity$19 ? a2.cljs$core$IFn$_invoke$arity$19(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x, A, F, J) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x, A, F, J);
-  N = cljs.core._first(Q);
-  Q = cljs.core.next(Q);
-  if (null == Q) return a2.cljs$core$IFn$_invoke$arity$20 ? a2.cljs$core$IFn$_invoke$arity$20(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x, A, F, J, N);
-  b2 = [b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, x, A, F, J, N];
-  for (c2 = Q; ; ) if (c2) b2.push(cljs.core._first(c2)), c2 = cljs.core.next(c2);
+    v,
+    B
+  ) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v, B);
+  J = cljs.core._first(P);
+  var S = cljs.core.next(P);
+  if (null == S) return a2.cljs$core$IFn$_invoke$arity$18 ? a2.cljs$core$IFn$_invoke$arity$18(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v, B, J) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v, B, J);
+  P = cljs.core._first(S);
+  var R = cljs.core.next(S);
+  if (null == R) return a2.cljs$core$IFn$_invoke$arity$19 ? a2.cljs$core$IFn$_invoke$arity$19(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v, B, J, P) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v, B, J, P);
+  S = cljs.core._first(R);
+  R = cljs.core.next(R);
+  if (null == R) return a2.cljs$core$IFn$_invoke$arity$20 ? a2.cljs$core$IFn$_invoke$arity$20(b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) : a2.call(a2, b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v, B, J, P, S);
+  b2 = [b2, c2, d, e2, g, f, h2, k, l, m, n, p, q, r, t, v, B, J, P, S];
+  for (c2 = R; ; ) if (c2) b2.push(cljs.core._first(c2)), c2 = cljs.core.next(c2);
   else break;
   return a2.apply(a2, b2);
 };
@@ -44585,8 +46372,8 @@ cljs.core.comp.cljs$core$IFn$_invoke$arity$3 = function(a2, b2, c2) {
         var t = null;
         if (3 < arguments.length) {
           t = 0;
-          for (var x = Array(arguments.length - 3); t < x.length; ) x[t] = arguments[t + 3], ++t;
-          t = new cljs.core.IndexedSeq(x, 0, null);
+          for (var v = Array(arguments.length - 3); t < v.length; ) v[t] = arguments[t + 3], ++t;
+          t = new cljs.core.IndexedSeq(v, 0, null);
         }
         return l.call(this, n, p, q, t);
       };
@@ -44794,8 +46581,8 @@ cljs.core.partial.cljs$core$IFn$_invoke$arity$3 = function(a2, b2, c2) {
         var t = null;
         if (3 < arguments.length) {
           t = 0;
-          for (var x = Array(arguments.length - 3); t < x.length; ) x[t] = arguments[t + 3], ++t;
-          t = new cljs.core.IndexedSeq(x, 0, null);
+          for (var v = Array(arguments.length - 3); t < v.length; ) v[t] = arguments[t + 3], ++t;
+          t = new cljs.core.IndexedSeq(v, 0, null);
         }
         return l.call(this, n, p, q, t);
       };
@@ -44862,13 +46649,13 @@ cljs.core.partial.cljs$core$IFn$_invoke$arity$4 = function(a2, b2, c2, d) {
       var m = function(p, q, r, t) {
         return cljs.core.apply.cljs$core$IFn$_invoke$arity$variadic(a2, b2, c2, d, p, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([q, r, t], 0));
       }, n = function(p, q, r, t) {
-        var x = null;
+        var v = null;
         if (3 < arguments.length) {
-          x = 0;
-          for (var A = Array(arguments.length - 3); x < A.length; ) A[x] = arguments[x + 3], ++x;
-          x = new cljs.core.IndexedSeq(A, 0, null);
+          v = 0;
+          for (var B = Array(arguments.length - 3); v < B.length; ) B[v] = arguments[v + 3], ++v;
+          v = new cljs.core.IndexedSeq(B, 0, null);
         }
-        return m.call(this, p, q, r, x);
+        return m.call(this, p, q, r, v);
       };
       n.cljs$lang$maxFixedArity = 3;
       n.cljs$lang$applyTo = function(p) {
@@ -45858,11 +47645,11 @@ cljs.core.every_pred.cljs$core$IFn$_invoke$arity$3 = function(a2, b2, c2) {
         return cljs.core.boolean$((function() {
           var r = d.cljs$core$IFn$_invoke$arity$3(m, n, p);
           return cljs.core.truth_(r) ? cljs.core.every_QMARK_(function(t) {
-            var x = a2.cljs$core$IFn$_invoke$arity$1 ? a2.cljs$core$IFn$_invoke$arity$1(t) : a2.call(null, t);
-            return cljs.core.truth_(x) ? (x = b2.cljs$core$IFn$_invoke$arity$1 ? b2.cljs$core$IFn$_invoke$arity$1(t) : b2.call(
+            var v = a2.cljs$core$IFn$_invoke$arity$1 ? a2.cljs$core$IFn$_invoke$arity$1(t) : a2.call(null, t);
+            return cljs.core.truth_(v) ? (v = b2.cljs$core$IFn$_invoke$arity$1 ? b2.cljs$core$IFn$_invoke$arity$1(t) : b2.call(
               null,
               t
-            ), cljs.core.truth_(x) ? c2.cljs$core$IFn$_invoke$arity$1 ? c2.cljs$core$IFn$_invoke$arity$1(t) : c2.call(null, t) : x) : x;
+            ), cljs.core.truth_(v) ? c2.cljs$core$IFn$_invoke$arity$1 ? c2.cljs$core$IFn$_invoke$arity$1(t) : c2.call(null, t) : v) : v;
           }, q) : r;
         })());
       }, l = function(m, n, p, q) {
@@ -45940,19 +47727,19 @@ cljs.core.every_pred.cljs$core$IFn$_invoke$arity$variadic = function(a2, b2, c2,
     }, l = (function() {
       var m = function(p, q, r, t) {
         return cljs.core.boolean$((function() {
-          var x = f.cljs$core$IFn$_invoke$arity$3(p, q, r);
-          return cljs.core.truth_(x) ? cljs.core.every_QMARK_(function(A) {
-            return cljs.core.every_QMARK_(A, t);
-          }, e2) : x;
+          var v = f.cljs$core$IFn$_invoke$arity$3(p, q, r);
+          return cljs.core.truth_(v) ? cljs.core.every_QMARK_(function(B) {
+            return cljs.core.every_QMARK_(B, t);
+          }, e2) : v;
         })());
       }, n = function(p, q, r, t) {
-        var x = null;
+        var v = null;
         if (3 < arguments.length) {
-          x = 0;
-          for (var A = Array(arguments.length - 3); x < A.length; ) A[x] = arguments[x + 3], ++x;
-          x = new cljs.core.IndexedSeq(A, 0, null);
+          v = 0;
+          for (var B = Array(arguments.length - 3); v < B.length; ) B[v] = arguments[v + 3], ++v;
+          v = new cljs.core.IndexedSeq(B, 0, null);
         }
-        return m.call(this, p, q, r, x);
+        return m.call(this, p, q, r, v);
       };
       n.cljs$lang$maxFixedArity = 3;
       n.cljs$lang$applyTo = function(p) {
@@ -46325,17 +48112,17 @@ cljs.core.some_fn.cljs$core$IFn$_invoke$arity$variadic = function(a2, b2, c2, d)
           q,
           r
         );
-        return cljs.core.truth_(p) ? p : cljs.core.some(function(x) {
-          return cljs.core.some(x, t);
+        return cljs.core.truth_(p) ? p : cljs.core.some(function(v) {
+          return cljs.core.some(v, t);
         }, e2);
       }, n = function(p, q, r, t) {
-        var x = null;
+        var v = null;
         if (3 < arguments.length) {
-          x = 0;
-          for (var A = Array(arguments.length - 3); x < A.length; ) A[x] = arguments[x + 3], ++x;
-          x = new cljs.core.IndexedSeq(A, 0, null);
+          v = 0;
+          for (var B = Array(arguments.length - 3); v < B.length; ) B[v] = arguments[v + 3], ++v;
+          v = new cljs.core.IndexedSeq(B, 0, null);
         }
-        return m.call(this, p, q, r, x);
+        return m.call(this, p, q, r, v);
       };
       n.cljs$lang$maxFixedArity = 3;
       n.cljs$lang$applyTo = function(p) {
@@ -53862,8 +55649,8 @@ cljs.core.juxt.cljs$core$IFn$_invoke$arity$3 = function(a2, b2, c2) {
         var t = null;
         if (3 < arguments.length) {
           t = 0;
-          for (var x = Array(arguments.length - 3); t < x.length; ) x[t] = arguments[t + 3], ++t;
-          t = new cljs.core.IndexedSeq(x, 0, null);
+          for (var v = Array(arguments.length - 3); t < v.length; ) v[t] = arguments[t + 3], ++t;
+          t = new cljs.core.IndexedSeq(v, 0, null);
         }
         return l.call(this, n, p, q, t);
       };
@@ -53937,18 +55724,18 @@ cljs.core.juxt.cljs$core$IFn$_invoke$arity$variadic = function(a2, b2, c2, d) {
         );
       }, cljs.core.PersistentVector.EMPTY, e2);
     }, m = (function() {
-      var n = function(q, r, t, x) {
-        return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(function(A, F) {
-          return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(A, cljs.core.apply.cljs$core$IFn$_invoke$arity$5(F, q, r, t, x));
+      var n = function(q, r, t, v) {
+        return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3(function(B, J) {
+          return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(B, cljs.core.apply.cljs$core$IFn$_invoke$arity$5(J, q, r, t, v));
         }, cljs.core.PersistentVector.EMPTY, e2);
-      }, p = function(q, r, t, x) {
-        var A = null;
+      }, p = function(q, r, t, v) {
+        var B = null;
         if (3 < arguments.length) {
-          A = 0;
-          for (var F = Array(arguments.length - 3); A < F.length; ) F[A] = arguments[A + 3], ++A;
-          A = new cljs.core.IndexedSeq(F, 0, null);
+          B = 0;
+          for (var J = Array(arguments.length - 3); B < J.length; ) J[B] = arguments[B + 3], ++B;
+          B = new cljs.core.IndexedSeq(J, 0, null);
         }
-        return n.call(this, q, r, t, A);
+        return n.call(this, q, r, t, B);
       };
       p.cljs$lang$maxFixedArity = 3;
       p.cljs$lang$applyTo = function(q) {
@@ -53956,9 +55743,9 @@ cljs.core.juxt.cljs$core$IFn$_invoke$arity$variadic = function(a2, b2, c2, d) {
         q = cljs.core.next(q);
         var t = cljs.core.first(q);
         q = cljs.core.next(q);
-        var x = cljs.core.first(q);
+        var v = cljs.core.first(q);
         q = cljs.core.rest(q);
-        return n(r, t, x, q);
+        return n(r, t, v, q);
       };
       p.cljs$core$IFn$_invoke$arity$variadic = n;
       return p;
@@ -53982,8 +55769,8 @@ cljs.core.juxt.cljs$core$IFn$_invoke$arity$variadic = function(a2, b2, c2, d) {
           var t = null;
           if (3 < arguments.length) {
             t = 0;
-            for (var x = Array(arguments.length - 3); t < x.length; ) x[t] = arguments[t + 3], ++t;
-            t = new cljs.core.IndexedSeq(x, 0, null);
+            for (var v = Array(arguments.length - 3); t < v.length; ) v[t] = arguments[t + 3], ++t;
+            t = new cljs.core.IndexedSeq(v, 0, null);
           }
           return m.cljs$core$IFn$_invoke$arity$variadic(n, p, q, t);
       }
@@ -55935,9 +57722,9 @@ cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$14 = function(a2, b2, c2
   ) : t.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q);
 };
 cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$15 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r) {
-  var t = this.dispatch_fn.cljs$core$IFn$_invoke$arity$15 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$15(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r), x = this.cljs$core$IMultiFn$_get_method$arity$2(null, t);
-  cljs.core.truth_(x) || cljs.core.throw_no_method_error(this.name, t);
-  return x.cljs$core$IFn$_invoke$arity$15 ? x.cljs$core$IFn$_invoke$arity$15(
+  var t = this.dispatch_fn.cljs$core$IFn$_invoke$arity$15 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$15(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r), v = this.cljs$core$IMultiFn$_get_method$arity$2(null, t);
+  cljs.core.truth_(v) || cljs.core.throw_no_method_error(this.name, t);
+  return v.cljs$core$IFn$_invoke$arity$15 ? v.cljs$core$IFn$_invoke$arity$15(
     a2,
     b2,
     c2,
@@ -55953,12 +57740,12 @@ cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$15 = function(a2, b2, c2
     p,
     q,
     r
-  ) : x.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r);
+  ) : v.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r);
 };
 cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$16 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) {
-  var x = this.dispatch_fn.cljs$core$IFn$_invoke$arity$16 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$16(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t), A = this.cljs$core$IMultiFn$_get_method$arity$2(null, x);
-  cljs.core.truth_(A) || cljs.core.throw_no_method_error(this.name, x);
-  return A.cljs$core$IFn$_invoke$arity$16 ? A.cljs$core$IFn$_invoke$arity$16(
+  var v = this.dispatch_fn.cljs$core$IFn$_invoke$arity$16 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$16(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t), B = this.cljs$core$IMultiFn$_get_method$arity$2(null, v);
+  cljs.core.truth_(B) || cljs.core.throw_no_method_error(this.name, v);
+  return B.cljs$core$IFn$_invoke$arity$16 ? B.cljs$core$IFn$_invoke$arity$16(
     a2,
     b2,
     c2,
@@ -55975,12 +57762,12 @@ cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$16 = function(a2, b2, c2
     q,
     r,
     t
-  ) : A.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t);
+  ) : B.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t);
 };
-cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) {
-  var A = this.dispatch_fn.cljs$core$IFn$_invoke$arity$17 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$17(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x), F = this.cljs$core$IMultiFn$_get_method$arity$2(null, A);
-  cljs.core.truth_(F) || cljs.core.throw_no_method_error(this.name, A);
-  return F.cljs$core$IFn$_invoke$arity$17 ? F.cljs$core$IFn$_invoke$arity$17(
+cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) {
+  var B = this.dispatch_fn.cljs$core$IFn$_invoke$arity$17 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$17(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v), J = this.cljs$core$IMultiFn$_get_method$arity$2(null, B);
+  cljs.core.truth_(J) || cljs.core.throw_no_method_error(this.name, B);
+  return J.cljs$core$IFn$_invoke$arity$17 ? J.cljs$core$IFn$_invoke$arity$17(
     a2,
     b2,
     c2,
@@ -55997,13 +57784,13 @@ cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$17 = function(a2, b2, c2
     q,
     r,
     t,
-    x
-  ) : F.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x);
+    v
+  ) : J.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v);
 };
-cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) {
-  var F = this.dispatch_fn.cljs$core$IFn$_invoke$arity$18 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$18(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A), J = this.cljs$core$IMultiFn$_get_method$arity$2(null, F);
-  cljs.core.truth_(J) || cljs.core.throw_no_method_error(this.name, F);
-  return J.cljs$core$IFn$_invoke$arity$18 ? J.cljs$core$IFn$_invoke$arity$18(
+cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) {
+  var J = this.dispatch_fn.cljs$core$IFn$_invoke$arity$18 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$18(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B), P = this.cljs$core$IMultiFn$_get_method$arity$2(null, J);
+  cljs.core.truth_(P) || cljs.core.throw_no_method_error(this.name, J);
+  return P.cljs$core$IFn$_invoke$arity$18 ? P.cljs$core$IFn$_invoke$arity$18(
     a2,
     b2,
     c2,
@@ -56020,14 +57807,14 @@ cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$18 = function(a2, b2, c2
     q,
     r,
     t,
-    x,
-    A
-  ) : J.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A);
+    v,
+    B
+  ) : P.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B);
 };
-cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) {
-  var J = this.dispatch_fn.cljs$core$IFn$_invoke$arity$19 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$19(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F), N = this.cljs$core$IMultiFn$_get_method$arity$2(null, J);
-  cljs.core.truth_(N) || cljs.core.throw_no_method_error(this.name, J);
-  return N.cljs$core$IFn$_invoke$arity$19 ? N.cljs$core$IFn$_invoke$arity$19(
+cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) {
+  var P = this.dispatch_fn.cljs$core$IFn$_invoke$arity$19 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$19(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J), S = this.cljs$core$IMultiFn$_get_method$arity$2(null, P);
+  cljs.core.truth_(S) || cljs.core.throw_no_method_error(this.name, P);
+  return S.cljs$core$IFn$_invoke$arity$19 ? S.cljs$core$IFn$_invoke$arity$19(
     a2,
     b2,
     c2,
@@ -56044,41 +57831,19 @@ cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$19 = function(a2, b2, c2
     q,
     r,
     t,
-    x,
-    A,
-    F
-  ) : N.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F);
-};
-cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$20 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) {
-  var N = this.dispatch_fn.cljs$core$IFn$_invoke$arity$20 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$20(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J), Q = this.cljs$core$IMultiFn$_get_method$arity$2(null, N);
-  cljs.core.truth_(Q) || cljs.core.throw_no_method_error(this.name, N);
-  return Q.cljs$core$IFn$_invoke$arity$20 ? Q.cljs$core$IFn$_invoke$arity$20(
-    a2,
-    b2,
-    c2,
-    d,
-    e2,
-    f,
-    g,
-    h2,
-    k,
-    l,
-    m,
-    n,
-    p,
-    q,
-    r,
-    t,
-    x,
-    A,
-    F,
+    v,
+    B,
     J
-  ) : Q.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J);
+  ) : S.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J);
 };
-cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N) {
-  var Q = cljs.core.apply.cljs$core$IFn$_invoke$arity$variadic(this.dispatch_fn, a2, b2, c2, d, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([e2, f, g, h2, k, l, m, n, p, q, r, t, x, A, F, J, N], 0)), V = this.cljs$core$IMultiFn$_get_method$arity$2(null, Q);
-  cljs.core.truth_(V) || cljs.core.throw_no_method_error(this.name, Q);
-  return cljs.core.apply.cljs$core$IFn$_invoke$arity$variadic(V, a2, b2, c2, d, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([
+cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$20 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) {
+  var S = this.dispatch_fn.cljs$core$IFn$_invoke$arity$20 ? this.dispatch_fn.cljs$core$IFn$_invoke$arity$20(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P) : this.dispatch_fn.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P), R = this.cljs$core$IMultiFn$_get_method$arity$2(null, S);
+  cljs.core.truth_(R) || cljs.core.throw_no_method_error(this.name, S);
+  return R.cljs$core$IFn$_invoke$arity$20 ? R.cljs$core$IFn$_invoke$arity$20(
+    a2,
+    b2,
+    c2,
+    d,
     e2,
     f,
     g,
@@ -56091,11 +57856,33 @@ cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2
     q,
     r,
     t,
-    x,
-    A,
-    F,
+    v,
+    B,
     J,
-    N
+    P
+  ) : R.call(null, a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P);
+};
+cljs.core.MultiFn.prototype.cljs$core$IFn$_invoke$arity$21 = function(a2, b2, c2, d, e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S) {
+  var R = cljs.core.apply.cljs$core$IFn$_invoke$arity$variadic(this.dispatch_fn, a2, b2, c2, d, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([e2, f, g, h2, k, l, m, n, p, q, r, t, v, B, J, P, S], 0)), Y = this.cljs$core$IMultiFn$_get_method$arity$2(null, R);
+  cljs.core.truth_(Y) || cljs.core.throw_no_method_error(this.name, R);
+  return cljs.core.apply.cljs$core$IFn$_invoke$arity$variadic(Y, a2, b2, c2, d, cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([
+    e2,
+    f,
+    g,
+    h2,
+    k,
+    l,
+    m,
+    n,
+    p,
+    q,
+    r,
+    t,
+    v,
+    B,
+    J,
+    P,
+    S
   ], 0));
 };
 cljs.core.MultiFn.prototype.cljs$core$IMultiFn$_prefer_method$arity$3 = function(a2, b2, c2) {
@@ -56798,7 +58585,7 @@ var cljs$cst$162$fn_STAR_ = new cljs.core.Symbol(null, "fn*", "fn*", -752876845,
 var cljs$cst$18$arr = new cljs.core.Symbol(null, "arr", "arr", 2115492975, null);
 var cljs$cst$149$case_STAR_ = new cljs.core.Symbol(null, "case*", "case*", -1938255072, null);
 var cljs$cst$119$kf = new cljs.core.Symbol(null, "kf", "kf", -1046348180, null);
-var cljs$cst$190$audioCaptureDefaults = new cljs.core.Keyword(null, "audioCaptureDefaults", "audioCaptureDefaults", 279928706);
+var cljs$cst$192$audioCaptureDefaults = new cljs.core.Keyword(null, "audioCaptureDefaults", "audioCaptureDefaults", 279928706);
 var cljs$cst$3$dup = new cljs.core.Keyword(null, "dup", "dup", 556298533);
 var cljs$cst$109$status = new cljs.core.Keyword(null, "status", "status", -1997798413);
 var cljs$cst$29$buf = new cljs.core.Symbol(null, "buf", "buf", 1426618187, null);
@@ -56813,7 +58600,7 @@ var cljs$cst$68$rear = new cljs.core.Symbol(null, "rear", "rear", -900164830, nu
 var cljs$cst$132$default_dispatch_val = new cljs.core.Symbol(null, "default-dispatch-val", "default-dispatch-val", -1231201266, null);
 var cljs$cst$52$f = new cljs.core.Symbol(null, "f", "f", 43394975, null);
 var cljs$cst$150$defrecord_STAR_ = new cljs.core.Symbol(null, "defrecord*", "defrecord*", -1936366207, null);
-var cljs$cst$193$e2ee = new cljs.core.Keyword(null, "e2ee", "e2ee", 1504854248);
+var cljs$cst$195$e2ee = new cljs.core.Keyword(null, "e2ee", "e2ee", 1504854248);
 var cljs$cst$95$tree = new cljs.core.Symbol(
   null,
   "tree",
@@ -56822,7 +58609,7 @@ var cljs$cst$95$tree = new cljs.core.Symbol(
   null
 );
 var cljs$cst$19$i = new cljs.core.Symbol(null, "i", "i", 253690212, null);
-var cljs$cst$192$publishDefaults = new cljs.core.Keyword(null, "publishDefaults", "publishDefaults", 400440205);
+var cljs$cst$194$publishDefaults = new cljs.core.Keyword(null, "publishDefaults", "publishDefaults", 400440205);
 var cljs$cst$35$_seq = new cljs.core.Symbol(null, "_seq", "_seq", -449557847, null);
 var cljs$cst$141$message = new cljs.core.Keyword(null, "message", "message", -406056002);
 var cljs$cst$99$hash_map = new cljs.core.Symbol(null, "hash-map", "hash-map", -439030950, null);
@@ -56864,97 +58651,103 @@ var cljs$cst$126$keyword_fn = new cljs.core.Keyword(null, "keyword-fn", "keyword
 var cljs$cst$65$fseq = new cljs.core.Symbol(null, "fseq", "fseq", -1466412450, null);
 var cljs$cst$74$fields = new cljs.core.Symbol(null, "fields", "fields", -291534703, null);
 var cljs$cst$178$default = new cljs.core.Keyword(null, "default", "default", -1987822328);
+var cljs$cst$191$ts = new cljs.core.Keyword(null, "ts", "ts", 1617209904);
 var cljs$cst$127$keywordize_keys = new cljs.core.Keyword(null, "keywordize-keys", "keywordize-keys", 1310784252);
 var cljs$cst$146$clojure_DOT_error_SLASH_phase = new cljs.core.Keyword("clojure.error", "phase", "clojure.error/phase", 275140358);
 var cljs$cst$104$cljs_DOT_core_SLASH_none = new cljs.core.Keyword("cljs.core", "none", "cljs.core/none", 926646439);
-var cljs$cst$49$prev = new cljs.core.Symbol(null, "prev", "prev", 43462301, null);
-var cljs$cst$154$loop_STAR_ = new cljs.core.Symbol(
+var cljs$cst$49$prev = new cljs.core.Symbol(
   null,
-  "loop*",
-  "loop*",
-  615029416,
+  "prev",
+  "prev",
+  43462301,
   null
 );
+var cljs$cst$154$loop_STAR_ = new cljs.core.Symbol(null, "loop*", "loop*", 615029416, null);
 var cljs$cst$121$meta21469 = new cljs.core.Symbol(null, "meta21469", "meta21469", -905533801, null);
-var cljs$cst$191$videoCaptureDefaults = new cljs.core.Keyword(null, "videoCaptureDefaults", "videoCaptureDefaults", -1680380597);
+var cljs$cst$193$videoCaptureDefaults = new cljs.core.Keyword(null, "videoCaptureDefaults", "videoCaptureDefaults", -1680380597);
 var cljs$cst$170$def = new cljs.core.Symbol(null, "def", "def", 597100991, null);
 var cljs$cst$161$js_STAR_ = new cljs.core.Symbol(null, "js*", "js*", -1134233646, null);
-var cljs$cst$55$edit = new cljs.core.Symbol(null, "edit", "edit", -1302639, null);
-var cljs$cst$92$left = new cljs.core.Symbol(
+var cljs$cst$55$edit = new cljs.core.Symbol(
   null,
-  "left",
-  "left",
-  1241415590,
+  "edit",
+  "edit",
+  -1302639,
   null
 );
+var cljs$cst$92$left = new cljs.core.Symbol(null, "left", "left", 1241415590, null);
 var cljs$cst$80$len = new cljs.core.Symbol(null, "len", "len", -1230778691, null);
 var cljs$cst$164$set_BANG_ = new cljs.core.Symbol(null, "set!", "set!", 250714521, null);
 var cljs$cst$38$iters = new cljs.core.Symbol(null, "iters", "iters", 719353031, null);
 var cljs$cst$20$meta = new cljs.core.Symbol(null, "meta", "meta", -1154898805, null);
 var cljs$cst$23$first = new cljs.core.Symbol(null, "first", "first", 996428481, null);
-var cljs$cst$168$catch = new cljs.core.Symbol(null, "catch", "catch", -1616370245, null);
+var cljs$cst$168$catch = new cljs.core.Symbol(
+  null,
+  "catch",
+  "catch",
+  -1616370245,
+  null
+);
 var cljs$cst$64$node = new cljs.core.Symbol(null, "node", "node", -2073234571, null);
 var cljs$cst$101$tree_map = new cljs.core.Symbol(null, "tree-map", "tree-map", 1373073049, null);
 var cljs$cst$103$chunk_next = new cljs.core.Symbol(null, "chunk-next", "chunk-next", -547810434, null);
 var cljs$cst$129$descendants = new cljs.core.Keyword(null, "descendants", "descendants", 1824886031);
 var cljs$cst$117$somef = new cljs.core.Symbol(null, "somef", "somef", 1017941162, null);
-var cljs$cst$8$str = new cljs.core.Symbol(null, "str", "str", -1564826950, null);
-var cljs$cst$69$keys = new cljs.core.Symbol(
+var cljs$cst$8$str = new cljs.core.Symbol(
   null,
-  "keys",
-  "keys",
-  -1586012071,
+  "str",
+  "str",
+  -1564826950,
   null
 );
+var cljs$cst$69$keys = new cljs.core.Symbol(null, "keys", "keys", -1586012071, null);
 var cljs$cst$98$cljs_DOT_core_SLASH_not_found = new cljs.core.Keyword("cljs.core", "not-found", "cljs.core/not-found", -1572889185);
 var cljs$cst$116$map__21467 = new cljs.core.Symbol(null, "map__21467", "map__21467", 1063037960, null);
 var cljs$cst$189$bindings = new cljs.core.Symbol(null, "bindings", "bindings", -1383038577, null);
 var cljs$cst$61$root = new cljs.core.Symbol(null, "root", "root", 1191874074, null);
-var cljs$cst$73$base_count = new cljs.core.Symbol(null, "base-count", "base-count", -1180647182, null);
+var cljs$cst$73$base_count = new cljs.core.Symbol(
+  null,
+  "base-count",
+  "base-count",
+  -1180647182,
+  null
+);
 var cljs$cst$9$_hash = new cljs.core.Symbol(null, "_hash", "_hash", -2130838312, null);
 var cljs$cst$171$ok = new cljs.core.Keyword(null, "ok", "ok", 967785236);
 var cljs$cst$108$val = new cljs.core.Keyword(null, "val", "val", 128701612);
 var cljs$cst$91$ascending_QMARK_ = new cljs.core.Symbol(null, "ascending?", "ascending?", -1938452653, null);
 var cljs$cst$71$update_count = new cljs.core.Symbol(null, "update-count", "update-count", -411982269, null);
-var cljs$cst$186$thread = new cljs.core.Keyword(null, "thread", "thread", 947001524);
+var cljs$cst$186$thread = new cljs.core.Keyword(
+  null,
+  "thread",
+  "thread",
+  947001524
+);
 var cljs$cst$47$validator = new cljs.core.Keyword(null, "validator", "validator", -1966190681);
 var cljs$cst$56$base = new cljs.core.Symbol(null, "base", "base", 1825810849, null);
 var cljs$cst$133$hierarchy = new cljs.core.Symbol(null, "hierarchy", "hierarchy", 587061186, null);
 var cljs$cst$113$xform = new cljs.core.Symbol(null, "xform", "xform", -85179481, null);
 var cljs$cst$188$bindings = new cljs.core.Keyword(null, "bindings", "bindings", 1271397192);
 var cljs$cst$102$step = new cljs.core.Symbol(null, "step", "step", -1365547645, null);
-var cljs$cst$39$buffer = new cljs.core.Symbol(
-  null,
-  "buffer",
-  "buffer",
-  -2037140571,
-  null
-);
+var cljs$cst$39$buffer = new cljs.core.Symbol(null, "buffer", "buffer", -2037140571, null);
 var cljs$cst$96$mseq = new cljs.core.Symbol(null, "mseq", "mseq", 1602647196, null);
 var cljs$cst$131$dispatch_fn = new cljs.core.Symbol(null, "dispatch-fn", "dispatch-fn", -1401088155, null);
 var cljs$cst$36$_next = new cljs.core.Symbol(null, "_next", "_next", 101877036, null);
 var cljs$cst$40$completed = new cljs.core.Symbol(null, "completed", "completed", 1154475024, null);
 var cljs$cst$5$sb = new cljs.core.Symbol(null, "sb", "sb", -1249746442, null);
-var cljs$cst$174$form = new cljs.core.Symbol(
-  null,
-  "form",
-  "form",
-  16469056,
-  null
-);
+var cljs$cst$174$form = new cljs.core.Symbol(null, "form", "form", 16469056, null);
 var cljs$cst$31$off = new cljs.core.Symbol(null, "off", "off", -2047994980, null);
 var cljs$cst$0$flush_on_newline = new cljs.core.Keyword(null, "flush-on-newline", "flush-on-newline", -151457939);
 var cljs$cst$59$cnt = new cljs.core.Symbol(null, "cnt", "cnt", 1924510325, null);
 var cljs$cst$163$recur = new cljs.core.Symbol(null, "recur", "recur", 1202958259, null);
 var cljs$cst$21$ci = new cljs.core.Symbol(null, "ci", "ci", 2049808339, null);
-var cljs$cst$15$value = new cljs.core.Symbol(null, "value", "value", 1946509744, null);
-var cljs$cst$32$chunk = new cljs.core.Symbol(
+var cljs$cst$15$value = new cljs.core.Symbol(
   null,
-  "chunk",
-  "chunk",
-  449371907,
+  "value",
+  "value",
+  1946509744,
   null
 );
+var cljs$cst$32$chunk = new cljs.core.Symbol(null, "chunk", "chunk", 449371907, null);
 var cljs$cst$50$current = new cljs.core.Symbol(null, "current", "current", 552492924, null);
 var cljs$cst$153$finally = new cljs.core.Symbol(null, "finally", "finally", -1065347064, null);
 var cljs$cst$67$front = new cljs.core.Symbol(null, "front", "front", 117022539, null);
@@ -56972,62 +58765,61 @@ var cljs$cst$82$next_iter = new cljs.core.Symbol(null, "next-iter", "next-iter",
 var cljs$cst$173$tag = new cljs.core.Symbol(null, "tag", "tag", 350170304, null);
 var cljs$cst$88$seen = new cljs.core.Symbol(null, "seen", "seen", 1121531738, null);
 var cljs$cst$83$bitmap = new cljs.core.Symbol(null, "bitmap", "bitmap", 501334601, null);
-var cljs$cst$183$promesa_DOT_core_SLASH_default = new cljs.core.Keyword("promesa.core", "default", "promesa.core/default", 1773193826);
+var cljs$cst$183$promesa_DOT_core_SLASH_default = new cljs.core.Keyword(
+  "promesa.core",
+  "default",
+  "promesa.core/default",
+  1773193826
+);
 var cljs$cst$48$all = new cljs.core.Symbol(null, "all", "all", -1762306027, null);
 var cljs$cst$54$seed = new cljs.core.Symbol(null, "seed", "seed", 1709144854, null);
 var cljs$cst$140$cljs_DOT_core_SLASH_ExceptionInfo = new cljs.core.Symbol("cljs.core", "ExceptionInfo", "cljs.core/ExceptionInfo", 701839050, null);
 var cljs$cst$175$ns = new cljs.core.Keyword(null, "ns", "ns", 441598760);
 var cljs$cst$187$vthread = new cljs.core.Keyword(null, "vthread", "vthread", 441141075);
-var cljs$cst$85$nodes = new cljs.core.Symbol(null, "nodes", "nodes", -459054278, null);
+var cljs$cst$85$nodes = new cljs.core.Symbol(
+  null,
+  "nodes",
+  "nodes",
+  -459054278,
+  null
+);
 var cljs$cst$156$letfn_STAR_ = new cljs.core.Symbol(null, "letfn*", "letfn*", -110097810, null);
 var cljs$cst$167$quote = new cljs.core.Symbol(null, "quote", "quote", 1377916282, null);
 var cljs$cst$44$state = new cljs.core.Symbol(null, "state", "state", -348086572, null);
 var cljs$cst$128$parents = new cljs.core.Keyword(null, "parents", "parents", -2027538891);
 var cljs$cst$42$sourceIter = new cljs.core.Symbol(null, "sourceIter", "sourceIter", 1068220306, null);
-var cljs$cst$43$multi = new cljs.core.Symbol(null, "multi", "multi", 1450238522, null);
-var cljs$cst$13$sym = new cljs.core.Symbol(
+var cljs$cst$43$multi = new cljs.core.Symbol(
   null,
-  "sym",
-  "sym",
-  195671222,
+  "multi",
+  "multi",
+  1450238522,
   null
 );
+var cljs$cst$13$sym = new cljs.core.Symbol(null, "sym", "sym", 195671222, null);
 var cljs$cst$177$meta21720 = new cljs.core.Symbol(null, "meta21720", "meta21720", -1585142957, null);
 var cljs$cst$112$cljs_DOT_core_SLASH_halt = new cljs.core.Keyword("cljs.core", "halt", "cljs.core/halt", -1049036715);
 var cljs$cst$87$root_iter = new cljs.core.Symbol(null, "root-iter", "root-iter", 1974672108, null);
 var cljs$cst$124$kf = new cljs.core.Keyword(null, "kf", "kf", 1608087589);
-var cljs$cst$77$editable_QMARK_ = new cljs.core.Symbol(null, "editable?", "editable?", -164945806, null);
-var cljs$cst$118$vf = new cljs.core.Symbol(
+var cljs$cst$77$editable_QMARK_ = new cljs.core.Symbol(
   null,
-  "vf",
-  "vf",
-  1319108258,
+  "editable?",
+  "editable?",
+  -164945806,
   null
 );
+var cljs$cst$118$vf = new cljs.core.Symbol(null, "vf", "vf", 1319108258, null);
 var cljs$cst$66$riter = new cljs.core.Symbol(null, "riter", "riter", -237834262, null);
 var cljs$cst$90$stack = new cljs.core.Symbol(null, "stack", "stack", 847125597, null);
 var cljs$cst$60$shift = new cljs.core.Symbol(null, "shift", "shift", -1657295705, null);
 var cljs$cst$33$more = new cljs.core.Symbol(null, "more", "more", -418290273, null);
 var cljs$cst$115$p__21466 = new cljs.core.Symbol(null, "p__21466", "p__21466", -1911229020, null);
-var cljs$cst$81$next_entry = new cljs.core.Symbol(
-  null,
-  "next-entry",
-  "next-entry",
-  1091342476,
-  null
-);
+var cljs$cst$81$next_entry = new cljs.core.Symbol(null, "next-entry", "next-entry", 1091342476, null);
 var cljs$cst$34$meta20626 = new cljs.core.Symbol(null, "meta20626", "meta20626", 1582380296, null);
 var cljs$cst$28$fn = new cljs.core.Symbol(null, "fn", "fn", 465265323, null);
 var cljs$cst$30$end = new cljs.core.Symbol(null, "end", "end", 1372345569, null);
 var cljs$cst$75$ext_map_iter = new cljs.core.Symbol(null, "ext-map-iter", "ext-map-iter", -1215982757, null);
 var cljs$cst$185$resolved_QMARK_ = new cljs.core.Keyword(null, "resolved?", "resolved?", 862515389);
-var cljs$cst$137$cached_hierarchy = new cljs.core.Symbol(
-  null,
-  "cached-hierarchy",
-  "cached-hierarchy",
-  -1085460203,
-  null
-);
+var cljs$cst$137$cached_hierarchy = new cljs.core.Symbol(null, "cached-hierarchy", "cached-hierarchy", -1085460203, null);
 var cljs$cst$184$rejections = new cljs.core.Keyword(null, "rejections", "rejections", -1620899911);
 var cljs$cst$22$afn = new cljs.core.Symbol(null, "afn", "afn", 216963467, null);
 var cljs$cst$45$validator = new cljs.core.Symbol(null, "validator", "validator", -325659154, null);
@@ -57040,31 +58832,32 @@ var cljs$cst$169$throw = new cljs.core.Symbol(null, "throw", "throw", 595905694,
 var cljs$cst$27$fqn = new cljs.core.Symbol(null, "fqn", "fqn", -1749334463, null);
 var cljs$cst$86$nil_val = new cljs.core.Symbol(null, "nil-val", "nil-val", -513933559, null);
 var cljs$cst$139$type = new cljs.core.Keyword(null, "type", "type", 1174270348);
-var cljs$cst$94$comp = new cljs.core.Symbol(
-  null,
-  "comp",
-  "comp",
-  -1462482139,
-  null
-);
+var cljs$cst$94$comp = new cljs.core.Symbol(null, "comp", "comp", -1462482139, null);
 var cljs$cst$144$trace = new cljs.core.Keyword(null, "trace", "trace", -1082747415);
 var cljs$cst$106$alt_impl = new cljs.core.Keyword(null, "alt-impl", "alt-impl", 670969595);
 var cljs$cst$147$phase = new cljs.core.Keyword(null, "phase", "phase", 575722892);
 var cljs$cst$110$ready = new cljs.core.Keyword(null, "ready", "ready", 1086465795);
 var cljs$cst$12$val = new cljs.core.Symbol(null, "val", "val", 1769233139, null);
-var cljs$cst$166$var = new cljs.core.Symbol(null, "var", "var", 870848730, null);
-var cljs$cst$120$initk = new cljs.core.Symbol(
+var cljs$cst$166$var = new cljs.core.Symbol(
   null,
-  "initk",
-  "initk",
-  -52811460,
+  "var",
+  "var",
+  870848730,
   null
 );
+var cljs$cst$120$initk = new cljs.core.Symbol(null, "initk", "initk", -52811460, null);
 var cljs$cst$145$cause = new cljs.core.Keyword(null, "cause", "cause", 231901252);
+var cljs$cst$190$bytes = new cljs.core.Keyword(null, "bytes", "bytes", 1175866680);
 var cljs$cst$157$if = new cljs.core.Symbol(null, "if", "if", 1181717262, null);
 var cljs$cst$114$coll = new cljs.core.Symbol(null, "coll", "coll", -1006698606, null);
 var cljs$cst$53$prev_seed = new cljs.core.Symbol(null, "prev-seed", "prev-seed", 2126381367, null);
-var cljs$cst$51$next = new cljs.core.Symbol(null, "next", "next", 1522830042, null);
+var cljs$cst$51$next = new cljs.core.Symbol(
+  null,
+  "next",
+  "next",
+  1522830042,
+  null
+);
 var cljs$cst$70$strobj = new cljs.core.Symbol(null, "strobj", "strobj", 1088091283, null);
 var clojure = { string: {} };
 clojure.string.seq_reverse = function(a2) {
@@ -59252,48 +61045,48 @@ promesa.core.any.cljs$core$IFn$_invoke$arity$2 = function(a2, b2) {
         null,
         m
       );
-      promesa.protocols._fnly(promesa.protocols._promise(n), /* @__PURE__ */ (function(r, t, x, A, F, J, N, Q) {
-        return function(V, u) {
-          Q.promesa$protocols$ILock$_lock_BANG_$arity$1(null);
+      promesa.protocols._fnly(promesa.protocols._promise(n), /* @__PURE__ */ (function(r, t, v, B, J, P, S, R) {
+        return function(Y, u) {
+          R.promesa$protocols$ILock$_lock_BANG_$arity$1(null);
           try {
             if (cljs.core.truth_(u)) {
-              if (cljs.core.truth_(cljs$cst$185$resolved_QMARK_.cljs$core$IFn$_invoke$arity$1(cljs.core.deref(N)))) return null;
-              var v = N.cljs$core$IVolatile$_vreset_BANG_$arity$2(null, (/* @__PURE__ */ (function(B, C, D, E, G, H, I, K) {
-                return function(M) {
+              if (cljs.core.truth_(cljs$cst$185$resolved_QMARK_.cljs$core$IFn$_invoke$arity$1(cljs.core.deref(S)))) return null;
+              var y = S.cljs$core$IVolatile$_vreset_BANG_$arity$2(null, (/* @__PURE__ */ (function(F, G, H, I, K, N, O, w) {
+                return function(x) {
                   return cljs.core.update.cljs$core$IFn$_invoke$arity$4(cljs.core.update.cljs$core$IFn$_invoke$arity$4(
-                    M,
+                    x,
                     cljs$cst$111$pending,
                     cljs.core.disj,
-                    G
+                    K
                   ), cljs$cst$184$rejections, cljs.core.conj, u);
                 };
-              })(r, t, x, A, F, J, N, Q))(N.cljs$core$IDeref$_deref$arity$1(null)));
-              if (cljs.core.seq(cljs$cst$111$pending.cljs$core$IFn$_invoke$arity$1(v))) return null;
+              })(r, t, v, B, J, P, S, R))(S.cljs$core$IDeref$_deref$arity$1(null)));
+              if (cljs.core.seq(cljs$cst$111$pending.cljs$core$IFn$_invoke$arity$1(y))) return null;
               if (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$183$promesa_DOT_core_SLASH_default)) {
-                var w = cljs.core.ex_info.cljs$core$IFn$_invoke$arity$2("No promises resolved", new cljs.core.PersistentArrayMap(
+                var A = cljs.core.ex_info.cljs$core$IFn$_invoke$arity$2("No promises resolved", new cljs.core.PersistentArrayMap(
                   null,
                   1,
-                  [cljs$cst$184$rejections, cljs$cst$184$rejections.cljs$core$IFn$_invoke$arity$1(v)],
+                  [cljs$cst$184$rejections, cljs$cst$184$rejections.cljs$core$IFn$_invoke$arity$1(y)],
                   null
                 ));
-                return g.cljs$core$IFn$_invoke$arity$1 ? g.cljs$core$IFn$_invoke$arity$1(w) : g.call(null, w);
+                return g.cljs$core$IFn$_invoke$arity$1 ? g.cljs$core$IFn$_invoke$arity$1(A) : g.call(null, A);
               }
               return f.cljs$core$IFn$_invoke$arity$1 ? f.cljs$core$IFn$_invoke$arity$1(b2) : f.call(null, b2);
             }
-            if (cljs.core.truth_(cljs$cst$185$resolved_QMARK_.cljs$core$IFn$_invoke$arity$1(cljs.core.deref(N)))) return null;
-            var y = N.cljs$core$IVolatile$_vreset_BANG_$arity$2(null, (/* @__PURE__ */ (function(B, C, D, E, G, H, I, K) {
-              return function(M) {
+            if (cljs.core.truth_(cljs$cst$185$resolved_QMARK_.cljs$core$IFn$_invoke$arity$1(cljs.core.deref(S)))) return null;
+            var D = S.cljs$core$IVolatile$_vreset_BANG_$arity$2(null, (/* @__PURE__ */ (function(F, G, H, I, K, N, O, w) {
+              return function(x) {
                 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(
-                  M,
+                  x,
                   cljs$cst$185$resolved_QMARK_,
                   true
-                ), cljs$cst$111$pending, cljs.core.disj, G);
+                ), cljs$cst$111$pending, cljs.core.disj, K);
               };
-            })(r, t, x, A, F, J, N, Q))(N.cljs$core$IDeref$_deref$arity$1(null))), z = cljs.core.__destructure_map(y);
-            cljs.core.get.cljs$core$IFn$_invoke$arity$2(z, cljs$cst$111$pending);
-            return f.cljs$core$IFn$_invoke$arity$1 ? f.cljs$core$IFn$_invoke$arity$1(V) : f.call(null, V);
+            })(r, t, v, B, J, P, S, R))(S.cljs$core$IDeref$_deref$arity$1(null))), C = cljs.core.__destructure_map(D);
+            cljs.core.get.cljs$core$IFn$_invoke$arity$2(C, cljs$cst$111$pending);
+            return f.cljs$core$IFn$_invoke$arity$1 ? f.cljs$core$IFn$_invoke$arity$1(Y) : f.call(null, Y);
           } finally {
-            Q.promesa$protocols$ILock$_unlock_BANG_$arity$1(null);
+            R.promesa$protocols$ILock$_unlock_BANG_$arity$1(null);
           }
         };
       })(h2, k, l, m, n, c2, d, e2));
@@ -59302,46 +61095,46 @@ promesa.core.any.cljs$core$IFn$_invoke$arity$2 = function(a2, b2) {
       var p = cljs.core.seq(h2);
       if (p) {
         var q = p;
-        cljs.core.chunked_seq_QMARK_(q) ? (h2 = cljs.core.chunk_first(q), l = cljs.core.chunk_rest(q), k = h2, q = cljs.core.count(h2), h2 = l, l = q) : (n = cljs.core.first(q), promesa.protocols._fnly(promesa.protocols._promise(n), /* @__PURE__ */ (function(r, t, x, A, F, J, N, Q, V, u) {
-          return function(v, w) {
+        cljs.core.chunked_seq_QMARK_(q) ? (h2 = cljs.core.chunk_first(q), l = cljs.core.chunk_rest(q), k = h2, q = cljs.core.count(h2), h2 = l, l = q) : (n = cljs.core.first(q), promesa.protocols._fnly(promesa.protocols._promise(n), /* @__PURE__ */ (function(r, t, v, B, J, P, S, R, Y, u) {
+          return function(y, A) {
             u.promesa$protocols$ILock$_lock_BANG_$arity$1(null);
             try {
-              if (cljs.core.truth_(w)) {
-                if (cljs.core.truth_(cljs$cst$185$resolved_QMARK_.cljs$core$IFn$_invoke$arity$1(cljs.core.deref(V)))) return null;
-                var y = V.cljs$core$IVolatile$_vreset_BANG_$arity$2(null, (/* @__PURE__ */ (function(D, E, G, H, I, K, M, O, P, R) {
-                  return function(S) {
+              if (cljs.core.truth_(A)) {
+                if (cljs.core.truth_(cljs$cst$185$resolved_QMARK_.cljs$core$IFn$_invoke$arity$1(cljs.core.deref(Y)))) return null;
+                var D = Y.cljs$core$IVolatile$_vreset_BANG_$arity$2(null, (/* @__PURE__ */ (function(H, I, K, N, O, w, x, z, E, M) {
+                  return function(Q) {
                     return cljs.core.update.cljs$core$IFn$_invoke$arity$4(cljs.core.update.cljs$core$IFn$_invoke$arity$4(
-                      S,
+                      Q,
                       cljs$cst$111$pending,
                       cljs.core.disj,
-                      I
-                    ), cljs$cst$184$rejections, cljs.core.conj, w);
+                      O
+                    ), cljs$cst$184$rejections, cljs.core.conj, A);
                   };
-                })(r, t, x, A, F, J, N, Q, V, u))(V.cljs$core$IDeref$_deref$arity$1(null)));
-                if (cljs.core.seq(cljs$cst$111$pending.cljs$core$IFn$_invoke$arity$1(y))) return null;
+                })(r, t, v, B, J, P, S, R, Y, u))(Y.cljs$core$IDeref$_deref$arity$1(null)));
+                if (cljs.core.seq(cljs$cst$111$pending.cljs$core$IFn$_invoke$arity$1(D))) return null;
                 if (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(b2, cljs$cst$183$promesa_DOT_core_SLASH_default)) {
-                  var z = cljs.core.ex_info.cljs$core$IFn$_invoke$arity$2("No promises resolved", new cljs.core.PersistentArrayMap(
+                  var C = cljs.core.ex_info.cljs$core$IFn$_invoke$arity$2("No promises resolved", new cljs.core.PersistentArrayMap(
                     null,
                     1,
-                    [cljs$cst$184$rejections, cljs$cst$184$rejections.cljs$core$IFn$_invoke$arity$1(y)],
+                    [cljs$cst$184$rejections, cljs$cst$184$rejections.cljs$core$IFn$_invoke$arity$1(D)],
                     null
                   ));
-                  return g.cljs$core$IFn$_invoke$arity$1 ? g.cljs$core$IFn$_invoke$arity$1(z) : g.call(null, z);
+                  return g.cljs$core$IFn$_invoke$arity$1 ? g.cljs$core$IFn$_invoke$arity$1(C) : g.call(null, C);
                 }
                 return f.cljs$core$IFn$_invoke$arity$1 ? f.cljs$core$IFn$_invoke$arity$1(b2) : f.call(null, b2);
               }
-              if (cljs.core.truth_(cljs$cst$185$resolved_QMARK_.cljs$core$IFn$_invoke$arity$1(cljs.core.deref(V)))) return null;
-              var B = V.cljs$core$IVolatile$_vreset_BANG_$arity$2(null, (/* @__PURE__ */ (function(D, E, G, H, I, K, M, O, P, R) {
-                return function(S) {
+              if (cljs.core.truth_(cljs$cst$185$resolved_QMARK_.cljs$core$IFn$_invoke$arity$1(cljs.core.deref(Y)))) return null;
+              var F = Y.cljs$core$IVolatile$_vreset_BANG_$arity$2(null, (/* @__PURE__ */ (function(H, I, K, N, O, w, x, z, E, M) {
+                return function(Q) {
                   return cljs.core.update.cljs$core$IFn$_invoke$arity$4(cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(
-                    S,
+                    Q,
                     cljs$cst$185$resolved_QMARK_,
                     true
-                  ), cljs$cst$111$pending, cljs.core.disj, I);
+                  ), cljs$cst$111$pending, cljs.core.disj, O);
                 };
-              })(r, t, x, A, F, J, N, Q, V, u))(V.cljs$core$IDeref$_deref$arity$1(null))), C = cljs.core.__destructure_map(B);
-              cljs.core.get.cljs$core$IFn$_invoke$arity$2(C, cljs$cst$111$pending);
-              return f.cljs$core$IFn$_invoke$arity$1 ? f.cljs$core$IFn$_invoke$arity$1(v) : f.call(null, v);
+              })(r, t, v, B, J, P, S, R, Y, u))(Y.cljs$core$IDeref$_deref$arity$1(null))), G = cljs.core.__destructure_map(F);
+              cljs.core.get.cljs$core$IFn$_invoke$arity$2(G, cljs$cst$111$pending);
+              return f.cljs$core$IFn$_invoke$arity$1 ? f.cljs$core$IFn$_invoke$arity$1(y) : f.call(null, y);
             } finally {
               u.promesa$protocols$ILock$_unlock_BANG_$arity$1(null);
             }
@@ -59664,8 +61457,35 @@ paradise.engine.matrix.call_driver.decode_base64_key = function(a2) {
   else break;
   return c2;
 };
-paradise.engine.matrix.call_driver.microphone_capture_options = function() {
-  return { echoCancellation: true, noiseSuppression: false, autoGainControl: true, channelCount: 1, sampleRate: 48e3 };
+paradise.engine.matrix.call_driver.microphone_capture_options = function(a2) {
+  return { echoCancellation: cljs.core.truth_(cljs.core.truth_(a2) ? null != a2.echoCancellation : a2) ? cljs.core.boolean$(a2.echoCancellation) : true, noiseSuppression: cljs.core.truth_(cljs.core.truth_(a2) ? null != a2.noiseSuppression : a2) ? cljs.core.boolean$(a2.noiseSuppression) : false, autoGainControl: cljs.core.truth_(cljs.core.truth_(a2) ? null != a2.autoGainControl : a2) ? cljs.core.boolean$(a2.autoGainControl) : true, channelCount: 1, sampleRate: 48e3 };
+};
+paradise.engine.matrix.call_driver.video_capture_defaults = function(a2) {
+  return cljs.core.truth_(a2) ? { resolution: { width: (function() {
+    var b2 = a2.width;
+    return cljs.core.truth_(b2) ? b2 : 1280;
+  })(), height: (function() {
+    var b2 = a2.height;
+    return cljs.core.truth_(b2) ? b2 : 720;
+  })(), frameRate: (function() {
+    var b2 = a2.frameRate;
+    return cljs.core.truth_(b2) ? b2 : 30;
+  })() } } : { resolution: VideoPresets.hd720 };
+};
+paradise.engine.matrix.call_driver.screen_share_capture_options = function(a2) {
+  var b2 = { audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }, systemAudio: "include" };
+  if (cljs.core.truth_(a2)) {
+    var c2 = a2.width, d = a2.height;
+    a2 = a2.frameRate;
+    if (cljs.core.truth_(cljs.core.truth_(c2) ? c2 : cljs.core.truth_(d) ? d : a2)) {
+      var e2 = {};
+      cljs.core.truth_(c2) && (e2.width = Number(c2));
+      cljs.core.truth_(d) && (e2.height = Number(d));
+      cljs.core.truth_(a2) && (e2.frameRate = Number(a2));
+      b2.resolution = e2;
+    }
+  }
+  return b2;
 };
 paradise.engine.matrix.call_driver.clear_stale_audio_device_BANG_ = function(a2) {
   try {
@@ -59696,27 +61516,27 @@ paradise.engine.matrix.call_driver.collect_participant_tiles = function(a2) {
   var b2 = [], c2 = Track.Source.Microphone, d = Track.Source.Camera, e2 = Track.Source.ScreenShare, f = Track.Source.ScreenShareAudio, g = function(h2, k) {
     if (cljs.core.truth_(h2)) {
       var l = (function() {
-        var Q = cljs.core.not_empty(h2.identity);
-        return cljs.core.truth_(Q) ? Q : "unknown";
+        var R = cljs.core.not_empty(h2.identity);
+        return cljs.core.truth_(R) ? R : "unknown";
       })(), m = (function() {
-        var Q = paradise.engine.matrix.call_driver.extract_matrix_user_id(l);
-        return cljs.core.truth_(Q) ? Q : l;
+        var R = paradise.engine.matrix.call_driver.extract_matrix_user_id(l);
+        return cljs.core.truth_(R) ? R : l;
       })(), n = (function() {
-        var Q = cljs.core.not_empty(h2.name);
-        return cljs.core.truth_(Q) ? Q : m;
-      })(), p = cljs.core.boolean$(h2.isSpeaking), q = h2.getTrackPublication(c2), r = h2.getTrackPublication(d), t = h2.getTrackPublication(e2), x = h2.getTrackPublication(f), A = null == q ? null : q.track, F = null == r ? null : r.track, J = null == t ? null : t.track, N = null == x ? null : x.track;
-      A = null == A ? null : A.mediaStreamTrack;
-      F = null == F ? null : F.mediaStreamTrack;
+        var R = cljs.core.not_empty(h2.name);
+        return cljs.core.truth_(R) ? R : m;
+      })(), p = cljs.core.boolean$(h2.isSpeaking), q = h2.getTrackPublication(c2), r = h2.getTrackPublication(d), t = h2.getTrackPublication(e2), v = h2.getTrackPublication(f), B = null == q ? null : q.track, J = null == r ? null : r.track, P = null == t ? null : t.track, S = null == v ? null : v.track;
+      B = null == B ? null : B.mediaStreamTrack;
       J = null == J ? null : J.mediaStreamTrack;
-      N = null == N ? null : N.mediaStreamTrack;
+      P = null == P ? null : P.mediaStreamTrack;
+      S = null == S ? null : S.mediaStreamTrack;
       q = cljs.core.truth_(q) ? cljs.core.boolean$(q.isMuted) : true;
       r = cljs.core.truth_(r) ? cljs.core.boolean$(r.isMuted) : true;
-      x = cljs.core.truth_(x) ? cljs.core.boolean$(x.isMuted) : true;
-      b2.push({ "audio-muted?": q, "display-name": n, id: [cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), ":camera"].join(""), "audio-track": A, "video-muted?": r, "user-id": m, "local?": k, "participant-id": l, source: "camera", "speaking?": p, "video-track": F });
-      return cljs.core.truth_(cljs.core.truth_(t) ? cljs.core.truth_(J) ? cljs.core.not(t.isMuted) : J : t) ? b2.push({ "audio-muted?": x, "display-name": [
+      v = cljs.core.truth_(v) ? cljs.core.boolean$(v.isMuted) : true;
+      b2.push({ "audio-muted?": q, "display-name": n, id: [cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), ":camera"].join(""), "audio-track": B, "video-muted?": r, "user-id": m, "local?": k, "participant-id": l, source: "camera", "speaking?": p, "video-track": J });
+      return cljs.core.truth_(cljs.core.truth_(t) ? cljs.core.truth_(P) ? cljs.core.not(t.isMuted) : P : t) ? b2.push({ "audio-muted?": v, "display-name": [
         cljs.core.str.cljs$core$IFn$_invoke$arity$1(n),
         " (Screen)"
-      ].join(""), id: [cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), ":screen-share"].join(""), "audio-track": N, "video-muted?": false, "user-id": m, "local?": k, "participant-id": l, source: "screen-share", "speaking?": false, "video-track": J }) : null;
+      ].join(""), id: [cljs.core.str.cljs$core$IFn$_invoke$arity$1(l), ":screen-share"].join(""), "audio-track": S, "video-muted?": false, "user-id": m, "local?": k, "participant-id": l, source: "screen-share", "speaking?": false, "video-track": P }) : null;
     }
     return null;
   };
@@ -59756,148 +61576,238 @@ paradise.engine.matrix.call_driver.unpublish_manual_screen_audio_BANG_ = functio
   return cljs.core.truth_(a2) ? (a2 = a2.track, cljs.core.truth_(a2) ? b2.unpublishTrack(a2, true) : null) : null;
 };
 paradise.engine.matrix.call_driver.createCallDriver = function(a2) {
-  var b2 = a2.sessionConfig, c2 = b2.url, d = b2.token, e2 = a2.encoderWorker, f = a2.getAudioProcessor, g = a2.onParticipantsChanged, h2 = a2.onLocalMediaChanged, k = a2.onConnected, l = a2.onDisconnected, m = a2.onDataReceived, n = a2.onError, p = cljs.core.truth_(e2) ? new BaseKeyProvider({ ratchetWindowSize: 10, keyringSize: 256 }) : null;
+  var b2 = a2.sessionConfig, c2 = b2.url, d = b2.token, e2 = a2.encoderWorker, f = a2.getAudioProcessor, g = a2.getVideoProcessor, h2 = a2.onParticipantsChanged, k = a2.onLocalMediaChanged, l = a2.onConnected, m = a2.onDisconnected, n = a2.onDataReceived, p = a2.onCallStats, q = a2.onError, r = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.core.truth_(b2) ? b2.audioConstraints : null), t = cljs.core.truth_(b2) ? b2.videoConstraints : null, v = cljs.core.truth_(b2) ? b2.screenShareConstraints : null, B = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(false), J = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(null), P = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$190$bytes, 0, cljs$cst$191$ts, 0], null)), S = cljs.core.truth_(e2) ? new BaseKeyProvider({ ratchetWindowSize: 10, keyringSize: 256 }) : null;
   a2 = (function() {
-    var v = new cljs.core.PersistentArrayMap(null, 3, [
-      cljs$cst$190$audioCaptureDefaults,
-      paradise.engine.matrix.call_driver.microphone_capture_options(),
-      cljs$cst$191$videoCaptureDefaults,
-      { resolution: VideoPresets.hd1080 },
-      cljs$cst$192$publishDefaults,
+    var w = new cljs.core.PersistentArrayMap(null, 3, [
+      cljs$cst$192$audioCaptureDefaults,
+      paradise.engine.matrix.call_driver.microphone_capture_options(cljs.core.deref(r)),
+      cljs$cst$193$videoCaptureDefaults,
+      paradise.engine.matrix.call_driver.video_capture_defaults(t),
+      cljs$cst$194$publishDefaults,
       { simulcast: false, videoCodec: "vp8" }
-    ], null), w = cljs.core, y = w.truth_;
-    var z = cljs.core.truth_(p) ? e2 : p;
-    return y.call(w, z) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(v, cljs$cst$193$e2ee, { keyProvider: p, worker: e2 }) : v;
+    ], null), x = cljs.core, z = x.truth_;
+    var E = cljs.core.truth_(S) ? e2 : S;
+    return z.call(x, E) ? cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(w, cljs$cst$195$e2ee, { keyProvider: S, worker: e2 }) : w;
   })();
-  var q = new Room(cljs.core.clj__GT_js(a2)), r = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.core.PersistentArrayMap.EMPTY), t = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.core.PersistentArrayMap.EMPTY), x = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(null), A = (function() {
-    var v = function(y) {
-      cljs.core.truth_(g) && (y = paradise.engine.matrix.call_driver.collect_participant_tiles(q), g.cljs$core$IFn$_invoke$arity$1 ? g.cljs$core$IFn$_invoke$arity$1(y) : g.call(null, y));
-      y = q.localParticipant;
-      return cljs.core.truth_(y) && cljs.core.truth_(h2) ? (y = { audio: cljs.core.boolean$(y.isMicrophoneEnabled), video: cljs.core.boolean$(y.isCameraEnabled), "screen-sharing": cljs.core.boolean$(y.isScreenShareEnabled) }, h2.cljs$core$IFn$_invoke$arity$1 ? h2.cljs$core$IFn$_invoke$arity$1(y) : h2.call(null, y)) : null;
-    }, w = function(y) {
-      var z = null;
-      if (0 < arguments.length) {
-        z = 0;
-        for (var B = Array(arguments.length - 0); z < B.length; ) B[z] = arguments[z + 0], ++z;
-        z = new cljs.core.IndexedSeq(B, 0, null);
-      }
-      return v.call(this, z);
-    };
-    w.cljs$lang$maxFixedArity = 0;
-    w.cljs$lang$applyTo = function(y) {
-      y = cljs.core.seq(y);
-      return v(y);
-    };
-    w.cljs$core$IFn$_invoke$arity$variadic = v;
-    return w;
-  })(), F = function(v) {
-    var w = q.localParticipant;
-    if (cljs.core.truth_(w)) {
-      var y = cljs.core.get.cljs$core$IFn$_invoke$arity$2(
-        cljs.core.deref(t),
-        v
-      );
-      cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(t, cljs.core.dissoc, v);
-      return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.then.cljs$core$IFn$_invoke$arity$2(promesa.core.all(cljs.core.keep.cljs$core$IFn$_invoke$arity$2(function(z) {
-        z = z.track;
-        return cljs.core.truth_(z) ? w.unpublishTrack(z, true) : null;
-      }, y)), function(z) {
-        return A();
+  var R = new Room(cljs.core.clj__GT_js(a2)), Y = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.core.PersistentArrayMap.EMPTY), u = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.core.PersistentArrayMap.EMPTY), y = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(null), A = function() {
+    var w = cljs.core.deref(J);
+    cljs.core.truth_(w) && (clearInterval(w), cljs.core.reset_BANG_(J, null));
+    return cljs.core.reset_BANG_(P, new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$190$bytes, 0, cljs$cst$191$ts, 0], null));
+  }, D = function() {
+    A();
+    return cljs.core.truth_(p) ? cljs.core.reset_BANG_(J, setInterval(function() {
+      var w = (function() {
+        var z = R.engine;
+        return null == z ? null : z.pcManager;
+      })(), x = (function() {
+        var z = null == w ? null : w.publisher;
+        z = null == z ? null : z.pc;
+        if (cljs.core.truth_(z)) return z;
+        z = null == w ? null : w.subscriber;
+        return null == z ? null : z.pc;
+      })();
+      return cljs.core.truth_(cljs.core.truth_(x) ? cljs.core.fn_QMARK_(x.getStats) : x) ? promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.then.cljs$core$IFn$_invoke$arity$2(x.getStats(), function(z) {
+        var E = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(null), M = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(null), Q = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(0), T = /* @__PURE__ */ new Map();
+        z.forEach(function(W) {
+          switch (W.type) {
+            case "codec":
+              var aa = W.mimeType;
+              return cljs.core.truth_(aa) ? T.set(W.id, clojure.string.replace(aa, /^(audio|video)\//, "")) : null;
+            case "candidate-pair":
+              return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(W.state, "succeeded") && "number" === typeof W.currentRoundTripTime ? cljs.core.reset_BANG_(E, Math.round(1e3 * W.currentRoundTripTime)) : null;
+            case "outbound-rtp":
+              "number" === typeof W.bytesSent && cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(Q, cljs.core._PLUS_, W.bytesSent);
+              aa = cljs.core;
+              var ba = aa.truth_;
+              var Z = (Z = null == cljs.core.deref(M)) ? W.codecId : Z;
+              return ba.call(aa, Z) ? cljs.core.reset_BANG_(M, W.codecId) : null;
+            case "inbound-rtp":
+              return "number" === typeof W.bytesReceived ? cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(Q, cljs.core._PLUS_, W.bytesReceived) : null;
+            default:
+              return null;
+          }
+        });
+        z = performance.now();
+        var U = cljs.core.deref(P), V = cljs.core.deref(Q);
+        U = 0 < cljs$cst$191$ts.cljs$core$IFn$_invoke$arity$1(U) && z > cljs$cst$191$ts.cljs$core$IFn$_invoke$arity$1(U) && V >= cljs$cst$190$bytes.cljs$core$IFn$_invoke$arity$1(U) ? Math.round(8 * (V - cljs$cst$190$bytes.cljs$core$IFn$_invoke$arity$1(U)) / ((z - cljs$cst$191$ts.cljs$core$IFn$_invoke$arity$1(U)) / 1e3 * 1e3)) : null;
+        var X = (function() {
+          var W = cljs.core.truth_(cljs.core.deref(M)) ? T.get(cljs.core.deref(M)) : null;
+          return cljs.core.truth_(W) ? W : "opus";
+        })();
+        cljs.core.reset_BANG_(P, new cljs.core.PersistentArrayMap(null, 2, [cljs$cst$190$bytes, V, cljs$cst$191$ts, z], null));
+        return null != cljs.core.deref(E) || null != U ? (z = { "rtt-ms": cljs.core.deref(E), codec: X, "bitrate-kbps": U }, p.cljs$core$IFn$_invoke$arity$1 ? p.cljs$core$IFn$_invoke$arity$1(z) : p.call(null, z)) : null;
       }), function(z) {
-        return A();
+        return null;
+      }) : null;
+    }, 3e3)) : null;
+  }, C = (function() {
+    var w = function(z) {
+      cljs.core.truth_(h2) && (z = paradise.engine.matrix.call_driver.collect_participant_tiles(R), h2.cljs$core$IFn$_invoke$arity$1 ? h2.cljs$core$IFn$_invoke$arity$1(z) : h2.call(null, z));
+      z = R.localParticipant;
+      return cljs.core.truth_(z) && cljs.core.truth_(k) ? (z = { audio: cljs.core.boolean$(z.isMicrophoneEnabled), video: cljs.core.boolean$(z.isCameraEnabled), "screen-sharing": cljs.core.boolean$(z.isScreenShareEnabled) }, k.cljs$core$IFn$_invoke$arity$1 ? k.cljs$core$IFn$_invoke$arity$1(z) : k.call(null, z)) : null;
+    }, x = function(z) {
+      var E = null;
+      if (0 < arguments.length) {
+        E = 0;
+        for (var M = Array(arguments.length - 0); E < M.length; ) M[E] = arguments[E + 0], ++E;
+        E = new cljs.core.IndexedSeq(M, 0, null);
+      }
+      return w.call(this, E);
+    };
+    x.cljs$lang$maxFixedArity = 0;
+    x.cljs$lang$applyTo = function(z) {
+      z = cljs.core.seq(z);
+      return w(z);
+    };
+    x.cljs$core$IFn$_invoke$arity$variadic = w;
+    return x;
+  })(), F = function(w) {
+    var x = R.localParticipant;
+    if (cljs.core.truth_(x)) {
+      var z = cljs.core.get.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(u), w);
+      cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(
+        u,
+        cljs.core.dissoc,
+        w
+      );
+      return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.then.cljs$core$IFn$_invoke$arity$2(promesa.core.all(cljs.core.keep.cljs$core$IFn$_invoke$arity$2(function(E) {
+        E = E.track;
+        return cljs.core.truth_(E) ? x.unpublishTrack(E, true) : null;
+      }, z)), function(E) {
+        return C();
+      }), function(E) {
+        return C();
       });
     }
     return promesa.core.resolved(null);
-  }, J = function(v) {
-    if (cljs.core.truth_(cljs.core.truth_(v) ? f : v)) {
-      if (cljs.core.truth_(v.getProcessor())) return null;
-      var w = f.cljs$core$IFn$_invoke$arity$0 ? f.cljs$core$IFn$_invoke$arity$0() : f.call(null);
-      return cljs.core.truth_(w) ? promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(v.setProcessor(w), function(y) {
-        return cljs.core.truth_(n) ? n.cljs$core$IFn$_invoke$arity$2 ? n.cljs$core$IFn$_invoke$arity$2("processor", y) : n.call(null, "processor", y) : null;
+  }, G = function(w) {
+    if (cljs.core.truth_(cljs.core.truth_(w) ? f : w)) {
+      if (cljs.core.truth_(w.getProcessor())) return null;
+      var x = f.cljs$core$IFn$_invoke$arity$0 ? f.cljs$core$IFn$_invoke$arity$0() : f.call(null);
+      return cljs.core.truth_(x) ? promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(w.setProcessor(x), function(z) {
+        return cljs.core.truth_(q) ? q.cljs$core$IFn$_invoke$arity$2 ? q.cljs$core$IFn$_invoke$arity$2("processor", z) : q.call(null, "processor", z) : null;
       }) : null;
+    }
+    return null;
+  }, H = function(w) {
+    if (cljs.core.truth_(cljs.core.truth_(w) ? g : w)) {
+      var x = g.cljs$core$IFn$_invoke$arity$0 ? g.cljs$core$IFn$_invoke$arity$0() : g.call(null);
+      if (cljs.core.truth_(x)) {
+        var z = cljs.core.boolean$(cljs.core.fn_QMARK_(x.isActive) ? (function() {
+          var M = x.isActive;
+          return M.cljs$core$IFn$_invoke$arity$0 ? M.cljs$core$IFn$_invoke$arity$0() : M.call(null);
+        })() : null), E = w.getProcessor();
+        return z && cljs.core.not(E) ? promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.then.cljs$core$IFn$_invoke$arity$2(w.setProcessor(x), function(M) {
+          return C();
+        }), function(M) {
+          return cljs.core.truth_(q) ? q.cljs$core$IFn$_invoke$arity$2 ? q.cljs$core$IFn$_invoke$arity$2("video-processor", M) : q.call(null, "video-processor", M) : null;
+        }) : cljs.core.truth_(/* @__PURE__ */ (function() {
+          var M = !z;
+          return M ? E : M;
+        })()) ? promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.then.cljs$core$IFn$_invoke$arity$2(w.stopProcessor(), function(M) {
+          return C();
+        }), function(M) {
+          return null;
+        }) : null;
+      }
     }
     return null;
   };
   a2 = RoomEvent;
-  b2 = cljs.core.seq(new cljs.core.PersistentVector(null, 9, 5, cljs.core.PersistentVector.EMPTY_NODE, [
-    a2.ParticipantConnected,
-    a2.ParticipantDisconnected,
-    a2.TrackSubscribed,
-    a2.TrackUnsubscribed,
-    a2.TrackMuted,
-    a2.TrackUnmuted,
-    a2.LocalTrackPublished,
-    a2.LocalTrackUnpublished,
-    a2.ActiveSpeakersChanged
-  ], null));
-  for (var N = null, Q = 0, V = 0; ; ) if (V < Q) {
-    var u = N.cljs$core$IIndexed$_nth$arity$2(null, V);
-    q.on(u, A);
-    V += 1;
-  } else if (b2 = cljs.core.seq(b2)) N = b2, cljs.core.chunked_seq_QMARK_(N) ? (b2 = cljs.core.chunk_first(N), V = cljs.core.chunk_rest(N), N = b2, Q = cljs.core.count(b2), b2 = V) : (b2 = cljs.core.first(N), q.on(b2, A), b2 = cljs.core.next(N), N = null, Q = 0), V = 0;
+  b2 = cljs.core.seq(new cljs.core.PersistentVector(
+    null,
+    9,
+    5,
+    cljs.core.PersistentVector.EMPTY_NODE,
+    [a2.ParticipantConnected, a2.ParticipantDisconnected, a2.TrackSubscribed, a2.TrackUnsubscribed, a2.TrackMuted, a2.TrackUnmuted, a2.LocalTrackPublished, a2.LocalTrackUnpublished, a2.ActiveSpeakersChanged],
+    null
+  ));
+  for (var I = null, K = 0, N = 0; ; ) if (N < K) {
+    var O = I.cljs$core$IIndexed$_nth$arity$2(null, N);
+    R.on(O, C);
+    N += 1;
+  } else if (b2 = cljs.core.seq(b2)) I = b2, cljs.core.chunked_seq_QMARK_(I) ? (b2 = cljs.core.chunk_first(I), N = cljs.core.chunk_rest(I), I = b2, K = cljs.core.count(b2), b2 = N) : (b2 = cljs.core.first(I), R.on(b2, C), b2 = cljs.core.next(I), I = null, K = 0), N = 0;
   else break;
-  q.on(
-    a2.LocalTrackPublished,
-    function(v, w) {
-      return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(v.source, Track.Source.Microphone) ? J(v.track) : null;
-    }
-  );
-  q.on(a2.DataReceived, function(v, w, y, z) {
-    var B = null == w ? null : w.identity;
-    w = null == w ? null : w.identity;
-    w = null == w ? null : paradise.engine.matrix.call_driver.extract_matrix_user_id(w);
-    y = { "participant-id": B, "user-id": w, kind: y, topic: z };
-    cljs.core.truth_(m) && (m.cljs$core$IFn$_invoke$arity$2 ? m.cljs$core$IFn$_invoke$arity$2(v, y) : m.call(null, v, y));
-    z = cljs.core.deref(x);
-    return cljs.core.truth_(z) ? z.cljs$core$IFn$_invoke$arity$2 ? z.cljs$core$IFn$_invoke$arity$2(v, y) : z.call(null, v, y) : null;
+  R.on(a2.LocalTrackPublished, function(w, x) {
+    return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(w.source, Track.Source.Microphone) ? G(w.track) : cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
+      w.source,
+      Track.Source.Camera
+    ) ? H(w.track) : null;
   });
-  q.on(a2.Disconnected, function(v) {
-    cljs.core.reset_BANG_(t, cljs.core.PersistentArrayMap.EMPTY);
-    return cljs.core.truth_(l) ? l.cljs$core$IFn$_invoke$arity$1 ? l.cljs$core$IFn$_invoke$arity$1(v) : l.call(null, v) : null;
+  R.on(a2.DataReceived, function(w, x, z, E) {
+    var M = null == x ? null : x.identity;
+    x = null == x ? null : x.identity;
+    x = null == x ? null : paradise.engine.matrix.call_driver.extract_matrix_user_id(x);
+    z = { "participant-id": M, "user-id": x, kind: z, topic: E };
+    cljs.core.truth_(n) && (n.cljs$core$IFn$_invoke$arity$2 ? n.cljs$core$IFn$_invoke$arity$2(w, z) : n.call(null, w, z));
+    E = cljs.core.deref(y);
+    return cljs.core.truth_(E) ? E.cljs$core$IFn$_invoke$arity$2 ? E.cljs$core$IFn$_invoke$arity$2(
+      w,
+      z
+    ) : E.call(null, w, z) : null;
+  });
+  R.on(a2.Disconnected, function(w) {
+    A();
+    cljs.core.reset_BANG_(u, cljs.core.PersistentArrayMap.EMPTY);
+    return cljs.core.truth_(m) ? m.cljs$core$IFn$_invoke$arity$1 ? m.cljs$core$IFn$_invoke$arity$1(w) : m.call(null, w) : null;
   });
   return {
-    setMicrophoneEnabled: function(v) {
-      var w = q.localParticipant;
-      if (cljs.core.truth_(w)) {
-        var y = cljs.core.boolean$(v);
-        return promesa.core.then.cljs$core$IFn$_invoke$arity$2(promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(w.setMicrophoneEnabled(
-          y,
-          paradise.engine.matrix.call_driver.microphone_capture_options()
-        ), function(z) {
-          return y ? (paradise.engine.matrix.call_driver.clear_stale_audio_device_BANG_(q), w.setMicrophoneEnabled(y, paradise.engine.matrix.call_driver.microphone_capture_options())) : promesa.core.rejected(z);
-        }), function(z) {
-          var B = cljs.core, C = B.truth_;
-          var D = y ? z : y;
-          C.call(B, D) && J(z.track);
-          A();
-          return z;
+    setDeafened: function(w) {
+      return true;
+    },
+    setMicrophoneEnabled: function(w) {
+      var x = R.localParticipant;
+      if (cljs.core.truth_(x)) {
+        var z = cljs.core.boolean$(w), E = function() {
+          return x.setMicrophoneEnabled(z, paradise.engine.matrix.call_driver.microphone_capture_options(cljs.core.deref(r)));
+        };
+        return promesa.core.then.cljs$core$IFn$_invoke$arity$2(promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(E(), function(M) {
+          return z ? (paradise.engine.matrix.call_driver.clear_stale_audio_device_BANG_(R), E()) : promesa.core.rejected(M);
+        }), function(M) {
+          if (cljs.core.truth_(z ? M : z) && (G(M.track), cljs.core.truth_(cljs.core.deref(B)))) {
+            var Q = null == M ? null : M.track;
+            Q = null == Q ? null : Q.mediaStreamTrack;
+            cljs.core.truth_(Q) && (Q.enabled = false);
+          }
+          C();
+          return M;
         });
       }
       return promesa.core.rejected(Error("No local participant"));
     },
-    setCameraEnabled: function(v) {
-      var w = q.localParticipant;
-      return cljs.core.truth_(w) ? promesa.protocols._mcat(promesa.protocols._promise(null), function(y) {
-        return promesa.protocols._mcat(promesa.protocols._promise(w.setCameraEnabled(cljs.core.boolean$(v))), function(z) {
-          return promesa.protocols._mcat(promesa.protocols._promise(A()), function(B) {
-            return promesa.protocols._promise(z);
+    setCameraEnabled: function(w) {
+      var x = R.localParticipant;
+      return cljs.core.truth_(x) ? promesa.protocols._mcat(promesa.protocols._promise(null), function(z) {
+        return promesa.protocols._mcat(promesa.protocols._promise(x.setCameraEnabled(cljs.core.boolean$(w))), function(E) {
+          return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.truth_(cljs.core.truth_(w) ? E : w) ? H(E.track) : null), function(M) {
+            return promesa.protocols._mcat(promesa.protocols._promise(C()), function(Q) {
+              return promesa.protocols._promise(E);
+            });
           });
         });
       }) : promesa.core.rejected(Error("No local participant"));
     },
+    refreshVideoProcessor: function() {
+      var w = R.localParticipant;
+      cljs.core.truth_(w) && (w = w.getTrackPublication(Track.Source.Camera), cljs.core.truth_(w) && H(w.track));
+      return promesa.core.resolved(true);
+    },
     connect: function() {
-      var v = performance.now();
-      return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.protocols._mcat(
-        promesa.protocols._promise(null),
-        function(w) {
-          return promesa.protocols._mcat(promesa.protocols._promise(q.connect(c2, d)), function(y) {
-            return promesa.protocols._mcat(promesa.protocols._promise(Math.round(performance.now() - v)), function(z) {
-              return promesa.protocols._mcat(promesa.protocols._promise(performance.now()), function(B) {
-                return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.truth_(cljs.core.truth_(p) ? e2 : p) ? q.setE2EEEnabled(true) : promesa.core.resolved(null)), function(C) {
-                  return promesa.protocols._mcat(promesa.protocols._promise(Math.round(performance.now() - B)), function(D) {
-                    return promesa.protocols._mcat(promesa.protocols._promise(console.info("[MatrixRTC driver] Connected", { livekitConnectMs: z, e2eeEnableMs: D, totalMs: Math.round(performance.now() - v) })), function(E) {
-                      return promesa.protocols._mcat(promesa.protocols._promise(A()), function(G) {
-                        return promesa.protocols._promise(cljs.core.truth_(k) ? k.cljs$core$IFn$_invoke$arity$0 ? k.cljs$core$IFn$_invoke$arity$0() : k.call(null) : null);
+      var w = performance.now();
+      return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.protocols._mcat(promesa.protocols._promise(null), function(x) {
+        return promesa.protocols._mcat(promesa.protocols._promise(R.connect(c2, d)), function(z) {
+          return promesa.protocols._mcat(promesa.protocols._promise(Math.round(performance.now() - w)), function(E) {
+            return promesa.protocols._mcat(promesa.protocols._promise(performance.now()), function(M) {
+              return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.truth_(cljs.core.truth_(S) ? e2 : S) ? R.setE2EEEnabled(true) : promesa.core.resolved(null)), function(Q) {
+                return promesa.protocols._mcat(promesa.protocols._promise(Math.round(performance.now() - M)), function(T) {
+                  return promesa.protocols._mcat(promesa.protocols._promise(console.info("[MatrixRTC driver] Connected", {
+                    livekitConnectMs: E,
+                    e2eeEnableMs: T,
+                    totalMs: Math.round(performance.now() - w)
+                  })), function(U) {
+                    return promesa.protocols._mcat(promesa.protocols._promise(C()), function(V) {
+                      return promesa.protocols._mcat(promesa.protocols._promise(D()), function(X) {
+                        return promesa.protocols._promise(cljs.core.truth_(l) ? l.cljs$core$IFn$_invoke$arity$0 ? l.cljs$core$IFn$_invoke$arity$0() : l.call(null) : null);
                       });
                     });
                   });
@@ -59905,23 +61815,31 @@ paradise.engine.matrix.call_driver.createCallDriver = function(a2) {
               });
             });
           });
-        }
-      ), function(w) {
-        return cljs.core.truth_(n) ? n.cljs$core$IFn$_invoke$arity$2 ? n.cljs$core$IFn$_invoke$arity$2("connect", w) : n.call(null, "connect", w) : null;
+        });
+      }), function(x) {
+        return cljs.core.truth_(q) ? q.cljs$core$IFn$_invoke$arity$2 ? q.cljs$core$IFn$_invoke$arity$2("connect", x) : q.call(null, "connect", x) : null;
       });
     },
-    setScreenShareEnabled: function(v) {
-      var w = q.localParticipant;
-      if (cljs.core.truth_(w)) {
-        var y = cljs.core.boolean$(v), z = y ? { audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }, systemAudio: "include" } : null;
-        return promesa.protocols._mcat(promesa.protocols._promise(null), function(B) {
-          return promesa.protocols._mcat(promesa.protocols._promise(!y && cljs.core.seq(cljs.core.deref(t)) ? promesa.core.all(cljs.core.map.cljs$core$IFn$_invoke$arity$2(
-            F,
-            cljs.core.keys(cljs.core.deref(t))
-          )) : promesa.core.resolved(null)), function(C) {
-            return promesa.protocols._mcat(promesa.protocols._promise(w.setScreenShareEnabled(y, z)), function(D) {
-              return promesa.protocols._mcat(promesa.protocols._promise(A()), function(E) {
-                return promesa.protocols._promise(D);
+    setScreenShareEnabled: function(w) {
+      var x = R.localParticipant;
+      if (cljs.core.truth_(x)) {
+        var z = cljs.core.boolean$(w), E = z ? paradise.engine.matrix.call_driver.screen_share_capture_options(v) : null;
+        return promesa.protocols._mcat(promesa.protocols._promise(null), function(M) {
+          return promesa.protocols._mcat(promesa.protocols._promise(!z && cljs.core.seq(cljs.core.deref(u)) ? promesa.core.all(cljs.core.map.cljs$core$IFn$_invoke$arity$2(F, cljs.core.keys(cljs.core.deref(u)))) : promesa.core.resolved(null)), function(Q) {
+            return promesa.protocols._mcat(promesa.protocols._promise(z ? promesa.core.resolved(null) : promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(promesa.core.resolved(paradise.engine.matrix.call_driver.unpublish_manual_screen_audio_BANG_(livekit_client_esm_exports, x)), function(T) {
+              return null;
+            })), function(T) {
+              return promesa.protocols._mcat(promesa.protocols._promise(x.setScreenShareEnabled(z, E)), function(U) {
+                return promesa.protocols._mcat(promesa.protocols._promise(z ? promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(paradise.engine.matrix.call_driver.publish_manual_screen_audio_BANG_(
+                  livekit_client_esm_exports,
+                  x
+                ), function(V) {
+                  return null;
+                }) : promesa.core.resolved(null)), function(V) {
+                  return promesa.protocols._mcat(promesa.protocols._promise(C()), function(X) {
+                    return promesa.protocols._promise(U);
+                  });
+                });
               });
             });
           });
@@ -59929,60 +61847,58 @@ paradise.engine.matrix.call_driver.createCallDriver = function(a2) {
       }
       return promesa.core.rejected(Error("No local participant"));
     },
-    setDataListener: function(v) {
-      return cljs.core.reset_BANG_(x, v);
+    setDataListener: function(w) {
+      return cljs.core.reset_BANG_(y, w);
     },
-    unpublishCustomStream: function(v) {
-      return F(v);
+    unpublishCustomStream: function(w) {
+      return F(w);
     },
-    switchDevice: function(v, w) {
-      if (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
-        v,
-        "audiooutput"
-      ) && cljs.core.not(paradise.engine.matrix.call_driver.sink_id_supported_QMARK_())) return promesa.core.resolved(false);
-      if (clojure.string.blank_QMARK_(cljs.core.str.cljs$core$IFn$_invoke$arity$1(w)) || cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(w, "default")) return q.switchActiveDevice(v, "default");
-      var y = (function() {
-        var z = navigator;
-        z = null == z ? null : z.mediaDevices;
-        return null == z ? null : z.enumerateDevices;
+    switchDevice: function(w, x) {
+      if (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(w, "audiooutput") && cljs.core.not(paradise.engine.matrix.call_driver.sink_id_supported_QMARK_())) return promesa.core.resolved(false);
+      if (clojure.string.blank_QMARK_(cljs.core.str.cljs$core$IFn$_invoke$arity$1(x)) || cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(x, "default")) return R.switchActiveDevice(w, "default");
+      var z = (function() {
+        var E = navigator;
+        E = null == E ? null : E.mediaDevices;
+        return null == E ? null : E.enumerateDevices;
       })();
-      return cljs.core.truth_(y) ? promesa.core.then.cljs$core$IFn$_invoke$arity$2(
-        y.call(navigator.mediaDevices),
-        function(z) {
-          if (cljs.core.truth_(cljs.core.some(function(B) {
-            return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(B.kind, v) && cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(B.deviceId, w);
-          }, cljs.core.array_seq.cljs$core$IFn$_invoke$arity$1(cljs.core.truth_(z) ? z : [])))) return q.switchActiveDevice(v, w);
-          cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(v, "audioinput") && paradise.engine.matrix.call_driver.clear_stale_audio_device_BANG_(q);
-          return promesa.core.resolved(false);
-        }
-      ) : q.switchActiveDevice(v, w);
+      return cljs.core.truth_(z) ? promesa.core.then.cljs$core$IFn$_invoke$arity$2(z.call(navigator.mediaDevices), function(E) {
+        if (cljs.core.truth_(cljs.core.some(function(M) {
+          return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(
+            M.kind,
+            w
+          ) && cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(M.deviceId, x);
+        }, cljs.core.array_seq.cljs$core$IFn$_invoke$arity$1(cljs.core.truth_(E) ? E : [])))) return R.switchActiveDevice(w, x);
+        cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(w, "audioinput") && paradise.engine.matrix.call_driver.clear_stale_audio_device_BANG_(R);
+        return promesa.core.resolved(false);
+      }) : R.switchActiveDevice(w, x);
     },
-    injectCryptoMaterial: function(v) {
-      var w = (function() {
-        var C = v["participant-id"];
-        return cljs.core.truth_(C) ? C : v.participantId;
-      })(), y = (function() {
-        var C = v["key-index"];
-        if (cljs.core.truth_(C)) return C;
-        C = v.keyIndex;
-        return cljs.core.truth_(C) ? C : 0;
+    setPttMuted: function(w) {
+      w = cljs.core.boolean$(w);
+      cljs.core.reset_BANG_(B, w);
+      var x = R.localParticipant;
+      cljs.core.truth_(x) && (x = x.getTrackPublication(Track.Source.Microphone), cljs.core.truth_(x) && (x = null == x ? null : x.track, x = null == x ? null : x.mediaStreamTrack, cljs.core.truth_(x) && (x.enabled = !w)));
+      return true;
+    },
+    injectCryptoMaterial: function(w) {
+      var x = (function() {
+        var Q = w["participant-id"];
+        return cljs.core.truth_(Q) ? Q : w.participantId;
       })(), z = (function() {
-        var C = v["key-array"];
-        return cljs.core.truth_(C) ? C : v.keyArray;
+        var Q = w["key-index"];
+        if (cljs.core.truth_(Q)) return Q;
+        Q = w.keyIndex;
+        return cljs.core.truth_(Q) ? Q : 0;
+      })(), E = (function() {
+        var Q = w["key-array"];
+        return cljs.core.truth_(Q) ? Q : w.keyArray;
       })();
-      if (cljs.core.truth_(cljs.core.truth_(w) ? z : w)) {
-        var B = paradise.engine.matrix.call_driver.decode_base64_key(z);
-        return promesa.protocols._mcat(promesa.protocols._promise(null), function(C) {
-          return promesa.protocols._mcat(promesa.protocols._promise(crypto.subtle.importKey(
-            "raw",
-            B.buffer,
-            "HKDF",
-            false,
-            ["deriveBits", "deriveKey"]
-          )), function(D) {
-            return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(r, cljs.core.assoc_in, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [w, y], null), D)), function(E) {
-              return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.truth_(p) ? p.onSetEncryptionKey(D, w, new Number(y)) : null), function(G) {
-                return promesa.protocols._promise(D);
+      if (cljs.core.truth_(cljs.core.truth_(x) ? E : x)) {
+        var M = paradise.engine.matrix.call_driver.decode_base64_key(E);
+        return promesa.protocols._mcat(promesa.protocols._promise(null), function(Q) {
+          return promesa.protocols._mcat(promesa.protocols._promise(crypto.subtle.importKey("raw", M.buffer, "HKDF", false, ["deriveBits", "deriveKey"])), function(T) {
+            return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(Y, cljs.core.assoc_in, new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [x, z], null), T)), function(U) {
+              return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.truth_(S) ? S.onSetEncryptionKey(T, x, new Number(z)) : null), function(V) {
+                return promesa.protocols._promise(T);
               });
             });
           });
@@ -59991,34 +61907,32 @@ paradise.engine.matrix.call_driver.createCallDriver = function(a2) {
       return promesa.core.resolved(null);
     },
     disconnect: function() {
-      cljs.core.reset_BANG_(t, cljs.core.PersistentArrayMap.EMPTY);
-      return q.disconnect();
+      A();
+      cljs.core.reset_BANG_(u, cljs.core.PersistentArrayMap.EMPTY);
+      return R.disconnect();
     },
-    publishCustomStream: function(v, w, y) {
-      var z = q.localParticipant;
-      if (cljs.core.truth_(z)) {
-        var B = Track.Source.ScreenShare, C = Track.Source.ScreenShareAudio, D = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2((function() {
-          var H = cljs.core.truth_(y) ? y.source : null;
-          return cljs.core.truth_(H) ? H : "screen-share";
-        })(), "screen-share"), E = cljs.core.array_seq.cljs$core$IFn$_invoke$arity$1(w.getVideoTracks()), G = cljs.core.array_seq.cljs$core$IFn$_invoke$arity$1(w.getAudioTracks());
-        return promesa.protocols._mcat(promesa.protocols._promise(null), function(H) {
-          return promesa.protocols._mcat(promesa.protocols._promise(F(v)), function(I) {
-            return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.truth_(D ? z.isScreenShareEnabled : D) ? z.setScreenShareEnabled(false) : promesa.core.resolved(null)), function(K) {
-              return promesa.protocols._mcat(promesa.protocols._promise(promesa.core.all(cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(M) {
-                return z.publishTrack(
-                  M,
-                  D ? { name: ["custom_v_", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v)].join(""), source: B, simulcast: false, videoCodec: "vp8" } : { name: ["custom_v_", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v)].join(""), simulcast: false, videoCodec: "vp8" }
-                );
-              }, E))), function(M) {
-                return promesa.protocols._mcat(promesa.protocols._promise(promesa.core.all(cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(O) {
-                  return z.publishTrack(O, D ? { name: ["custom_a_", cljs.core.str.cljs$core$IFn$_invoke$arity$1(v)].join(""), source: C } : { name: [
-                    "custom_a_",
-                    cljs.core.str.cljs$core$IFn$_invoke$arity$1(v)
-                  ].join("") });
-                }, G))), function(O) {
-                  return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(t, cljs.core.assoc, v, cljs.core.vec(cljs.core.concat.cljs$core$IFn$_invoke$arity$2(M, O)))), function(P) {
-                    return promesa.protocols._mcat(promesa.protocols._promise(A()), function(R) {
-                      return promesa.protocols._promise(M);
+    publishCustomStream: function(w, x, z) {
+      var E = R.localParticipant;
+      if (cljs.core.truth_(E)) {
+        var M = Track.Source.ScreenShare, Q = Track.Source.ScreenShareAudio, T = cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2((function() {
+          var X = cljs.core.truth_(z) ? z.source : null;
+          return cljs.core.truth_(X) ? X : "screen-share";
+        })(), "screen-share"), U = cljs.core.array_seq.cljs$core$IFn$_invoke$arity$1(x.getVideoTracks()), V = cljs.core.array_seq.cljs$core$IFn$_invoke$arity$1(x.getAudioTracks());
+        return promesa.protocols._mcat(promesa.protocols._promise(null), function(X) {
+          return promesa.protocols._mcat(promesa.protocols._promise(F(w)), function(W) {
+            return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.truth_(T ? E.isScreenShareEnabled : T) ? E.setScreenShareEnabled(false) : promesa.core.resolved(null)), function(aa) {
+              return promesa.protocols._mcat(promesa.protocols._promise(promesa.core.all(cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(ba) {
+                return E.publishTrack(ba, T ? { name: ["custom_v_", cljs.core.str.cljs$core$IFn$_invoke$arity$1(w)].join(""), source: M, simulcast: false, videoCodec: "vp8" } : { name: ["custom_v_", cljs.core.str.cljs$core$IFn$_invoke$arity$1(w)].join(""), simulcast: false, videoCodec: "vp8" });
+              }, U))), function(ba) {
+                return promesa.protocols._mcat(promesa.protocols._promise(promesa.core.all(cljs.core.map.cljs$core$IFn$_invoke$arity$2(function(Z) {
+                  return E.publishTrack(
+                    Z,
+                    T ? { name: ["custom_a_", cljs.core.str.cljs$core$IFn$_invoke$arity$1(w)].join(""), source: Q } : { name: ["custom_a_", cljs.core.str.cljs$core$IFn$_invoke$arity$1(w)].join("") }
+                  );
+                }, V))), function(Z) {
+                  return promesa.protocols._mcat(promesa.protocols._promise(cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(u, cljs.core.assoc, w, cljs.core.vec(cljs.core.concat.cljs$core$IFn$_invoke$arity$2(ba, Z)))), function(ca) {
+                    return promesa.protocols._mcat(promesa.protocols._promise(C()), function(da) {
+                      return promesa.protocols._promise(ba);
                     });
                   });
                 });
@@ -60029,16 +61943,42 @@ paradise.engine.matrix.call_driver.createCallDriver = function(a2) {
       }
       return promesa.core.rejected(Error("No local participant"));
     },
-    publishData: function(v, w) {
-      var y = q.localParticipant;
-      if (cljs.core.truth_(y)) {
-        var z = cljs.core.truth_(cljs.core.truth_(w) ? null != w.reliable : w) ? cljs.core.boolean$(w.reliable) : true;
-        w = cljs.core.truth_(w) ? w.topic : null;
-        w = cljs.core.truth_(w) ? { reliable: z, topic: w } : { reliable: z };
-        return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(y.publishData(v, w), function(B) {
-          var C = cljs.core, D = C.truth_;
-          var E = z ? n : z;
-          D.call(C, E) && (n.cljs$core$IFn$_invoke$arity$2 ? n.cljs$core$IFn$_invoke$arity$2("data", B) : n.call(null, "data", B));
+    applyAudioConstraints: function(w) {
+      if (cljs.core.truth_(w)) {
+        w = Object.assign({}, (function() {
+          var E = cljs.core.deref(r);
+          return cljs.core.truth_(E) ? E : {};
+        })(), w);
+        cljs.core.reset_BANG_(r, w);
+        var x = R.localParticipant;
+        if (cljs.core.truth_(x)) {
+          var z = x.getTrackPublication(Track.Source.Microphone);
+          if (cljs.core.truth_(z)) return x = (function() {
+            var E = null == z ? null : z.track;
+            return null == E ? null : E.mediaStreamTrack;
+          })(), cljs.core.truth_(x) ? cljs.core.fn_QMARK_(x.applyConstraints) ? promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(
+            x.applyConstraints(paradise.engine.matrix.call_driver.microphone_capture_options(w)),
+            function(E) {
+              return null;
+            }
+          ) : null : null;
+        }
+      }
+      return null;
+    },
+    publishData: function(w, x) {
+      var z = R.localParticipant;
+      if (cljs.core.truth_(z)) {
+        var E = cljs.core.truth_(cljs.core.truth_(x) ? null != x.reliable : x) ? cljs.core.boolean$(x.reliable) : true;
+        x = cljs.core.truth_(x) ? x.topic : null;
+        x = cljs.core.truth_(x) ? { reliable: E, topic: x } : { reliable: E };
+        return promesa.core.catch$.cljs$core$IFn$_invoke$arity$2(z.publishData(w, x), function(M) {
+          var Q = cljs.core, T = Q.truth_;
+          var U = E ? q : E;
+          T.call(Q, U) && (q.cljs$core$IFn$_invoke$arity$2 ? q.cljs$core$IFn$_invoke$arity$2(
+            "data",
+            M
+          ) : q.call(null, "data", M));
           return null;
         });
       }

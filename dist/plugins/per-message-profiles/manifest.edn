@@ -1,0 +1,1 @@
+{:id :per-message-profiles, :name "Per-message profiles", :description "Send and display Matrix per-message profiles (MSC4144 / MSC4461) with composer picker, shorthand triggers, encrypted account data sync, PluralKit import, and backup/restore.", :version "1.0.0", :path "plugin.edn", :theme-url "per-message-profiles.css", :external-scripts []}

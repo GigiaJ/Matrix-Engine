@@ -1,0 +1,1 @@
+{:id :matrix-core-settings, :name "Matrix Settings", :description "Matrix devices & sessions management and account contact information (3PIDs).", :version "0.1.0", :path "plugin.edn", :external-scripts []}

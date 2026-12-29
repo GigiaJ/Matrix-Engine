@@ -1,0 +1,1 @@
+{:id :matrix-sable-extras, :name "Matrix Sable Extras", :description "Opinionated Sable-inspired Matrix profile card extras (timezone, card colors, and custom JSON profile metadata).", :version "0.1.0", :path "plugin.edn", :external-scripts []}
