@@ -22069,7 +22069,7 @@ var yga = function(a) {
 var zga = function() {
   return Ra.l(hfa(function(a) {
     return z.h(A(Bd(a), pp), rp);
-  }), null, tp);
+  }), null, aha);
 };
 var Aga = function(a) {
   return kf(ag(function(b) {
@@ -22080,7 +22080,7 @@ var Aga = function(a) {
   }, a));
 };
 var Dga = function(a) {
-  var b = aha;
+  var b = GDa;
   return Ha(a) ? b : Ufa(function(c) {
     return cg(Bd(c), new H(null, 2, 5, J, [up, vp], null), Cga);
   }, Tfa, ze.h((function() {
@@ -37999,13 +37999,23 @@ var aH = function(a) {
 var nJ = function(a) {
   return Jd(a) ? (a = YG(Jh(a, DDa), 0), Jd(a) && w(a) ? a : null) : null;
 };
+var PDa = function(a) {
+  if (Jd(a)) {
+    var b = P.g(a);
+    switch (b instanceof C ? b.G : null) {
+      case "success":
+        return a = Jd(Jp.g(a)) ? YG(Jh(Jp.g(a), HDa), 0) : null, new k(null, 2, [P, it, Jp, p(a) ? a : hf], null);
+      case "error":
+        return new k(null, 1, [P, vk], null);
+      default:
+        return null;
+    }
+  } else return null;
+};
 var FDa = function(a) {
   if (Jd(a)) {
-    var b = B(a, oJ) ? Ih.l(hf, oJ, Rd(oJ.g(a))) : hf;
-    a = B(
-      a,
-      sJ
-    ) ? Ih.l(b, sJ, Rd(sJ.g(a))) : b;
+    var b = B(a, tp) ? Ih.l(hf, tp, Rd(tp.g(a))) : hf;
+    a = B(a, oJ) ? Ih.l(b, oJ, Rd(oJ.g(a))) : b;
     return w(a) ? a : null;
   }
   return null;
@@ -38018,9 +38028,9 @@ var yEa = function(a) {
     case 2:
       return Jd(At.g(a)) ? a : null;
     case 1:
-      var b = CJ.g(a), c = FJ.g(a), d = VD.g(a), e = GDa.g(a), f = HDa.g(a), l = (function() {
-        var n = new k(null, 6, [sK, vg((function() {
-          var r = sK.g(a);
+      var b = sJ.g(a), c = CJ.g(a), d = VD.g(a), e = QDa.g(a), f = tEa.g(a), l = (function() {
+        var n = new k(null, 6, [FJ, vg((function() {
+          var r = FJ.g(a);
           return p(r) ? r : Yf;
         })()), bJ, (function() {
           var r = bJ.g(a);
@@ -38035,17 +38045,28 @@ var yEa = function(a) {
           var r = WI.g(a);
           return p(r) ? r : Yf;
         })()), ODa, (function() {
-          var r = PDa.g(a);
+          var r = wEa.g(a);
           return p(r) ? r : hf;
         })()], null);
-        n = Jd(b) ? Ih.l(n, CJ, b) : n;
-        n = w(c) ? Ih.l(n, FJ, vg(c)) : n;
-        n = Jd(d) ? Ih.l(n, QDa, d) : n;
-        n = null != e ? Ih.l(n, yK, e) : n;
-        return "string" === typeof f ? Ih.l(n, zK, f) : n;
+        n = Jd(b) ? Ih.l(n, sJ, b) : n;
+        n = w(c) ? Ih.l(n, CJ, vg(c)) : n;
+        n = Jd(d) ? Ih.l(n, JEa, d) : n;
+        n = null != e ? Ih.l(n, sK, e) : n;
+        return "string" === typeof f ? Ih.l(n, yK, f) : n;
       })();
-      l = new k(null, 5, [AJ, 2, tEa, tEa.g(a), dI, dI.g(a), SDa, Rd(SDa.g(a)), At, l], null);
-      return Jd(wEa.g(a)) ? Ih.l(l, yN, wEa.g(a)) : l;
+      l = new k(null, 5, [
+        AJ,
+        2,
+        KEa,
+        KEa.g(a),
+        dI,
+        dI.g(a),
+        SDa,
+        Rd(SDa.g(a)),
+        At,
+        l
+      ], null);
+      return Jd(LEa.g(a)) ? Ih.l(l, yN, LEa.g(a)) : l;
     default:
       return null;
   }
@@ -38053,132 +38074,136 @@ var yEa = function(a) {
 };
 var zEa = function(a) {
   var b = Jd(a) ? At.g(a) : null;
-  return p(b) ? B(b, AK) || B(b, BK) || B(b, KK) ? new k(null, 3, [zI, (function() {
-    var c = KK.g(b);
-    c = null == c ? null : q.g(c);
-    return null == c ? null : kf(c);
-  })(), Js, (function() {
+  return p(b) ? B(b, zK) || B(b, AK) || B(b, BK) ? new k(null, 3, [zI, (function() {
     var c = BK.g(b);
     c = null == c ? null : q.g(c);
     return null == c ? null : kf(c);
-  })(), EI, (function() {
+  })(), Js, (function() {
     var c = AK.g(b);
+    c = null == c ? null : q.g(c);
+    return null == c ? null : kf(c);
+  })(), EI, (function() {
+    var c = zK.g(b);
     c = null == c ? null : q.g(c);
     c = null == c ? null : kf(c);
     return p(c) ? c : "people";
   })()], null) : null : null;
 };
 var BEa = function(a) {
-  return [q.g(a), "::vzl1"].join("");
+  return [
+    q.g(a),
+    "::vzl1"
+  ].join("");
 };
 var NEa = function(a, b) {
   return "string" === typeof a && 0 < id(a) && Jd(b) && zP.g(b) instanceof ArrayBuffer && 0 < zP.g(b).byteLength && 1 >= (function() {
-    var c = JEa.g(b);
+    var c = MEa.g(b);
     return p(c) ? c : 0;
   })() ? { roomId: a, buffer: zP.g(b), abiVersion: (function() {
-    var c = KEa.g(b);
+    var c = OEa.g(b);
     return p(c) ? c : 0;
-  })(), totalCount: NA.g(b), firstId: LEa.g(b), lastId: MEa.g(b) } : null;
+  })(), totalCount: NA.g(b), firstId: PEa.g(b), lastId: UEa.g(b) } : null;
 };
 var Oya = function(a, b) {
   if (co()) {
     var c = eH.A(od([a]));
     if (p(c)) {
       var d = WF(a), e = (function() {
-        var Mb = At.g(b);
-        return p(Mb) ? Mb : b;
+        var Nb = At.g(b);
+        return p(Nb) ? Nb : b;
       })();
       a = (function() {
-        var Mb = yN.g(b);
-        return p(Mb) ? Mb : wEa.g(b);
+        var Nb = yN.g(b);
+        return p(Nb) ? Nb : LEa.g(b);
       })();
       var f = Jd(a) ? fH.A(od([a])) : null;
-      a = p(p(f) ? Jd(a) : f) ? NEa(Js.g(f), OEa.g(a)) : null;
+      a = p(p(f) ? Jd(a) : f) ? NEa(Js.g(f), WEa.g(a)) : null;
       var l = (function() {
-        var Mb = QDa.g(e);
-        return p(Mb) ? Mb : VD.g(e);
-      })(), n = gH.A(od([l])), r = FJ.g(e), u = w(r) ? (function() {
-        var Mb = YG(vg(r), 0);
-        return w(Mb) ? Mb : null;
-      })() : null, v = CJ.g(e), x = Jd(v) && (w(uJ.g(v)) || w(yJ.g(v))) ? (function() {
-        var Mb = YG(v, 0);
-        return Jd(Mb) && w(Mb) ? Mb : null;
-      })() : null, D = B(e, yK) ? yK.g(e) : GDa.g(e), F = B(e, zK) ? zK.g(e) : HDa.g(e), G = (function() {
-        var Mb = ODa.g(e);
-        return p(Mb) ? Mb : PDa.g(e);
+        var Nb = JEa.g(e);
+        return p(Nb) ? Nb : VD.g(e);
+      })(), n = gH.A(od([l])), r = CJ.g(e), u = w(r) ? (function() {
+        var Nb = YG(vg(r), 0);
+        return w(Nb) ? Nb : null;
+      })() : null, v = sJ.g(e), x = Jd(v) && (w(uJ.g(v)) || w(yJ.g(v))) ? (function() {
+        var Nb = YG(v, 0);
+        return Jd(Nb) && w(Nb) ? Nb : null;
+      })() : null, D = B(e, sK) ? sK.g(e) : QDa.g(e), F = B(e, yK) ? yK.g(e) : tEa.g(e), G = (function() {
+        var Nb = ODa.g(e);
+        return p(Nb) ? Nb : wEa.g(e);
       })();
-      l = PEa.g(e);
-      var I = w(l) ? Vg.l(Yf, Fo.h(Bf(function(Mb) {
-        Mb = null == Mb ? null : q.g(Mb);
-        return null == Mb ? null : kf(Mb);
+      l = YEa.g(e);
+      var I = w(l) ? Vg.l(Yf, Fo.h(Bf(function(Nb) {
+        Nb = null == Nb ? null : q.g(Nb);
+        return null == Nb ? null : kf(Nb);
       }), Qh()), l) : null;
       l = QEa.g(e);
-      var K = Jd(l) ? je(function(Mb, Nb, lc) {
-        lc = SK.A(od([lc]));
-        return p(lc) ? Ih.l(Mb, Nb, lc) : Mb;
+      var K = Jd(l) ? je(function(Nb, lc, pc) {
+        pc = SK.A(od([pc]));
+        return p(pc) ? Ih.l(Nb, lc, pc) : Nb;
       }, hf, l) : null;
-      l = UEa.g(e);
-      var ba = Jd(l) ? je(function(Mb, Nb, lc) {
-        lc = UK.A(od([lc]));
-        return p(lc) ? Ih.l(Mb, Nb, lc) : Mb;
-      }, hf, l) : null, Y = B(e, AK) || B(e, BK) || B(e, KK), ka = (function() {
-        var Mb = KK.g(e);
-        Mb = null == Mb ? null : q.g(Mb);
-        return null == Mb ? null : kf(Mb);
-      })(), ha = (function() {
-        var Mb = BK.g(e);
-        Mb = null == Mb ? null : q.g(Mb);
-        return null == Mb ? null : kf(Mb);
+      l = ZEa.g(e);
+      var ba = Jd(l) ? je(function(Nb, lc, pc) {
+        pc = UK.A(od([pc]));
+        return p(pc) ? Ih.l(Nb, lc, pc) : Nb;
+      }, hf, l) : null;
+      l = vR.g(e);
+      var Y = Jd(l) ? je(function(Nb, lc, pc) {
+        return "string" === typeof lc && 50 > id(Nb) ? (pc = KK.A(od([pc])), p(pc) ? Ih.l(Nb, lc, pc) : Nb) : Nb;
+      }, hf, l) : null, ka = B(e, zK) || B(e, AK) || B(e, BK), ha = (function() {
+        var Nb = BK.g(e);
+        Nb = null == Nb ? null : q.g(Nb);
+        return null == Nb ? null : kf(Nb);
       })(), Ca = (function() {
-        var Mb = AK.g(e);
-        Mb = null == Mb ? null : q.g(Mb);
-        Mb = null == Mb ? null : kf(Mb);
-        return p(Mb) ? Mb : "people";
+        var Nb = AK.g(e);
+        Nb = null == Nb ? null : q.g(Nb);
+        return null == Nb ? null : kf(Nb);
       })(), Ea = (function() {
-        var Mb = new k(null, 6, [sK, Zf(kH, (function() {
-          var Nb = sK.g(e);
-          return p(Nb) ? Nb : Yf;
-        })()), bJ, je(
-          function(Nb, lc, pc) {
-            pc = kH.A(od([pc]));
-            return p(pc) ? Ih.l(Nb, lc, pc) : Nb;
-          },
-          hf,
-          (function() {
-            var Nb = bJ.g(e);
-            return p(Nb) ? Nb : hf;
-          })()
-        ), RI, (function() {
-          var Nb = RI.g(e);
-          return p(Nb) ? Nb : hf;
-        })(), $I, (function() {
-          var Nb = $I.g(e);
-          return p(Nb) ? Nb : hf;
-        })(), WI, Zf(kH, (function() {
-          var Nb = WI.g(e);
-          return p(Nb) ? Nb : Yf;
-        })()), ODa, je(function(Nb, lc, pc) {
-          pc = kH.A(od([pc]));
-          return p(pc) ? Ih.l(Nb, lc, pc) : Nb;
-        }, hf, p(G) ? G : hf)], null);
-        Mb = p(x) ? Ih.l(Mb, CJ, x) : Mb;
-        Mb = p(u) ? Ih.l(Mb, FJ, u) : Mb;
-        Mb = p(n) ? Ih.l(Mb, QDa, n) : Mb;
-        Mb = null != D ? Ih.l(Mb, yK, D) : Mb;
-        Mb = "string" === typeof F ? Ih.l(Mb, zK, F) : Mb;
-        Mb = w(I) ? Ih.l(Mb, PEa, I) : Mb;
-        Mb = w(K) ? Ih.l(Mb, QEa, K) : Mb;
-        Mb = w(ba) ? Ih.l(Mb, UEa, ba) : Mb;
-        return Y ? Ih.A(Mb, KK, ka, od([BK, ha, AK, Ca])) : Mb;
+        var Nb = zK.g(e);
+        Nb = null == Nb ? null : q.g(Nb);
+        Nb = null == Nb ? null : kf(Nb);
+        return p(Nb) ? Nb : "people";
       })(), db = (function() {
-        var Mb = new k(null, 5, [AJ, 2, tEa, xl(), dI, d, SDa, Rd(SDa.g(b)), At, Ea], null);
-        return p(f) ? Ih.l(Mb, yN, f) : Mb;
+        var Nb = new k(null, 6, [FJ, Zf(kH, (function() {
+          var lc = FJ.g(e);
+          return p(lc) ? lc : Yf;
+        })()), bJ, je(function(lc, pc, ad) {
+          ad = kH.A(od([ad]));
+          return p(ad) ? Ih.l(lc, pc, ad) : lc;
+        }, hf, (function() {
+          var lc = bJ.g(e);
+          return p(lc) ? lc : hf;
+        })()), RI, (function() {
+          var lc = RI.g(e);
+          return p(lc) ? lc : hf;
+        })(), $I, (function() {
+          var lc = $I.g(e);
+          return p(lc) ? lc : hf;
+        })(), WI, Zf(kH, (function() {
+          var lc = WI.g(e);
+          return p(lc) ? lc : Yf;
+        })()), ODa, je(function(lc, pc, ad) {
+          ad = kH.A(od([ad]));
+          return p(ad) ? Ih.l(lc, pc, ad) : lc;
+        }, hf, p(G) ? G : hf)], null);
+        Nb = p(x) ? Ih.l(Nb, sJ, x) : Nb;
+        Nb = p(u) ? Ih.l(Nb, CJ, u) : Nb;
+        Nb = p(n) ? Ih.l(Nb, JEa, n) : Nb;
+        Nb = null != D ? Ih.l(Nb, sK, D) : Nb;
+        Nb = "string" === typeof F ? Ih.l(Nb, yK, F) : Nb;
+        Nb = w(I) ? Ih.l(Nb, YEa, I) : Nb;
+        Nb = w(K) ? Ih.l(Nb, QEa, K) : Nb;
+        Nb = w(ba) ? Ih.l(Nb, ZEa, ba) : Nb;
+        Nb = w(Y) ? Ih.l(Nb, vR, Y) : Nb;
+        return ka ? Ih.A(Nb, BK, ha, od([AK, Ca, zK, Ea])) : Nb;
+      })(), Mb = (function() {
+        var Nb = new k(null, 5, [AJ, 2, KEa, xl(), dI, d, SDa, Rd(SDa.g(b)), At, db], null);
+        return p(f) ? Ih.l(Nb, yN, f) : Nb;
       })();
       l = RG();
-      db = go(l, "shells", Di.A(od([db])), c);
+      Mb = go(l, "shells", Di.A(od([Mb])), c);
       c = BEa(c);
       c = p(a) ? go(l, "shells", a, c) : jca(l, "shells", c);
-      return Ek(O(rk(new H(null, 2, 5, J, [db, xk(c, wf(null))], null)), y), wf(null));
+      return Ek(O(rk(new H(null, 2, 5, J, [Mb, xk(c, wf(null))], null)), y), wf(null));
     }
   }
   return N(null);
@@ -38190,10 +38215,7 @@ var lH = function(a) {
   return O(wG(a), Wxa);
 };
 var nH = function(a, b) {
-  mH.A(od([
-    a,
-    b
-  ]));
+  mH.A(od([a, b]));
   b = q.g(b);
   return Yxa(a, b);
 };
@@ -38213,18 +38235,13 @@ var Pya = function() {
   } catch (d) {
     c = null;
   }
-  return "string" === typeof c && ia(c, "https://") ? new k(null, 2, [zz, c, yz, [q.g(c), "/"].join("")], null) : "string" === typeof c && (ia(c, "http://localhost") || ia(c, "http://127.0.0.1")) ? new k(null, 2, [zz, "https://paradise.moi", yz, [q.g(c), "/"].join("")], null) : new k(null, 2, [
-    zz,
-    "https://paradise.moi",
-    yz,
-    "https://paradise.moi/auth/callback"
-  ], null);
+  return "string" === typeof c && ia(c, "https://") ? new k(null, 2, [zz, c, yz, [q.g(c), "/"].join("")], null) : "string" === typeof c && (ia(c, "http://localhost") || ia(c, "http://127.0.0.1")) ? new k(null, 2, [zz, "https://paradise.moi", yz, [q.g(c), "/"].join("")], null) : new k(null, 2, [zz, "https://paradise.moi", yz, "https://paradise.moi/auth/callback"], null);
 };
 var Qya = function() {
   var a = Pya(), b = jf(a);
   a = A(b, zz);
   b = A(b, yz);
-  return new k(null, 2, [yz, b, WEa, new k(null, 7, [hoa, "Paradise", zz, a, yz, b, ioa, null, joa, null, koa, null, moa, hf], null)], null);
+  return new k(null, 2, [yz, b, $Ea, new k(null, 7, [hoa, "Paradise", zz, a, yz, b, ioa, null, joa, null, koa, null, moa, hf], null)], null);
 };
 var Rya = function(a) {
   a = pj(q.g(p(a) ? a : ""));
@@ -38286,7 +38303,7 @@ var xH = function() {
   if (p(a)) {
     var b = jf(a), c = A(b, Tl);
     a = A(b, oE);
-    var d = A(b, YEa);
+    var d = A(b, aFa);
     b = A(b, YA);
     Gf(vH, null);
     Gf(c, true);
@@ -38332,15 +38349,15 @@ var Vya = function(a) {
         y(null);
         qd(null);
         Hs(new Gs(U, "paradise.engine.matrix.auth", null, cv, new yi(function() {
-          var l = new Fs(1, f, null, "paradise.engine.matrix.auth", new H(
-            null,
-            2,
-            5,
-            J,
-            [198, 26],
-            null
-          ), null, U, null, cv, null, null, null, null, null, new yi(function() {
-            return dr(new H(null, 2, 5, J, ["Matrix check code send failed:", e], null));
+          var l = new Fs(1, f, null, "paradise.engine.matrix.auth", new H(null, 2, 5, J, [198, 26], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
+            return dr(new H(
+              null,
+              2,
+              5,
+              J,
+              ["Matrix check code send failed:", e],
+              null
+            ));
           }), null, null, null, null, null, null, null, null);
           return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
         })));
@@ -38354,18 +38371,7 @@ var Vya = function(a) {
 var aza = function(a, b, c) {
   if (Ha(t(a)) && Jd(c)) switch (a = X.g(c), a instanceof C ? a.G : null) {
     case "starting":
-      return Wl(new k(null, 5, [
-        vq,
-        DJ,
-        kt,
-        "Log in to Matrix with QR",
-        Fl,
-        "Preparing secure rendezvous session...",
-        EJ,
-        $K,
-        oA,
-        GJ
-      ], null));
+      return Wl(new k(null, 5, [vq, DJ, kt, "Log in to Matrix with QR", Fl, "Preparing secure rendezvous session...", EJ, $K, oA, GJ], null));
     case "qr-ready":
       b = ira.g(c);
       if (p(b)) {
@@ -38378,39 +38384,26 @@ var aza = function(a, b, c) {
           }
           d = void 0;
         }
-        return Wl(new k(null, 7, [vq, DJ, kt, "Log in to Matrix with QR", Fl, "Open your signed-in Matrix mobile app, tap Link new device, and scan this QR code.", uEa, d, vEa, ZEa, EJ, $K, oA, GJ], null));
+        return Wl(new k(null, 7, [vq, DJ, kt, "Log in to Matrix with QR", Fl, "Open your signed-in Matrix mobile app, tap Link new device, and scan this QR code.", uEa, d, vEa, hFa, EJ, $K, oA, GJ], null));
       }
       return null;
     case "qr-scanned":
-      return d = YA.g(c), Gf(b, d), Wl(new k(null, 6, [
-        vq,
-        IA,
-        kt,
-        "Enter Check Code",
-        Fl,
-        "QR code scanned! Enter the 2-digit check code shown on your mobile device.",
-        EJ,
-        $K,
-        oA,
-        kK,
-        Zya,
-        new k(null, 5, [mt, "2-Digit Check Code", mK, "00", nK, 2, oK, "numeric", xEa, "Confirm"], null)
-      ], null));
+      return d = YA.g(c), Gf(b, d), Wl(new k(null, 6, [vq, IA, kt, "Enter Check Code", Fl, "QR code scanned! Enter the 2-digit check code shown on your mobile device.", EJ, $K, oA, kK, Zya, new k(null, 5, [
+        mt,
+        "2-Digit Check Code",
+        mK,
+        "00",
+        nK,
+        2,
+        oK,
+        "numeric",
+        xEa,
+        "Confirm"
+      ], null)], null));
     case "waiting-for-token":
       return d = lra.g(c), Gf(b, null), b = new k(null, 5, [vq, IA, kt, "Approve on Mobile Device", Fl, "Check code accepted! Approve sign-in on your mobile device.", EJ, $K, oA, qK], null), b = "string" !== typeof d || qj(d) ? b : Ih.l(b, IA, d), Wl(b);
     case "syncing-secrets":
-      return Wl(new k(null, 5, [
-        vq,
-        rK,
-        kt,
-        "Syncing Encryption Keys",
-        Fl,
-        "Sign-in approved! Syncing encryption keys from your other device...",
-        EJ,
-        $K,
-        oA,
-        qK
-      ], null));
+      return Wl(new k(null, 5, [vq, rK, kt, "Syncing Encryption Keys", Fl, "Sign-in approved! Syncing encryption keys from your other device...", EJ, $K, oA, qK], null));
     case "done":
       return Wl(null);
     default:
@@ -38426,225 +38419,197 @@ var cza = function(a) {
   var c = A(a, VK), d = A(a, jL);
   xH();
   var e = Ki.h(bza, Tc), f = Dj.g(false), l = Dj.g(null), n = Dj.g(null);
-  return Ek((function() {
-    try {
-      return O(N(Wl(new k(null, 5, [vq, DJ, kt, "Log in to Matrix with QR", Fl, "Connecting to homeserver...", EJ, $K, oA, GJ], null))), function() {
-        try {
-          return O(N(Uya(c)), function(r) {
-            try {
-              return O(N(oE.g(r)), function(u) {
-                try {
-                  return N(p(t(f)) ? (function() {
-                    oH(u);
-                    try {
-                      return O(N(Wl(null)), function() {
-                        try {
-                          return N(new k(null, 1, [P, mD], null));
-                        } catch (v) {
-                          return bk(v);
-                        }
-                      });
-                    } catch (v) {
-                      return bk(v);
-                    }
-                  })() : (function() {
-                    Gf(vH, new k(null, 5, [nA, e, Tl, f, oE, u, YA, l, YEa, n], null));
-                    try {
-                      return O(N(usa(u)), function(v) {
-                        try {
-                          return O(N((function() {
-                            var x = nta(v);
-                            oH(v);
-                            return x;
-                          })()), function(x) {
-                            try {
-                              return N(p(t(f)) ? (function() {
-                                b();
-                                oH(u);
-                                try {
-                                  return O(N(Wl(null)), function() {
-                                    try {
-                                      return N(new k(null, 1, [P, mD], null));
-                                    } catch (D) {
-                                      return bk(D);
-                                    }
-                                  });
-                                } catch (D) {
-                                  return bk(D);
-                                }
-                              })() : Ha(x) ? (function() {
-                                b();
-                                oH(u);
-                                try {
-                                  return O(
-                                    N(Wl(null)),
-                                    function() {
-                                      try {
-                                        return N(new k(null, 2, [P, vk, mk, "This homeserver does not support QR code login (requires Matrix OAuth 2.0 / MAS). Use Password or Continue with SSO instead."], null));
-                                      } catch (D) {
-                                        return bk(D);
-                                      }
-                                    }
-                                  );
-                                } catch (D) {
-                                  return bk(D);
-                                }
-                              })() : (function() {
-                                var D = Qya();
-                                D = jf(D);
-                                D = A(D, WEa);
-                                var F = Dsa(u, D), G = new k(null, 1, [wF, function(I) {
-                                  return aza(f, l, I);
-                                }], null);
-                                return Ek((function() {
-                                  try {
-                                    return O(N(yta(F, G)), function() {
-                                      try {
-                                        return N((function() {
-                                          b();
-                                          oH(F);
-                                          try {
-                                            return O(N(Wl(null)), function() {
-                                              try {
-                                                return N(d.g ? d.g(r) : d.call(
-                                                  null,
-                                                  r
-                                                ));
-                                              } catch (I) {
-                                                return bk(I);
-                                              }
-                                            });
-                                          } catch (I) {
-                                            return bk(I);
-                                          }
-                                        })());
-                                      } catch (I) {
-                                        return bk(I);
-                                      }
-                                    });
-                                  } catch (I) {
-                                    return bk(I);
-                                  }
-                                })(), function(I) {
+  return Ek(
+    (function() {
+      try {
+        return O(N(Wl(new k(null, 5, [vq, DJ, kt, "Log in to Matrix with QR", Fl, "Connecting to homeserver...", EJ, $K, oA, GJ], null))), function() {
+          try {
+            return O(N(Uya(c)), function(r) {
+              try {
+                return O(N(oE.g(r)), function(u) {
+                  try {
+                    return N(p(t(f)) ? (function() {
+                      oH(u);
+                      try {
+                        return O(N(Wl(null)), function() {
+                          try {
+                            return N(new k(null, 1, [P, mD], null));
+                          } catch (v) {
+                            return bk(v);
+                          }
+                        });
+                      } catch (v) {
+                        return bk(v);
+                      }
+                    })() : (function() {
+                      Gf(vH, new k(null, 5, [nA, e, Tl, f, oE, u, YA, l, aFa, n], null));
+                      try {
+                        return O(N(usa(u)), function(v) {
+                          try {
+                            return O(N((function() {
+                              var x = nta(v);
+                              oH(v);
+                              return x;
+                            })()), function(x) {
+                              try {
+                                return N(p(t(f)) ? (function() {
                                   b();
-                                  oH(F);
-                                  var K = t(l);
-                                  p(K) && (Gf(l, null), oH(K));
-                                  if (p(t(f))) try {
+                                  oH(u);
+                                  try {
                                     return O(N(Wl(null)), function() {
                                       try {
                                         return N(new k(null, 1, [P, mD], null));
-                                      } catch (Y) {
-                                        return bk(Y);
+                                      } catch (D) {
+                                        return bk(D);
                                       }
                                     });
-                                  } catch (Y) {
-                                    return I = Y, bk(I);
+                                  } catch (D) {
+                                    return bk(D);
                                   }
-                                  else {
-                                    var ba = Hl(I);
-                                    oH(u);
-                                    (function() {
-                                      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.auth", null, vk) : T.call(null, U, "paradise.engine.matrix.auth", null, vk) : true)) {
-                                        var Y = /* @__PURE__ */ new Date();
-                                        y(null);
-                                        qd(null);
-                                        Hs(new Gs(
-                                          U,
-                                          "paradise.engine.matrix.auth",
+                                })() : Ha(x) ? (function() {
+                                  b();
+                                  oH(u);
+                                  try {
+                                    return O(N(Wl(null)), function() {
+                                      try {
+                                        return N(new k(
                                           null,
-                                          vk,
-                                          new yi(function() {
-                                            var ka = new Fs(1, Y, null, "paradise.engine.matrix.auth", new H(null, 2, 5, J, [346, 32], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
-                                              return dr(new H(null, 2, 5, J, ["Matrix QR login failed:", ba], null));
-                                            }), null, null, null, null, null, null, null, null);
-                                            return p(null) ? null.g ? null.g(ka) : null.call(null, ka) : ka;
-                                          })
+                                          2,
+                                          [P, vk, mk, "This homeserver does not support QR code login (requires Matrix OAuth 2.0 / MAS). Use Password or Continue with SSO instead."],
+                                          null
                                         ));
-                                        return p(null) ? null.j ? null.j() : null.call(null) : true;
+                                      } catch (D) {
+                                        return bk(D);
                                       }
-                                      return null;
-                                    })();
+                                    });
+                                  } catch (D) {
+                                    return bk(D);
+                                  }
+                                })() : (function() {
+                                  var D = Qya();
+                                  D = jf(D);
+                                  D = A(D, $Ea);
+                                  var F = Dsa(u, D), G = new k(null, 1, [wF, function(I) {
+                                    return aza(f, l, I);
+                                  }], null);
+                                  return Ek((function() {
                                     try {
-                                      return O(N(Wl(null)), function() {
+                                      return O(N(yta(F, G)), function() {
                                         try {
-                                          return N(new k(null, 2, [P, vk, mk, ba], null));
-                                        } catch (Y) {
-                                          return bk(Y);
+                                          return N((function() {
+                                            b();
+                                            oH(F);
+                                            try {
+                                              return O(N(Wl(null)), function() {
+                                                try {
+                                                  return N(d.g ? d.g(r) : d.call(null, r));
+                                                } catch (I) {
+                                                  return bk(I);
+                                                }
+                                              });
+                                            } catch (I) {
+                                              return bk(I);
+                                            }
+                                          })());
+                                        } catch (I) {
+                                          return bk(I);
                                         }
                                       });
+                                    } catch (I) {
+                                      return bk(I);
+                                    }
+                                  })(), function(I) {
+                                    b();
+                                    oH(F);
+                                    var K = t(l);
+                                    p(K) && (Gf(l, null), oH(K));
+                                    if (p(t(f))) try {
+                                      return O(
+                                        N(Wl(null)),
+                                        function() {
+                                          try {
+                                            return N(new k(null, 1, [P, mD], null));
+                                          } catch (Y) {
+                                            return bk(Y);
+                                          }
+                                        }
+                                      );
                                     } catch (Y) {
                                       return I = Y, bk(I);
                                     }
-                                  }
-                                });
-                              })());
-                            } catch (D) {
-                              return bk(D);
-                            }
-                          });
-                        } catch (x) {
-                          return bk(x);
-                        }
-                      });
-                    } catch (v) {
-                      return bk(v);
-                    }
-                  })());
-                } catch (v) {
-                  return bk(v);
-                }
-              });
-            } catch (u) {
-              return bk(u);
-            }
-          });
-        } catch (r) {
-          return bk(r);
-        }
-      });
-    } catch (r) {
-      return bk(r);
-    }
-  })(), function(r) {
-    b();
-    if (p(t(f))) try {
-      return O(N(Wl(null)), function() {
-        try {
-          return N(new k(null, 1, [P, mD], null));
-        } catch (v) {
-          return bk(v);
-        }
-      });
-    } catch (v) {
-      return r = v, bk(r);
-    }
-    else {
-      var u = Hl(r);
-      (function() {
-        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.auth", null, vk) : T.call(null, U, "paradise.engine.matrix.auth", null, vk) : true)) {
-          var v = /* @__PURE__ */ new Date();
-          y(null);
-          qd(null);
-          Hs(new Gs(U, "paradise.engine.matrix.auth", null, vk, new yi(function() {
-            var x = new Fs(1, v, null, "paradise.engine.matrix.auth", new H(null, 2, 5, J, [356, 16], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
-              return dr(new H(null, 2, 5, J, ["Matrix QR login setup failed:", u], null));
-            }), null, null, null, null, null, null, null, null);
-            return p(null) ? null.g ? null.g(x) : null.call(null, x) : x;
-          })));
-          return p(null) ? null.j ? null.j() : null.call(null) : true;
-        }
-        return null;
-      })();
-      try {
+                                    else {
+                                      var ba = Hl(I);
+                                      oH(u);
+                                      (function() {
+                                        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.auth", null, vk) : T.call(null, U, "paradise.engine.matrix.auth", null, vk) : true)) {
+                                          var Y = /* @__PURE__ */ new Date();
+                                          y(null);
+                                          qd(null);
+                                          Hs(new Gs(U, "paradise.engine.matrix.auth", null, vk, new yi(function() {
+                                            var ka = new Fs(1, Y, null, "paradise.engine.matrix.auth", new H(null, 2, 5, J, [346, 32], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+                                              return dr(new H(
+                                                null,
+                                                2,
+                                                5,
+                                                J,
+                                                ["Matrix QR login failed:", ba],
+                                                null
+                                              ));
+                                            }), null, null, null, null, null, null, null, null);
+                                            return p(null) ? null.g ? null.g(ka) : null.call(null, ka) : ka;
+                                          })));
+                                          return p(null) ? null.j ? null.j() : null.call(null) : true;
+                                        }
+                                        return null;
+                                      })();
+                                      try {
+                                        return O(N(Wl(null)), function() {
+                                          try {
+                                            return N(new k(null, 2, [P, vk, mk, ba], null));
+                                          } catch (Y) {
+                                            return bk(Y);
+                                          }
+                                        });
+                                      } catch (Y) {
+                                        return I = Y, bk(I);
+                                      }
+                                    }
+                                  });
+                                })());
+                              } catch (D) {
+                                return bk(D);
+                              }
+                            });
+                          } catch (x) {
+                            return bk(x);
+                          }
+                        });
+                      } catch (v) {
+                        return bk(v);
+                      }
+                    })());
+                  } catch (v) {
+                    return bk(v);
+                  }
+                });
+              } catch (u) {
+                return bk(u);
+              }
+            });
+          } catch (r) {
+            return bk(r);
+          }
+        });
+      } catch (r) {
+        return bk(r);
+      }
+    })(),
+    function(r) {
+      b();
+      if (p(t(f))) try {
         return O(N(Wl(null)), function() {
           try {
-            return N(new k(
-              null,
-              2,
-              [P, vk, mk, u],
-              null
-            ));
+            return N(new k(null, 1, [P, mD], null));
           } catch (v) {
             return bk(v);
           }
@@ -38652,282 +38617,20 @@ var cza = function(a) {
       } catch (v) {
         return r = v, bk(r);
       }
-    }
-  });
-};
-var fza = function(a) {
-  function b() {
-    return z.h(nA.g(t(vH)), f) ? Gf(vH, null) : null;
-  }
-  a = jf(a);
-  var c = A(a, VK), d = A(a, av), e = A(a, jL);
-  xH();
-  var f = Ki.h(bza, Tc), l = Dj.g(false), n = Dj.g(null), r = z.h(d, PF);
-  return Ek(
-    (function() {
-      try {
-        return O(N(Uya(c)), function(u) {
-          try {
-            return O(N(oE.g(u)), function(v) {
-              try {
-                return O(N(usa(v)), function(x) {
-                  try {
-                    if (p(t(l))) {
-                      oH(x);
-                      oH(v);
-                      var D = new k(null, 1, [P, mD], null);
-                    } else D = (function() {
-                      var F = nta(x), G = ota(x);
-                      oH(x);
-                      if (F) {
-                        F = Qya();
-                        G = jf(F);
-                        F = A(G, WEa);
-                        var I = A(G, yz);
-                        a: switch (d instanceof C ? d.G : null) {
-                          case "register":
-                            G = AF;
-                            break a;
-                          case "login":
-                            G = BF;
-                            break a;
-                          default:
-                            G = null;
-                        }
-                        Gf(vH, new k(null, 4, [nA, f, Tl, l, oE, v, YEa, n], null));
-                        try {
-                          return O(N(Qsa(v, F, G)), function(K) {
-                            try {
-                              return O(N(Gf(n, K)), function() {
-                                try {
-                                  return O(N(ija(K)), function(ba) {
-                                    try {
-                                      return O(N(r ? "Create Matrix Account" : "Sign in with OIDC"), function(Y) {
-                                        try {
-                                          return O(N(Wl(new k(null, 5, [
-                                            vq,
-                                            tK,
-                                            kt,
-                                            Y,
-                                            Fl,
-                                            r ? "Complete account registration in the authentication window." : "Complete sign-in in the authentication window.",
-                                            Ql,
-                                            ba,
-                                            oA,
-                                            GJ
-                                          ], null))), function() {
-                                            try {
-                                              return O(N(xba(new k(null, 3, [Ql, ba, kt, Y, $Ea, I], null))), function(ka) {
-                                                try {
-                                                  return N(p(t(l)) ? (function() {
-                                                    try {
-                                                      return O(N(Wl(null)), function() {
-                                                        try {
-                                                          return N(new k(null, 1, [P, mD], null));
-                                                        } catch (ha) {
-                                                          return bk(ha);
-                                                        }
-                                                      });
-                                                    } catch (ha) {
-                                                      return bk(ha);
-                                                    }
-                                                  })() : p((function() {
-                                                    var ha = Pl.g(ka);
-                                                    return p(ha) ? !qj(q.g(aFa.g(ka))) : ha;
-                                                  })()) ? Ek((function() {
-                                                    try {
-                                                      return O(N(Asa(v, aFa.g(ka))), function() {
-                                                        try {
-                                                          return N((function() {
-                                                            b();
-                                                            Gf(n, null);
-                                                            oH(K);
-                                                            try {
-                                                              return O(N(Wl(null)), function() {
-                                                                try {
-                                                                  return N(e.g ? e.g(u) : e.call(
-                                                                    null,
-                                                                    u
-                                                                  ));
-                                                                } catch (ha) {
-                                                                  return bk(ha);
-                                                                }
-                                                              });
-                                                            } catch (ha) {
-                                                              return bk(ha);
-                                                            }
-                                                          })());
-                                                        } catch (ha) {
-                                                          return bk(ha);
-                                                        }
-                                                      });
-                                                    } catch (ha) {
-                                                      return bk(ha);
-                                                    }
-                                                  })(), function(ha) {
-                                                    b();
-                                                    oH(K);
-                                                    oH(v);
-                                                    var Ca = Hl(ha);
-                                                    (function() {
-                                                      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.auth", null, vk) : T.call(null, U, "paradise.engine.matrix.auth", null, vk) : true)) {
-                                                        var Ea = /* @__PURE__ */ new Date();
-                                                        y(null);
-                                                        qd(null);
-                                                        Hs(new Gs(U, "paradise.engine.matrix.auth", null, vk, new yi(function() {
-                                                          var db = new Fs(
-                                                            1,
-                                                            Ea,
-                                                            null,
-                                                            "paradise.engine.matrix.auth",
-                                                            new H(null, 2, 5, J, [421, 32], null),
-                                                            null,
-                                                            U,
-                                                            null,
-                                                            vk,
-                                                            null,
-                                                            null,
-                                                            null,
-                                                            null,
-                                                            null,
-                                                            new yi(function() {
-                                                              return dr(new H(null, 2, 5, J, ["Matrix OAuth callback login failed:", Ca], null));
-                                                            }),
-                                                            null,
-                                                            null,
-                                                            null,
-                                                            null,
-                                                            null,
-                                                            null,
-                                                            null,
-                                                            null
-                                                          );
-                                                          return p(null) ? null.g ? null.g(db) : null.call(null, db) : db;
-                                                        })));
-                                                        return p(null) ? null.j ? null.j() : null.call(null) : true;
-                                                      }
-                                                      return null;
-                                                    })();
-                                                    try {
-                                                      return O(N(Wl(null)), function() {
-                                                        try {
-                                                          return N(new k(null, 2, [P, vk, mk, Ca], null));
-                                                        } catch (Ea) {
-                                                          return bk(Ea);
-                                                        }
-                                                      });
-                                                    } catch (Ea) {
-                                                      return bk(Ea);
-                                                    }
-                                                  }) : p(Tl.g(ka)) ? (function() {
-                                                    xH();
-                                                    try {
-                                                      return O(N(Wl(null)), function() {
-                                                        try {
-                                                          return N(new k(null, 1, [
-                                                            P,
-                                                            mD
-                                                          ], null));
-                                                        } catch (ha) {
-                                                          return bk(ha);
-                                                        }
-                                                      });
-                                                    } catch (ha) {
-                                                      return bk(ha);
-                                                    }
-                                                  })() : (function() {
-                                                    xH();
-                                                    try {
-                                                      return O(N(Wl(null)), function() {
-                                                        try {
-                                                          var ha = P, Ca = vk.g(ka);
-                                                          return N(new k(null, 2, [ha, vk, mk, p(Ca) ? Ca : "Could not capture OIDC callback. Try signing in via Paradise Desktop or Web."], null));
-                                                        } catch (Ea) {
-                                                          return bk(Ea);
-                                                        }
-                                                      });
-                                                    } catch (ha) {
-                                                      return bk(ha);
-                                                    }
-                                                  })());
-                                                } catch (ha) {
-                                                  return bk(ha);
-                                                }
-                                              });
-                                            } catch (ka) {
-                                              return bk(ka);
-                                            }
-                                          });
-                                        } catch (ka) {
-                                          return bk(ka);
-                                        }
-                                      });
-                                    } catch (Y) {
-                                      return bk(Y);
-                                    }
-                                  });
-                                } catch (ba) {
-                                  return bk(ba);
-                                }
-                              });
-                            } catch (ba) {
-                              return bk(ba);
-                            }
-                          });
-                        } catch (K) {
-                          return bk(K);
-                        }
-                      } else {
-                        if (!r && G) return F = jj(VK.g(u), /\/+$/, ""), G = Pya(), G = jf(G), I = A(G, yz), F = [F, "/_matrix/client/v3/login/sso/redirect?redirectUrl=", q.g(gl(I))].join(""), oH(v), new k(null, 2, [P, "redirect", Ql, F], null);
-                        if (r) return oH(v), new k(null, 2, [P, vk, mk, "This homeserver does not advertise OIDC registration. Create an account on your homeserver's website and sign in here."], null);
-                        oH(v);
-                        return new k(null, 2, [P, vk, mk, "This homeserver does not support OIDC or SSO login."], null);
-                      }
-                    })();
-                    return N(D);
-                  } catch (F) {
-                    return bk(F);
-                  }
-                });
-              } catch (x) {
-                return bk(x);
-              }
-            });
-          } catch (v) {
-            return bk(v);
-          }
-        });
-      } catch (u) {
-        return bk(u);
-      }
-    })(),
-    function(u) {
-      b();
-      if (p(t(l))) try {
-        return O(N(Wl(null)), function() {
-          try {
-            return N(new k(null, 1, [P, mD], null));
-          } catch (x) {
-            return bk(x);
-          }
-        });
-      } catch (x) {
-        return u = x, bk(u);
-      }
       else {
-        var v = Hl(u);
+        var u = Hl(r);
         (function() {
           if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.auth", null, vk) : T.call(null, U, "paradise.engine.matrix.auth", null, vk) : true)) {
-            var x = /* @__PURE__ */ new Date();
+            var v = /* @__PURE__ */ new Date();
             y(null);
             qd(null);
             Hs(new Gs(U, "paradise.engine.matrix.auth", null, vk, new yi(function() {
-              var D = new Fs(
+              var x = new Fs(
                 1,
-                x,
+                v,
                 null,
                 "paradise.engine.matrix.auth",
-                new H(null, 2, 5, J, [468, 16], null),
+                new H(null, 2, 5, J, [356, 16], null),
                 null,
                 U,
                 null,
@@ -38938,7 +38641,7 @@ var fza = function(a) {
                 null,
                 null,
                 new yi(function() {
-                  return dr(new H(null, 2, 5, J, ["Matrix OAuth/SSO login failed:", v], null));
+                  return dr(new H(null, 2, 5, J, ["Matrix QR login setup failed:", u], null));
                 }),
                 null,
                 null,
@@ -38949,7 +38652,7 @@ var fza = function(a) {
                 null,
                 null
               );
-              return p(null) ? null.g ? null.g(D) : null.call(null, D) : D;
+              return p(null) ? null.g ? null.g(x) : null.call(null, x) : x;
             })));
             return p(null) ? null.j ? null.j() : null.call(null) : true;
           }
@@ -38958,21 +38661,293 @@ var fza = function(a) {
         try {
           return O(N(Wl(null)), function() {
             try {
-              return N(new k(null, 2, [P, vk, mk, v], null));
-            } catch (x) {
-              return bk(x);
+              return N(new k(null, 2, [P, vk, mk, u], null));
+            } catch (v) {
+              return bk(v);
             }
           });
-        } catch (x) {
-          return u = x, bk(u);
+        } catch (v) {
+          return r = v, bk(r);
         }
       }
     }
   );
 };
+var fza = function(a) {
+  function b() {
+    return z.h(nA.g(t(vH)), f) ? Gf(vH, null) : null;
+  }
+  a = jf(a);
+  var c = A(a, VK), d = A(a, av), e = A(a, jL);
+  xH();
+  var f = Ki.h(bza, Tc), l = Dj.g(false), n = Dj.g(null), r = z.h(d, PF);
+  return Ek((function() {
+    try {
+      return O(N(Uya(c)), function(u) {
+        try {
+          return O(N(oE.g(u)), function(v) {
+            try {
+              return O(N(usa(v)), function(x) {
+                try {
+                  if (p(t(l))) {
+                    oH(x);
+                    oH(v);
+                    var D = new k(null, 1, [P, mD], null);
+                  } else D = (function() {
+                    var F = nta(x), G = ota(x);
+                    oH(x);
+                    if (F) {
+                      F = Qya();
+                      G = jf(F);
+                      F = A(G, $Ea);
+                      var I = A(G, yz);
+                      a: switch (d instanceof C ? d.G : null) {
+                        case "register":
+                          G = AF;
+                          break a;
+                        case "login":
+                          G = BF;
+                          break a;
+                        default:
+                          G = null;
+                      }
+                      Gf(vH, new k(null, 4, [
+                        nA,
+                        f,
+                        Tl,
+                        l,
+                        oE,
+                        v,
+                        aFa,
+                        n
+                      ], null));
+                      try {
+                        return O(N(Qsa(v, F, G)), function(K) {
+                          try {
+                            return O(N(Gf(n, K)), function() {
+                              try {
+                                return O(N(ija(K)), function(ba) {
+                                  try {
+                                    return O(N(r ? "Create Matrix Account" : "Sign in with OIDC"), function(Y) {
+                                      try {
+                                        return O(N(Wl(new k(null, 5, [vq, tK, kt, Y, Fl, r ? "Complete account registration in the authentication window." : "Complete sign-in in the authentication window.", Ql, ba, oA, GJ], null))), function() {
+                                          try {
+                                            return O(N(xba(new k(null, 3, [Ql, ba, kt, Y, kFa, I], null))), function(ka) {
+                                              try {
+                                                return N(p(t(l)) ? (function() {
+                                                  try {
+                                                    return O(
+                                                      N(Wl(null)),
+                                                      function() {
+                                                        try {
+                                                          return N(new k(null, 1, [P, mD], null));
+                                                        } catch (ha) {
+                                                          return bk(ha);
+                                                        }
+                                                      }
+                                                    );
+                                                  } catch (ha) {
+                                                    return bk(ha);
+                                                  }
+                                                })() : p((function() {
+                                                  var ha = Pl.g(ka);
+                                                  return p(ha) ? !qj(q.g(nFa.g(ka))) : ha;
+                                                })()) ? Ek((function() {
+                                                  try {
+                                                    return O(N(Asa(v, nFa.g(ka))), function() {
+                                                      try {
+                                                        return N((function() {
+                                                          b();
+                                                          Gf(n, null);
+                                                          oH(K);
+                                                          try {
+                                                            return O(N(Wl(null)), function() {
+                                                              try {
+                                                                return N(e.g ? e.g(u) : e.call(null, u));
+                                                              } catch (ha) {
+                                                                return bk(ha);
+                                                              }
+                                                            });
+                                                          } catch (ha) {
+                                                            return bk(ha);
+                                                          }
+                                                        })());
+                                                      } catch (ha) {
+                                                        return bk(ha);
+                                                      }
+                                                    });
+                                                  } catch (ha) {
+                                                    return bk(ha);
+                                                  }
+                                                })(), function(ha) {
+                                                  b();
+                                                  oH(K);
+                                                  oH(v);
+                                                  var Ca = Hl(ha);
+                                                  (function() {
+                                                    if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.auth", null, vk) : T.call(null, U, "paradise.engine.matrix.auth", null, vk) : true)) {
+                                                      var Ea = /* @__PURE__ */ new Date();
+                                                      y(null);
+                                                      qd(null);
+                                                      Hs(new Gs(U, "paradise.engine.matrix.auth", null, vk, new yi(function() {
+                                                        var db = new Fs(1, Ea, null, "paradise.engine.matrix.auth", new H(null, 2, 5, J, [421, 32], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+                                                          return dr(new H(null, 2, 5, J, ["Matrix OAuth callback login failed:", Ca], null));
+                                                        }), null, null, null, null, null, null, null, null);
+                                                        return p(null) ? null.g ? null.g(db) : null.call(null, db) : db;
+                                                      })));
+                                                      return p(null) ? null.j ? null.j() : null.call(null) : true;
+                                                    }
+                                                    return null;
+                                                  })();
+                                                  try {
+                                                    return O(N(Wl(null)), function() {
+                                                      try {
+                                                        return N(new k(null, 2, [P, vk, mk, Ca], null));
+                                                      } catch (Ea) {
+                                                        return bk(Ea);
+                                                      }
+                                                    });
+                                                  } catch (Ea) {
+                                                    return bk(Ea);
+                                                  }
+                                                }) : p(Tl.g(ka)) ? (function() {
+                                                  xH();
+                                                  try {
+                                                    return O(N(Wl(null)), function() {
+                                                      try {
+                                                        return N(new k(null, 1, [P, mD], null));
+                                                      } catch (ha) {
+                                                        return bk(ha);
+                                                      }
+                                                    });
+                                                  } catch (ha) {
+                                                    return bk(ha);
+                                                  }
+                                                })() : (function() {
+                                                  xH();
+                                                  try {
+                                                    return O(N(Wl(null)), function() {
+                                                      try {
+                                                        var ha = P, Ca = vk.g(ka);
+                                                        return N(new k(
+                                                          null,
+                                                          2,
+                                                          [ha, vk, mk, p(Ca) ? Ca : "Could not capture OIDC callback. Try signing in via Paradise Desktop or Web."],
+                                                          null
+                                                        ));
+                                                      } catch (Ea) {
+                                                        return bk(Ea);
+                                                      }
+                                                    });
+                                                  } catch (ha) {
+                                                    return bk(ha);
+                                                  }
+                                                })());
+                                              } catch (ha) {
+                                                return bk(ha);
+                                              }
+                                            });
+                                          } catch (ka) {
+                                            return bk(ka);
+                                          }
+                                        });
+                                      } catch (ka) {
+                                        return bk(ka);
+                                      }
+                                    });
+                                  } catch (Y) {
+                                    return bk(Y);
+                                  }
+                                });
+                              } catch (ba) {
+                                return bk(ba);
+                              }
+                            });
+                          } catch (ba) {
+                            return bk(ba);
+                          }
+                        });
+                      } catch (K) {
+                        return bk(K);
+                      }
+                    } else {
+                      if (!r && G) return F = jj(VK.g(u), /\/+$/, ""), G = Pya(), G = jf(G), I = A(G, yz), F = [F, "/_matrix/client/v3/login/sso/redirect?redirectUrl=", q.g(gl(I))].join(""), oH(v), new k(null, 2, [P, "redirect", Ql, F], null);
+                      if (r) return oH(v), new k(null, 2, [P, vk, mk, "This homeserver does not advertise OIDC registration. Create an account on your homeserver's website and sign in here."], null);
+                      oH(v);
+                      return new k(null, 2, [P, vk, mk, "This homeserver does not support OIDC or SSO login."], null);
+                    }
+                  })();
+                  return N(D);
+                } catch (F) {
+                  return bk(F);
+                }
+              });
+            } catch (x) {
+              return bk(x);
+            }
+          });
+        } catch (v) {
+          return bk(v);
+        }
+      });
+    } catch (u) {
+      return bk(u);
+    }
+  })(), function(u) {
+    b();
+    if (p(t(l))) try {
+      return O(N(Wl(null)), function() {
+        try {
+          return N(new k(
+            null,
+            1,
+            [P, mD],
+            null
+          ));
+        } catch (x) {
+          return bk(x);
+        }
+      });
+    } catch (x) {
+      return u = x, bk(u);
+    }
+    else {
+      var v = Hl(u);
+      (function() {
+        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.auth", null, vk) : T.call(null, U, "paradise.engine.matrix.auth", null, vk) : true)) {
+          var x = /* @__PURE__ */ new Date();
+          y(null);
+          qd(null);
+          Hs(new Gs(U, "paradise.engine.matrix.auth", null, vk, new yi(function() {
+            var D = new Fs(1, x, null, "paradise.engine.matrix.auth", new H(null, 2, 5, J, [468, 16], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+              return dr(new H(null, 2, 5, J, [
+                "Matrix OAuth/SSO login failed:",
+                v
+              ], null));
+            }), null, null, null, null, null, null, null, null);
+            return p(null) ? null.g ? null.g(D) : null.call(null, D) : D;
+          })));
+          return p(null) ? null.j ? null.j() : null.call(null) : true;
+        }
+        return null;
+      })();
+      try {
+        return O(N(Wl(null)), function() {
+          try {
+            return N(new k(null, 2, [P, vk, mk, v], null));
+          } catch (x) {
+            return bk(x);
+          }
+        });
+      } catch (x) {
+        return u = x, bk(u);
+      }
+    }
+  });
+};
 var NH = function(a) {
   try {
-    return gwa(AEa, new k(null, 2, [IH, hFa, wDa, a], null));
+    return gwa(AEa, new k(null, 2, [IH, vFa, wDa, a], null));
   } catch (b) {
     return null;
   }
@@ -38981,34 +38956,41 @@ var jza = function() {
   var a = t(OH);
   if (p(a)) {
     a = jf(a);
-    a = A(a, kFa);
+    a = A(a, BFa);
     Gf(OH, null);
     try {
       a.j ? a.j() : a.call(null);
     } catch (b) {
     }
   }
-  return new k(null, 1, [P, Pl], null);
+  return new k(
+    null,
+    1,
+    [P, Pl],
+    null
+  );
 };
 var oza = function(a, b) {
   if (Ha(t(a)) && Jd(b)) switch (a = X.g(b), a instanceof C ? a.G : null) {
     case "starting":
-      return NH(new k(null, 2, [oA, nFa, Fl, "Establishing secure channel with new device..."], null));
+      return NH(new k(null, 2, [oA, CFa, Fl, "Establishing secure channel with new device..."], null));
     case "establishing-secure-channel":
-      return a = ora.g(b), b = p(a) ? a : q.g(qB.g(b)), NH(new k(null, 4, [
-        oA,
-        qB,
-        kt,
-        "Confirm Check Code",
-        Fl,
-        "Enter this 2-digit code on the device you are signing into.",
-        IA,
-        b
-      ], null));
+      return a = ora.g(b), b = p(a) ? a : q.g(qB.g(b)), NH(new k(null, 4, [oA, qB, kt, "Confirm Check Code", Fl, "Enter this 2-digit code on the device you are signing into.", IA, b], null));
     case "waiting-for-auth":
-      return a = rra.g(b), p(a) && oH(a), NH(new k(null, 5, [oA, vFa, kt, "Approve Sign-In", Fl, "Complete approval in your browser to sign in the other device.", Ql, qra.g(b), BFa, true], null));
+      return a = rra.g(b), p(a) && oH(a), NH(new k(null, 5, [
+        oA,
+        EFa,
+        kt,
+        "Approve Sign-In",
+        Fl,
+        "Complete approval in your browser to sign in the other device.",
+        Ql,
+        qra.g(b),
+        FFa,
+        true
+      ], null));
     case "syncing-secrets":
-      return NH(new k(null, 2, [oA, CFa, Fl, "Syncing encryption keys to new device..."], null));
+      return NH(new k(null, 2, [oA, GFa, Fl, "Syncing encryption keys to new device..."], null));
     case "done":
       return NH(new k(null, 3, [oA, OA, kt, "Device Signed In", Fl, "The new device is now signed in and verified."], null));
     default:
@@ -39018,37 +39000,45 @@ var oza = function(a, b) {
 };
 var sza = function(a, b) {
   function c() {
-    z.h(
-      EFa.g(t(OH)),
-      d
-    ) && Gf(OH, null);
+    z.h(HFa.g(t(OH)), d) && Gf(OH, null);
     oH(t(l));
     Gf(l, null);
     oH(t(f));
     return Gf(f, null);
   }
   b = jf(b);
-  b = A(b, FFa);
+  b = A(b, IFa);
   jza();
-  if (Ha(a)) return N(new k(null, 3, [P, vk, oA, vk, mk, "No active Matrix session."], null));
+  if (Ha(a)) return N(new k(
+    null,
+    3,
+    [P, vk, oA, vk, mk, "No active Matrix session."],
+    null
+  ));
   if ("string" !== typeof b || qj(b)) return N(new k(null, 3, [P, vk, oA, vk, mk, "Invalid QR code payload."], null));
   var d = Ki.h(rza, Tc), e = Dj.g(false), f = Dj.g(null), l = Dj.g(null);
   try {
     var n = fl(b), r = Lta(n), u = Csa(a);
     Gf(l, r);
     Gf(f, u);
-    Gf(OH, new k(null, 2, [EFa, d, kFa, function() {
+    Gf(OH, new k(null, 2, [HFa, d, BFa, function() {
       Gf(e, true);
       return c();
     }], null));
     return Ek(O(lta(u, r, new k(null, 1, [wF, function(v) {
-      return oza(
-        e,
-        v
-      );
+      return oza(e, v);
     }], null)), function() {
       c();
-      return p(t(e)) ? new k(null, 1, [P, mD], null) : new k(null, 4, [P, Pl, oA, OA, kt, "Device Signed In", Fl, "The new device is now signed in and verified."], null);
+      return p(t(e)) ? new k(null, 1, [P, mD], null) : new k(null, 4, [
+        P,
+        Pl,
+        oA,
+        OA,
+        kt,
+        "Device Signed In",
+        Fl,
+        "The new device is now signed in and verified."
+      ], null);
     }), function(v) {
       c();
       if (p(t(e))) return new k(null, 1, [P, mD], null);
@@ -39059,33 +39049,16 @@ var sza = function(a, b) {
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.auth", null, vk, new yi(function() {
-            var F = new Fs(
-              1,
-              D,
-              null,
-              "paradise.engine.matrix.auth",
-              new H(null, 2, 5, J, [592, 22], null),
-              null,
-              U,
-              null,
-              vk,
-              null,
-              null,
-              null,
-              null,
-              null,
-              new yi(function() {
-                return dr(new H(null, 2, 5, J, ["Matrix QR grant failed:", x], null));
-              }),
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            );
+            var F = new Fs(1, D, null, "paradise.engine.matrix.auth", new H(null, 2, 5, J, [592, 22], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+              return dr(new H(
+                null,
+                2,
+                5,
+                J,
+                ["Matrix QR grant failed:", x],
+                null
+              ));
+            }), null, null, null, null, null, null, null, null);
             return p(null) ? null.g ? null.g(F) : null.call(null, F) : F;
           })));
           return p(null) ? null.j ? null.j() : null.call(null) : true;
@@ -39187,8 +39160,8 @@ var yza = function(a) {
     return new H(null, 2, 5, J, [d, c], null);
   }, t($H)));
   return Zf(function(c) {
-    return Wo.h(c, GFa);
-  }, ce(bi(GFa, wq), Df(function(c) {
+    return Wo.h(c, JFa);
+  }, ce(bi(JFa, wq), Df(function(c) {
     var d = wq.g(c), e = Rd(LK.g(c)), f = (function() {
       var v = $z.g(c);
       v = p(v) ? v : "Joined";
@@ -39207,7 +39180,7 @@ var yza = function(a) {
       return p(v) ? v : 0;
     })() | 0, u = Rd(GK.g(c));
     l = 0 < l ? l : 0 < n ? n : 0 < r ? r : u ? 1 : 0;
-    return p(p(d) ? e && !f && 0 < l : d) ? Ah([Vx, IK, ut, Ln, vt, wq, cFa, JK, GFa, st], [r, true, false, (function() {
+    return p(p(d) ? e && !f && 0 < l : d) ? Ah([Vx, IK, ut, Ln, vt, wq, cFa, JK, JFa, st], [r, true, false, (function() {
       var v = Ln.g(c);
       return p(v) ? v : "Loading...";
     })(), Oy.g(c), q.g(d), l, 0 < r, vd(b, d, 999999), true]) : null;
@@ -39215,30 +39188,45 @@ var yza = function(a) {
 };
 var zza = function(a) {
   return je(function(b, c, d) {
-    return Ih.l(b, c, new k(null, 7, [RK, (function() {
-      var e = DK.g(d);
-      return p(e) ? e : 0;
-    })() | 0, kL, (function() {
-      var e = HFa.g(d);
-      if (p(e)) return e;
-      e = DK.g(d);
-      return p(e) ? e : 0;
-    })() | 0, Vx, (function() {
-      var e = EK.g(d);
-      return p(e) ? e : 0;
-    })() | 0, tL, (function() {
-      var e = IFa.g(d);
-      if (p(e)) return e;
-      e = EK.g(d);
-      return p(e) ? e : 0;
-    })() | 0, uL, z.h((function() {
-      var e = $z.g(d);
-      e = null == e ? null : q.g(e);
-      return null == e ? null : lj(e);
-    })(), "invited"), Ct, (function() {
-      var e = bg(d, new H(null, 2, 5, J, [wL, Ct], null));
-      return p(e) ? e : 0;
-    })(), zA, bg(d, new H(null, 2, 5, J, [wL, dL], null))], null));
+    return Ih.l(b, c, new k(null, 7, [
+      RK,
+      (function() {
+        var e = DK.g(d);
+        return p(e) ? e : 0;
+      })() | 0,
+      kL,
+      (function() {
+        var e = KFa.g(d);
+        if (p(e)) return e;
+        e = DK.g(d);
+        return p(e) ? e : 0;
+      })() | 0,
+      Vx,
+      (function() {
+        var e = EK.g(d);
+        return p(e) ? e : 0;
+      })() | 0,
+      tL,
+      (function() {
+        var e = TFa.g(d);
+        if (p(e)) return e;
+        e = EK.g(d);
+        return p(e) ? e : 0;
+      })() | 0,
+      uL,
+      z.h((function() {
+        var e = $z.g(d);
+        e = null == e ? null : q.g(e);
+        return null == e ? null : lj(e);
+      })(), "invited"),
+      Ct,
+      (function() {
+        var e = bg(d, new H(null, 2, 5, J, [wL, Ct], null));
+        return p(e) ? e : 0;
+      })(),
+      zA,
+      bg(d, new H(null, 2, 5, J, [wL, dL], null))
+    ], null));
   }, hf, a);
 };
 var Aza = function() {
@@ -39257,7 +39245,10 @@ var Bza = function(a) {
     })())) Ki.l(lI, Wk, f);
     else {
       for (var l = p(d) ? d : p(e) ? e : b, n = t(oI), r = w(f), u = null, v = 0, x = 0; ; ) if (x < v) {
-        var D = u.U(null, x), F = ud(D, 0, null), G = ud(D, 1, null), I = A(a, F), K = A(c, F), ba = b < vd(n, F, 0), Y = wL.g(I), ka = Rd(zL.g(Y)), ha = (function() {
+        var D = u.U(
+          null,
+          x
+        ), F = ud(D, 0, null), G = ud(D, 1, null), I = A(a, F), K = A(c, F), ba = b < vd(n, F, 0), Y = wL.g(I), ka = Rd(zL.g(Y)), ha = (function() {
           var eb = Ct.g(G);
           return p(eb) ? eb : 0;
         })(), Ca = 0 < ha && 12e4 >= b - ha;
@@ -39272,22 +39263,33 @@ var Bza = function(a) {
           p((function() {
             var eb = db;
             return p(eb) ? eb : Mb || Nb;
-          })()) && fG(eu, Ah([zA, vt, Hp, WK, Yt, Ct, Js, zx, El, st], [(function() {
-            var eb = zA.g(G);
-            return p(eb) ? eb : [q.g(F), ":", q.g(ha)].join("");
-          })(), (function() {
-            var eb = BL.g(Y);
-            return p(eb) ? eb : Oy.g(I);
-          })(), "in-app-notification", Rd(Mb), (function() {
-            var eb = LL.g(Y);
-            return p(eb) ? eb : Ln.g(I);
-          })(), ha, q.g(F), (function() {
-            var eb = Ln.g(I);
-            return p(eb) ? eb : q.g(F);
-          })(), (function() {
-            var eb = El.g(Y);
-            return p(eb) ? eb : p(db) ? "Invited you to chat" : null;
-          })(), Rd(LK.g(I))]));
+          })()) && fG(eu, Ah([zA, vt, Hp, WK, Yt, Ct, Js, zx, El, st], [
+            (function() {
+              var eb = zA.g(G);
+              return p(eb) ? eb : [q.g(F), ":", q.g(ha)].join("");
+            })(),
+            (function() {
+              var eb = BL.g(Y);
+              return p(eb) ? eb : Oy.g(I);
+            })(),
+            "in-app-notification",
+            Rd(Mb),
+            (function() {
+              var eb = LL.g(Y);
+              return p(eb) ? eb : Ln.g(I);
+            })(),
+            ha,
+            q.g(F),
+            (function() {
+              var eb = Ln.g(I);
+              return p(eb) ? eb : q.g(F);
+            })(),
+            (function() {
+              var eb = El.g(Y);
+              return p(eb) ? eb : p(db) ? "Invited you to chat" : null;
+            })(),
+            Rd(LK.g(I))
+          ]));
         } else {
           var lc = Vx.g(G) > Vx.g(K), pc = RK.g(G) > RK.g(K), ad = (function() {
             var eb = uL.g(G);
@@ -39418,7 +39420,12 @@ var Cza = function() {
   Gf(tI, null);
   var a = WH(), b = vza(a), c = yza(a);
   Bza(a);
-  E(t(uI), b) && (Gf(uI, b), fG(eu, new k(null, 2, [Hp, "space-unreads-sync", hL, b], null)));
+  E(t(uI), b) && (Gf(uI, b), fG(eu, new k(null, 2, [
+    Hp,
+    "space-unreads-sync",
+    hL,
+    b
+  ], null)));
   return E(t(wI), c) ? (Gf(wI, c), fG(eu, new k(null, 2, [Hp, "dm-pops-sync", iL, c], null))) : null;
 };
 var yI = function() {
@@ -39434,15 +39441,16 @@ var Dza = function(a, b, c) {
   }), yI());
 };
 var AI = function(a) {
-  Ki.h(
-    YH,
-    function(b) {
-      return Ra.l(function(c, d) {
-        var e = wq.g(d), f = oL.g(d);
-        return p(p(e) ? f : e) ? iG(c, new H(null, 2, 5, J, [f, e], null), new k(null, 2, [wq, e, CK, Rd(HK.g(d))], null)) : c;
-      }, b, a);
-    }
-  );
+  Ki.h(YH, function(b) {
+    return Ra.l(function(c, d) {
+      var e = wq.g(d), f = oL.g(d);
+      return p(p(e) ? f : e) ? iG(
+        c,
+        new H(null, 2, 5, J, [f, e], null),
+        new k(null, 2, [wq, e, CK, Rd(HK.g(d))], null)
+      ) : c;
+    }, b, a);
+  });
 };
 var Eza = function(a) {
   var b = Ra.l(function(c, d) {
@@ -39463,15 +39471,7 @@ var Fza = function(a) {
   Gf(VH, c);
   w(d) && (b = function(e) {
     return Ra.l(function(f, l) {
-      return B(f, l) ? Vk.A(
-        f,
-        l,
-        Ih,
-        FK,
-        0,
-        DK,
-        od([0, EK, 0, GK, false])
-      ) : f;
+      return B(f, l) ? Vk.A(f, l, Ih, FK, 0, DK, od([0, EK, 0, GK, false])) : f;
     }, e, d);
   }, Ki.h(UH, b), Ki.h(TH, b));
   AI(a);
@@ -39536,7 +39536,7 @@ var Iza = function(a) {
 var BI = function(a) {
   if (p(a)) {
     var b = function(c) {
-      return B(c, a) ? Vk.A(c, a, Ih, FK, 0, DK, od([0, EK, 0, HFa, 0, IFa, 0, GK, false])) : c;
+      return B(c, a) ? Vk.A(c, a, Ih, FK, 0, DK, od([0, EK, 0, KFa, 0, TFa, 0, GK, false])) : c;
     };
     Ki.o(oI, Ih, a, xl() + 8e3);
     Ki.l(VH, Wo, a);
@@ -39547,10 +39547,7 @@ var BI = function(a) {
   return null;
 };
 var CI = function(a) {
-  for (a = pj(q.g(p(a) ? a : "")); ; ) if (0 < a.length && z.h(a.substring(a.length - 1), "/")) a = a.substring(
-    0,
-    a.length - 1
-  );
+  for (a = pj(q.g(p(a) ? a : "")); ; ) if (0 < a.length && z.h(a.substring(a.length - 1), "/")) a = a.substring(0, a.length - 1);
   else return a;
 };
 var FI = function() {
@@ -39560,7 +39557,7 @@ var FI = function() {
     if (p(b)) {
       var c = CI(iA.g(b)), d = q, e = d.g, f = wt.g(b), l = e.call(d, p(f) ? f : ""), n = eA.g(b), r = gA.g(b), u = q.g(p(l) ? l : ""), v = rj(u, ":"), x = p(p(v) ? v + 1 < u.length : v) ? u.substring(v + 1) : null;
       var D = p(x) ? x : ll.g(nl(c));
-      return new k(null, 7, [oE, a, Xl, n, wt, l, zq, l, gA, r, ML, c, JFa, D], null);
+      return new k(null, 7, [oE, a, Xl, n, wt, l, zq, l, gA, r, ML, c, UFa, D], null);
     }
     return null;
   } catch (F) {
@@ -39615,7 +39612,13 @@ var II = function(a, b, c) {
   });
 };
 var JI = function(a, b, c, d) {
-  return O(GI(a, ["/_matrix/client/v3/rooms/", q.g(gl(q.g(b))), "/state/", q.g(gl(q.g(c))), "/"].join(""), new k(null, 3, [Ol, "PUT", El, d, al, true], null)), function() {
+  return O(GI(a, [
+    "/_matrix/client/v3/rooms/",
+    q.g(gl(q.g(b))),
+    "/state/",
+    q.g(gl(q.g(c))),
+    "/"
+  ].join(""), new k(null, 3, [Ol, "PUT", El, d, al, true], null)), function() {
     return true;
   });
 };
@@ -39626,12 +39629,7 @@ var KI = function(a, b, c, d) {
 };
 var Kza = function(a, b, c) {
   var d = oE.g(a);
-  return p(d) ? rsa(d, new k(null, 2, [xF, q.g(p(b) ? b : ""), zF, q.g(p(c) ? c : "")], null)) : GI(a, "/_matrix/client/v3/pushers/set", new k(null, 2, [
-    Ol,
-    "POST",
-    El,
-    new k(null, 3, [vq, null, NL, q.g(p(c) ? c : ""), xF, q.g(p(b) ? b : "")], null)
-  ], null));
+  return p(d) ? rsa(d, new k(null, 2, [xF, q.g(p(b) ? b : ""), zF, q.g(p(c) ? c : "")], null)) : GI(a, "/_matrix/client/v3/pushers/set", new k(null, 2, [Ol, "POST", El, new k(null, 3, [vq, null, NL, q.g(p(c) ? c : ""), xF, q.g(p(b) ? b : "")], null)], null));
 };
 var Lza = function(a) {
   var b = X.g(a);
@@ -39698,20 +39696,22 @@ var Pza = function(a) {
       var d = oE.g(b);
       return p(d) ? wB(oE.g(b), a) : d;
     })();
-    return p(c) ? Fk(Ek(O(
-      aua(c),
-      function(d) {
+    return p(c) ? Fk(Ek(O(aua(c), function(d) {
+      try {
+        return new k(null, 2, [P, it, mL, Oza(d)], null);
+      } finally {
         try {
-          return new k(null, 2, [P, it, mL, Oza(d)], null);
-        } finally {
-          try {
-            fn(d);
-          } catch (e) {
-          }
+          fn(d);
+        } catch (e) {
         }
       }
-    ), function(d) {
-      return new k(null, 2, [P, vk, mk, Hl(d)], null);
+    }), function(d) {
+      return new k(
+        null,
+        2,
+        [P, vk, mk, Hl(d)],
+        null
+      );
     }), function() {
       try {
         return fn(c);
@@ -39745,11 +39745,14 @@ var Rza = function(a, b) {
       for (; ; ) {
         var d = uC(c);
         if (w(d)) {
-          if (p(tf(/* @__PURE__ */ (function() {
-            return function(e) {
-              return Jd(e) && z.h(wt.g(e), b) && z.h(Ux, X.g($z.g(e)));
-            };
-          })(d), d))) return true;
+          if (p(tf(
+            /* @__PURE__ */ (function() {
+              return function(e) {
+                return Jd(e) && z.h(wt.g(e), b) && z.h(Ux, X.g($z.g(e)));
+              };
+            })(d),
+            d
+          ))) return true;
         } else return false;
       }
     } finally {
@@ -39785,73 +39788,67 @@ var Sza = function(a) {
         l = null;
       }
       var n = A(c, f);
-      if (p(p(f) ? z.h(l, HB) && Ha(LK.g(n)) : f)) return Fk(
-        (function() {
-          try {
-            return O(
-              N(B(n, LK) ? Rd(LK.g(n)) : Ek(Uta(e), function() {
-                return false;
-              })),
-              function(r) {
+      if (p(p(f) ? z.h(l, HB) && Ha(LK.g(n)) : f)) return Fk((function() {
+        try {
+          return O(N(B(n, LK) ? Rd(LK.g(n)) : Ek(Uta(e), function() {
+            return false;
+          })), function(r) {
+            try {
+              return N(p(r) ? null : (function() {
                 try {
-                  return N(p(r) ? null : (function() {
+                  return O(N(Rza(e, a)), function(u) {
                     try {
-                      return O(N(Rza(e, a)), function(u) {
-                        try {
-                          return N(p(u) ? (function() {
-                            var v = Rd((function() {
-                              var F = HK.g(n);
-                              if (p(F)) return F;
-                              try {
-                                return aC(e);
-                              } catch (G) {
-                                return false;
-                              }
-                            })()), x = (function() {
-                              var F = Ln.g(n);
-                              if (p(F)) return F;
-                              try {
-                                var G = Qta(e);
-                              } catch (I) {
-                                G = null;
-                              }
-                              return p(G) ? G : f;
-                            })(), D = (function() {
-                              var F = Oy.g(n);
-                              if (p(F)) return F;
-                              try {
-                                return Ota(e);
-                              } catch (G) {
-                                return null;
-                              }
-                            })();
-                            return new k(null, 5, [wq, f, Ln, q.g(x), Oy, D, CK, v, vL, oL.g(n)], null);
-                          })() : null);
-                        } catch (v) {
-                          return bk(v);
-                        }
-                      });
-                    } catch (u) {
-                      return bk(u);
+                      return N(p(u) ? (function() {
+                        var v = Rd((function() {
+                          var F = HK.g(n);
+                          if (p(F)) return F;
+                          try {
+                            return aC(e);
+                          } catch (G) {
+                            return false;
+                          }
+                        })()), x = (function() {
+                          var F = Ln.g(n);
+                          if (p(F)) return F;
+                          try {
+                            var G = Qta(e);
+                          } catch (I) {
+                            G = null;
+                          }
+                          return p(G) ? G : f;
+                        })(), D = (function() {
+                          var F = Oy.g(n);
+                          if (p(F)) return F;
+                          try {
+                            return Ota(e);
+                          } catch (G) {
+                            return null;
+                          }
+                        })();
+                        return new k(null, 5, [wq, f, Ln, q.g(x), Oy, D, CK, v, vL, oL.g(n)], null);
+                      })() : null);
+                    } catch (v) {
+                      return bk(v);
                     }
-                  })());
+                  });
                 } catch (u) {
                   return bk(u);
                 }
-              }
-            );
-          } catch (r) {
-            return bk(r);
-          }
-        })(),
-        function() {
-          try {
-            return fn(e);
-          } catch (r) {
-            return null;
-          }
+              })());
+            } catch (u) {
+              return bk(u);
+            }
+          });
+        } catch (r) {
+          return bk(r);
         }
-      );
+      })(), function() {
+        try {
+          return fn(e);
+        } catch (r) {
+          return null;
+        }
+      });
       try {
         fn(e);
       } catch (r) {
@@ -39871,18 +39868,12 @@ var Sza = function(a) {
           var f = /* @__PURE__ */ new Date();
           y(null);
           qd(null);
-          Hs(new Gs(
-            U,
-            "paradise.engine.matrix.client-ctx",
-            null,
-            cv,
-            new yi(function() {
-              var l = new Fs(1, f, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [266, 22], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
-                return dr(new H(null, 2, 5, J, ["Matrix fetch-user-mutuals failed:", Hl(e)], null));
-              }), null, null, null, null, null, null, null, null);
-              return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
-            })
-          ));
+          Hs(new Gs(U, "paradise.engine.matrix.client-ctx", null, cv, new yi(function() {
+            var l = new Fs(1, f, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [266, 22], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
+              return dr(new H(null, 2, 5, J, ["Matrix fetch-user-mutuals failed:", Hl(e)], null));
+            }), null, null, null, null, null, null, null, null);
+            return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
+          })));
           return p(null) ? null.j ? null.j() : null.call(null) : true;
         }
         return null;
@@ -39890,14 +39881,7 @@ var Sza = function(a) {
       return new k(null, 3, [P, "success", nL, Yf, sL, Yf], null);
     });
   }
-  return N(new k(null, 3, [
-    P,
-    "success",
-    nL,
-    Yf,
-    sL,
-    Yf
-  ], null));
+  return N(new k(null, 3, [P, "success", nL, Yf, sL, Yf], null));
 };
 var Tza = function(a, b) {
   return Rd((function() {
@@ -39938,9 +39922,12 @@ var Vza = function(a, b) {
 };
 var Wza = function(a, b) {
   a = oE.g(a);
-  return p(a) ? Ek(Msa(a, b), function() {
-    return null;
-  }) : N(null);
+  return p(a) ? Ek(
+    Msa(a, b),
+    function() {
+      return null;
+    }
+  ) : N(null);
 };
 var Xza = function(a) {
   var b = t(DI);
@@ -39969,16 +39956,7 @@ var Zza = function(a) {
   a = tB(a);
   try {
     var b = ita(a, new k(null, 1, [wF, function(c) {
-      var d = B(new Lh(null, new k(null, 4, [
-        by,
-        null,
-        Ru,
-        null,
-        qE,
-        null,
-        pE,
-        null
-      ], null), null), c) ? c : Ru;
+      var d = B(new Lh(null, new k(null, 4, [by, null, Ru, null, qE, null, pE, null], null), null), c) ? c : Ru;
       (function() {
         if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.client-ctx", null, xy) : T.call(null, U, "paradise.engine.matrix.client-ctx", null, xy) : true)) {
           var e = /* @__PURE__ */ new Date();
@@ -39986,10 +39964,7 @@ var Zza = function(a) {
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.client-ctx", null, xy, new yi(function() {
             var f = new Fs(1, e, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [326, 26], null), null, U, null, xy, null, null, null, null, null, new yi(function() {
-              return dr(new H(null, 2, 5, J, [
-                "Worker stream: Recovery state changed to:",
-                d
-              ], null));
+              return dr(new H(null, 2, 5, J, ["Worker stream: Recovery state changed to:", d], null));
             }), null, null, null, null, null, null, null, null);
             return p(null) ? null.g ? null.g(f) : null.call(null, f) : f;
           })));
@@ -40015,10 +39990,7 @@ var $za = function(a) {
       var e = y(c);
       if (p(e)) {
         var f = e, l = (function() {
-          var n = rj(
-            "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz",
-            q.g(f)
-          );
+          var n = rj("123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz", q.g(f));
           return p(n) ? n : 0;
         })();
         c = Lc(c);
@@ -40048,13 +40020,9 @@ var aAa = function(a, b) {
               try {
                 return O(N(fl(Pn.g(b))), function(f) {
                   try {
-                    return O(N(fl(KFa.g(b))), function(l) {
+                    return O(N(fl(ZFa.g(b))), function(l) {
                       try {
-                        return O(N(ul(
-                          e,
-                          f,
-                          l
-                        )), function(n) {
+                        return O(N(ul(e, f, l)), function(n) {
                           try {
                             return N(gk(n));
                           } catch (r) {
@@ -40102,16 +40070,19 @@ var cAa = function(a) {
   if (p(a)) {
     var c = tB(a);
     (function() {
-      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.client-ctx", null, xy) : T.call(null, U, "paradise.engine.matrix.client-ctx", null, xy) : true)) {
+      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.client-ctx", null, xy) : T.call(
+        null,
+        U,
+        "paradise.engine.matrix.client-ctx",
+        null,
+        xy
+      ) : true)) {
         var d = /* @__PURE__ */ new Date();
         y(null);
         qd(null);
         Hs(new Gs(U, "paradise.engine.matrix.client-ctx", null, xy, new yi(function() {
           var e = new Fs(1, d, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [379, 7], null), null, U, null, xy, null, null, null, null, null, new yi(function() {
-            return dr(new H(null, 2, 5, J, [
-              "Attempting session recovery with key length:",
-              q.g(b).length
-            ], null));
+            return dr(new H(null, 2, 5, J, ["Attempting session recovery with key length:", q.g(b).length], null));
           }), null, null, null, null, null, null, null, null);
           return p(null) ? null.g ? null.g(e) : null.call(null, e) : e;
         })));
@@ -40126,31 +40097,7 @@ var cAa = function(a) {
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.client-ctx", null, xy, new yi(function() {
-            var e = new Fs(
-              1,
-              d,
-              null,
-              "paradise.engine.matrix.client-ctx",
-              new H(null, 2, 5, J, [382, 21], null),
-              null,
-              U,
-              null,
-              xy,
-              null,
-              null,
-              null,
-              null,
-              null,
-              "Session recovery successful!",
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            );
+            var e = new Fs(1, d, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [382, 21], null), null, U, null, xy, null, null, null, null, null, "Session recovery successful!", null, null, null, null, null, null, null, null);
             return p(null) ? null.g ? null.g(e) : null.call(null, e) : e;
           })));
           return p(null) ? null.j ? null.j() : null.call(null) : true;
@@ -40167,7 +40114,14 @@ var cAa = function(a) {
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.client-ctx", null, vk, new yi(function() {
-            var l = new Fs(1, f, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [387, 24], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+            var l = new Fs(1, f, null, "paradise.engine.matrix.client-ctx", new H(
+              null,
+              2,
+              5,
+              J,
+              [387, 24],
+              null
+            ), null, U, null, vk, null, null, null, null, null, new yi(function() {
               return dr(new H(null, 2, 5, J, ["Recovery FFI Panic:", e], null));
             }), null, null, null, null, null, null, null, null);
             return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
@@ -40185,12 +40139,7 @@ var cAa = function(a) {
       }
     });
   }
-  return N(new k(
-    null,
-    2,
-    [P, vk, mk, "No active client"],
-    null
-  ));
+  return N(new k(null, 2, [P, vk, mk, "No active client"], null));
 };
 var dAa = function(a) {
   try {
@@ -40202,7 +40151,7 @@ var dAa = function(a) {
 };
 var gAa = function(a) {
   a = jf(a);
-  var b = A(a, TFa), c = A(a, UFa);
+  var b = A(a, $Fa), c = A(a, aGa);
   a = t(DI);
   if (p(a)) {
     var d = tB(a), e = dAa(d);
@@ -40216,59 +40165,50 @@ var gAa = function(a) {
         var f = /* @__PURE__ */ new Date();
         y(null);
         qd(null);
-        Hs(new Gs(
-          U,
-          "paradise.engine.matrix.client-ctx",
-          null,
-          xy,
-          new yi(function() {
-            var l = new Fs(1, f, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [407, 7], null), null, U, null, xy, null, null, null, null, null, new yi(function() {
+        Hs(new Gs(U, "paradise.engine.matrix.client-ctx", null, xy, new yi(function() {
+          var l = new Fs(
+            1,
+            f,
+            null,
+            "paradise.engine.matrix.client-ctx",
+            new H(null, 2, 5, J, [407, 7], null),
+            null,
+            U,
+            null,
+            xy,
+            null,
+            null,
+            null,
+            null,
+            null,
+            new yi(function() {
               return dr(new H(null, 5, 5, J, ["Creating/rotating Matrix recovery key (state:", e, "reset?:", Rd(c), ")"], null));
-            }), null, null, null, null, null, null, null, null);
-            return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
-          })
-        ));
+            }),
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          );
+          return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
+        })));
         return p(null) ? null.j ? null.j() : null.call(null) : true;
       }
       return null;
     })();
-    return Fk(Ek(O(p(a) ? gta(d, a) : p(p(c) ? c : z.h(e, pE)) ? jta(d) : eta(
-      d,
-      new k(null, 1, [wF, function() {
-        return null;
-      }], null)
-    ), function(f) {
+    return Fk(Ek(O(p(a) ? gta(d, a) : p(p(c) ? c : z.h(e, pE)) ? jta(d) : eta(d, new k(null, 1, [wF, function() {
+      return null;
+    }], null)), function(f) {
       (function() {
         if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.client-ctx", null, xy) : T.call(null, U, "paradise.engine.matrix.client-ctx", null, xy) : true)) {
           var l = /* @__PURE__ */ new Date();
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.client-ctx", null, xy, new yi(function() {
-            var n = new Fs(
-              1,
-              l,
-              null,
-              "paradise.engine.matrix.client-ctx",
-              new H(null, 2, 5, J, [418, 21], null),
-              null,
-              U,
-              null,
-              xy,
-              null,
-              null,
-              null,
-              null,
-              null,
-              "Matrix recovery key created/rotated successfully.",
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            );
+            var n = new Fs(1, l, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [418, 21], null), null, U, null, xy, null, null, null, null, null, "Matrix recovery key created/rotated successfully.", null, null, null, null, null, null, null, null);
             return p(null) ? null.g ? null.g(n) : null.call(null, n) : n;
           })));
           return p(null) ? null.j ? null.j() : null.call(null) : true;
@@ -40285,18 +40225,36 @@ var gAa = function(a) {
           var n = /* @__PURE__ */ new Date();
           y(null);
           qd(null);
-          Hs(new Gs(
-            U,
-            "paradise.engine.matrix.client-ctx",
-            null,
-            vk,
-            new yi(function() {
-              var r = new Fs(1, n, null, "paradise.engine.matrix.client-ctx", new H(null, 2, 5, J, [426, 24], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+          Hs(new Gs(U, "paradise.engine.matrix.client-ctx", null, vk, new yi(function() {
+            var r = new Fs(
+              1,
+              n,
+              null,
+              "paradise.engine.matrix.client-ctx",
+              new H(null, 2, 5, J, [426, 24], null),
+              null,
+              U,
+              null,
+              vk,
+              null,
+              null,
+              null,
+              null,
+              null,
+              new yi(function() {
                 return dr(new H(null, 2, 5, J, ["Create/rotate recovery key failed:", l], null));
-              }), null, null, null, null, null, null, null, null);
-              return p(null) ? null.g ? null.g(r) : null.call(null, r) : r;
-            })
-          ));
+              }),
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            );
+            return p(null) ? null.g ? null.g(r) : null.call(null, r) : r;
+          })));
           return p(null) ? null.j ? null.j() : null.call(null) : true;
         }
         return null;
@@ -40310,12 +40268,7 @@ var gAa = function(a) {
       }
     });
   }
-  return N(new k(
-    null,
-    2,
-    [P, "error", mk, "No active client"],
-    null
-  ));
+  return N(new k(null, 2, [P, "error", mk, "No active client"], null));
 };
 var kAa = function(a) {
   a = jf(a);
@@ -40329,7 +40282,7 @@ var kAa = function(a) {
           return p(f) ? p(e) ? c : e : f;
         })()) ? bAa(d, b, c) : N(null)), function(f) {
           try {
-            return N(new k(null, 2, [P, it, ZFa, new k(null, 2, [$Fa, p(f) ? f : "", aGa, p(e) ? e : ""], null)], null));
+            return N(new k(null, 2, [P, it, dGa, new k(null, 2, [eGa, p(f) ? f : "", fGa, p(e) ? e : ""], null)], null));
           } catch (l) {
             return bk(l);
           }
@@ -40374,9 +40327,15 @@ var lAa = function() {
   else break;
 };
 var mAa = function(a, b, c) {
-  var d = dGa.g(a), e = dm.g(a), f = z.h(d, t(TI));
+  var d = gGa.g(a), e = dm.g(a), f = z.h(d, t(TI));
   p(p(c) ? f : c) && (function() {
-    if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, cv) : T.call(null, U, "paradise.engine.matrix.call", null, cv) : true)) {
+    if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, cv) : T.call(
+      null,
+      U,
+      "paradise.engine.matrix.call",
+      null,
+      cv
+    ) : true)) {
       var l = /* @__PURE__ */ new Date();
       y(null);
       qd(null);
@@ -40384,17 +40343,17 @@ var mAa = function(a, b, c) {
         var n = new Fs(1, l, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [76, 7], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
           return dr(new H(null, 2, 5, J, ["Widget FFI send failed:", Hl(c)], null));
         }), null, null, null, null, null, null, null, null);
-        return p(null) ? null.g ? null.g(n) : null.call(
-          null,
-          n
-        ) : n;
+        return p(null) ? null.g ? null.g(n) : null.call(null, n) : n;
       })));
       return p(null) ? null.j ? null.j() : null.call(null) : true;
     }
     return null;
   })();
   XI(a, b);
-  return VI(d, e) ? (Gf(ZI, false), aJ.j ? aJ.j() : aJ.call(null)) : null;
+  return VI(
+    d,
+    e
+  ) ? (Gf(ZI, false), aJ.j ? aJ.j() : aJ.call(null)) : null;
 };
 var cJ = function(a, b, c) {
   if (VI(a, b)) {
@@ -40405,15 +40364,15 @@ var cJ = function(a, b, c) {
         y(null);
         qd(null);
         Hs(new Gs(U, "paradise.engine.matrix.call", null, vk, new yi(function() {
-          var l = new Fs(1, f, null, "paradise.engine.matrix.call", new H(
-            null,
-            2,
-            5,
-            J,
-            [117, 11],
-            null
-          ), null, U, null, vk, null, null, null, null, null, new yi(function() {
-            return dr(new H(null, 2, 5, J, ["MatrixRTC FFI send queue full; refusing widget message", new k(null, 3, [eGa, id(d), zp, 256, xL, A(c, "action")], null)], null));
+          var l = new Fs(1, f, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [117, 11], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+            return dr(new H(
+              null,
+              2,
+              5,
+              J,
+              ["MatrixRTC FFI send queue full; refusing widget message", new k(null, 3, [qGa, id(d), zp, 256, xL, A(c, "action")], null)],
+              null
+            ));
           }), null, null, null, null, null, null, null, null);
           return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
         })));
@@ -40422,7 +40381,7 @@ var cJ = function(a, b, c) {
       return null;
     })(), null;
     var e = new Nj();
-    Ki.l(YI, ze, new k(null, 4, [dGa, a, dm, b, cu, c, OL, e], null));
+    Ki.l(YI, ze, new k(null, 4, [gGa, a, dm, b, cu, c, OL, e], null));
     aJ();
     return e;
   }
@@ -40461,7 +40420,12 @@ var hJ = function() {
 };
 var iJ = function(a, b, c) {
   var d = new Nj(), e = ["req-", q.g(cj())].join("");
-  Ki.o(dJ, Ih, e, new k(null, 2, [OL, d, xL, a], null));
+  Ki.o(dJ, Ih, e, new k(
+    null,
+    2,
+    [OL, d, xL, a],
+    null
+  ));
   Lk(new H(null, 1, 5, J, [200], null), function(f) {
     var l = t(UI);
     if (p(l)) {
@@ -40474,65 +40438,41 @@ var iJ = function(a, b, c) {
         return r;
       })())) return O(yk(c), function() {
         return p(A(t(dJ), e)) ? ((function() {
-          if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, cv) : T.call(
-            null,
-            U,
-            "paradise.engine.matrix.call",
-            null,
-            cv
-          ) : true)) {
+          if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, cv) : T.call(null, U, "paradise.engine.matrix.call", null, cv) : true)) {
             var v = /* @__PURE__ */ new Date();
             y(null);
             qd(null);
-            Hs(new Gs(U, "paradise.engine.matrix.call", null, cv, new yi(function() {
-              var x = new Fs(1, v, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [186, 26], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
-                return dr(new H(null, 3, 5, J, ["Widget RPC timed out:", a, e], null));
-              }), null, null, null, null, null, null, null, null);
-              return p(null) ? null.g ? null.g(x) : null.call(null, x) : x;
-            })));
+            Hs(new Gs(
+              U,
+              "paradise.engine.matrix.call",
+              null,
+              cv,
+              new yi(function() {
+                var x = new Fs(1, v, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [186, 26], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
+                  return dr(new H(null, 3, 5, J, ["Widget RPC timed out:", a, e], null));
+                }), null, null, null, null, null, null, null, null);
+                return p(null) ? null.g ? null.g(x) : null.call(null, x) : x;
+              })
+            ));
             return p(null) ? null.j ? null.j() : null.call(null) : true;
           }
           return null;
-        })(), eJ(e, new k(
-          null,
-          1,
-          ["error", "timeout"],
-          null
-        ))) : null;
+        })(), eJ(e, new k(null, 1, ["error", "timeout"], null))) : null;
       });
       (function() {
-        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, vk) : T.call(null, U, "paradise.engine.matrix.call", null, vk) : true)) {
+        if (p(p(T) ? T.o ? T.o(
+          U,
+          "paradise.engine.matrix.call",
+          null,
+          vk
+        ) : T.call(null, U, "paradise.engine.matrix.call", null, vk) : true)) {
           var v = /* @__PURE__ */ new Date();
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.call", null, vk, new yi(function() {
-            var x = new Fs(
-              1,
-              v,
-              null,
-              "paradise.engine.matrix.call",
-              new H(null, 2, 5, J, [189, 16], null),
-              null,
-              U,
-              null,
-              vk,
-              null,
-              null,
-              null,
-              null,
-              null,
-              new yi(function() {
-                return dr(new H(null, 2, 5, J, ["Cannot dispatch widget RPC:", a], null));
-              }),
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            );
+            var x = new Fs(1, v, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [189, 16], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+              return dr(new H(null, 2, 5, J, ["Cannot dispatch widget RPC:", a], null));
+            }), null, null, null, null, null, null, null, null);
             return p(null) ? null.g ? null.g(x) : null.call(null, x) : x;
           })));
           return p(null) ? null.j ? null.j() : null.call(null) : true;
@@ -40592,11 +40532,7 @@ var lJ = function() {
   Gf(kJ, false);
 };
 var qAa = function(a) {
-  return pAa(
-    "org.matrix.msc4157.update_delayed_event",
-    a,
-    15e3
-  );
+  return pAa("org.matrix.msc4157.update_delayed_event", a, 15e3);
 };
 var pAa = function(a, b, c) {
   return O(iJ(a, b, c), function(d) {
@@ -40619,46 +40555,25 @@ var rAa = function() {
   var a = w(t(mJ));
   return Ha(a) ? N(true) : O(rk(Mf.h(function(b) {
     var c = ud(b, 0, null), d = ud(b, 1, null);
-    return Ek(O(qAa(new k(
-      null,
-      2,
-      ["delay_id", c, "action", "cancel"],
-      null
-    )), function() {
+    return Ek(O(qAa(new k(null, 2, ["delay_id", c, "action", "cancel"], null)), function() {
       (function() {
-        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, Hv) : T.call(null, U, "paradise.engine.matrix.call", null, Hv) : true)) {
+        if (p(p(T) ? T.o ? T.o(
+          U,
+          "paradise.engine.matrix.call",
+          null,
+          Hv
+        ) : T.call(null, U, "paradise.engine.matrix.call", null, Hv) : true)) {
           var e = /* @__PURE__ */ new Date();
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.call", null, Hv, new yi(function() {
-            var f = new Fs(
-              1,
-              e,
+            var f = new Fs(1, e, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [246, 33], null), null, U, null, Hv, null, null, null, null, null, new yi(function() {
+              return dr(new H(null, 2, 5, J, ["Cancelled MatrixRTC delayed leave", new k(null, 2, [vq, d, QL, c], null)], null));
+            }), null, null, null, null, null, null, null, null);
+            return p(null) ? null.g ? null.g(f) : null.call(
               null,
-              "paradise.engine.matrix.call",
-              new H(null, 2, 5, J, [246, 33], null),
-              null,
-              U,
-              null,
-              Hv,
-              null,
-              null,
-              null,
-              null,
-              null,
-              new yi(function() {
-                return dr(new H(null, 2, 5, J, ["Cancelled MatrixRTC delayed leave", new k(null, 2, [vq, d, QL, c], null)], null));
-              }),
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null,
-              null
-            );
-            return p(null) ? null.g ? null.g(f) : null.call(null, f) : f;
+              f
+            ) : f;
           })));
           return p(null) ? null.j ? null.j() : null.call(null) : true;
         }
@@ -40672,15 +40587,15 @@ var rAa = function() {
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.call", null, Hv, new yi(function() {
-            var l = new Fs(1, f, null, "paradise.engine.matrix.call", new H(
-              null,
-              2,
-              5,
-              J,
-              [250, 34],
-              null
-            ), null, U, null, Hv, null, null, null, null, null, new yi(function() {
-              return dr(new H(null, 2, 5, J, ["Could not cancel MatrixRTC delayed leave", new k(null, 3, [vq, d, QL, c, vk, Hl(e)], null)], null));
+            var l = new Fs(1, f, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [250, 34], null), null, U, null, Hv, null, null, null, null, null, new yi(function() {
+              return dr(new H(
+                null,
+                2,
+                5,
+                J,
+                ["Could not cancel MatrixRTC delayed leave", new k(null, 3, [vq, d, QL, c, vk, Hl(e)], null)],
+                null
+              ));
             }), null, null, null, null, null, null, null, null);
             return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
           })));
@@ -40704,7 +40619,10 @@ var rAa = function() {
 };
 var sAa = function(a) {
   if (z.h(a, t(TI)) && w(t(mJ)) && Ha(t(kJ))) {
-    Gf(kJ, true);
+    Gf(
+      kJ,
+      true
+    );
     var b = w(t(mJ));
     Ek(O(rk(Mf.h(function(c) {
       var d = ud(c, 0, null), e = ud(c, 1, null);
@@ -40715,9 +40633,33 @@ var sAa = function(a) {
             y(null);
             qd(null);
             Hs(new Gs(U, "paradise.engine.matrix.call", null, cv, new yi(function() {
-              var n = new Fs(1, l, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [273, 34], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
-                return dr(new H(null, 2, 5, J, ["MatrixRTC delayed-leave heartbeat failed", new k(null, 3, [vq, e, QL, d, vk, Hl(f)], null)], null));
-              }), null, null, null, null, null, null, null, null);
+              var n = new Fs(
+                1,
+                l,
+                null,
+                "paradise.engine.matrix.call",
+                new H(null, 2, 5, J, [273, 34], null),
+                null,
+                U,
+                null,
+                cv,
+                null,
+                null,
+                null,
+                null,
+                null,
+                new yi(function() {
+                  return dr(new H(null, 2, 5, J, ["MatrixRTC delayed-leave heartbeat failed", new k(null, 3, [vq, e, QL, d, vk, Hl(f)], null)], null));
+                }),
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              );
               return p(null) ? null.g ? null.g(n) : null.call(null, n) : n;
             })));
             return p(null) ? null.j ? null.j() : null.call(null) : true;
@@ -40729,18 +40671,13 @@ var sAa = function(a) {
     }, b)), function(c) {
       Gf(kJ, false);
       z.h(a, t(TI)) && (function() {
-        if (p(p(T) ? T.o ? T.o(
-          U,
-          "paradise.engine.matrix.call",
-          null,
-          Hv
-        ) : T.call(null, U, "paradise.engine.matrix.call", null, Hv) : true)) {
+        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, Hv) : T.call(null, U, "paradise.engine.matrix.call", null, Hv) : true)) {
           var d = /* @__PURE__ */ new Date();
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.call", null, Hv, new yi(function() {
             var e = new Fs(1, d, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [280, 23], null), null, U, null, Hv, null, null, null, null, null, new yi(function() {
-              return dr(new H(null, 2, 5, J, ["MatrixRTC delayed-leave heartbeat", new k(null, 2, [fGa, t(mJ), Pl, sf(laa, c)], null)], null));
+              return dr(new H(null, 2, 5, J, ["MatrixRTC delayed-leave heartbeat", new k(null, 2, [rGa, t(mJ), Pl, sf(laa, c)], null)], null));
             }), null, null, null, null, null, null, null, null);
             return p(null) ? null.g ? null.g(e) : null.call(null, e) : e;
           })));
@@ -40757,16 +40694,33 @@ var sAa = function(a) {
           y(null);
           qd(null);
           Hs(new Gs(U, "paradise.engine.matrix.call", null, cv, new yi(function() {
-            var e = new Fs(1, d, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [285, 22], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
-              return dr(new H(
-                null,
-                2,
-                5,
-                J,
-                ["MatrixRTC delayed-leave heartbeat batch failed:", Hl(c)],
-                null
-              ));
-            }), null, null, null, null, null, null, null, null);
+            var e = new Fs(
+              1,
+              d,
+              null,
+              "paradise.engine.matrix.call",
+              new H(null, 2, 5, J, [285, 22], null),
+              null,
+              U,
+              null,
+              cv,
+              null,
+              null,
+              null,
+              null,
+              null,
+              new yi(function() {
+                return dr(new H(null, 2, 5, J, ["MatrixRTC delayed-leave heartbeat batch failed:", Hl(c)], null));
+              }),
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            );
             return p(null) ? null.g ? null.g(e) : null.call(null, e) : e;
           })));
           return p(null) ? null.j ? null.j() : null.call(null) : true;
@@ -40796,18 +40750,46 @@ var wAa = function(a, b, c) {
         return N((function() {
           var d = ["_", q.g(b), "_", q.g(c), "_m.call"].join(""), e = Dj.g(t(mJ));
           try {
-            return O(N(Ek(O(pAa("send_event", new k(null, 4, ["type", "org.matrix.msc3401.call.member", "state_key", d, "content", hf, "delay", 8e3], null), 4e3), function(f) {
+            return O(N(Ek(O(pAa(
+              "send_event",
+              new k(null, 4, ["type", "org.matrix.msc3401.call.member", "state_key", d, "content", hf, "delay", 8e3], null),
+              4e3
+            ), function(f) {
               f = Jd(f) ? A(f, "delay_id") : null;
-              if (p(f)) return Ki.o(e, Ih, f, gGa);
+              if (p(f)) return Ki.o(e, Ih, f, sGa);
               (function() {
                 if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, cv) : T.call(null, U, "paradise.engine.matrix.call", null, cv) : true)) {
                   var l = /* @__PURE__ */ new Date();
                   y(null);
                   qd(null);
                   Hs(new Gs(U, "paradise.engine.matrix.call", null, cv, new yi(function() {
-                    var n = new Fs(1, l, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [310, 33], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
-                      return dr(new H(null, 2, 5, J, ["Rust widget delayed send returned no delay_id", new k(null, 2, [Sx, "org.matrix.msc3401.call.member", kF, d], null)], null));
-                    }), null, null, null, null, null, null, null, null);
+                    var n = new Fs(
+                      1,
+                      l,
+                      null,
+                      "paradise.engine.matrix.call",
+                      new H(null, 2, 5, J, [310, 33], null),
+                      null,
+                      U,
+                      null,
+                      cv,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      new yi(function() {
+                        return dr(new H(null, 2, 5, J, ["Rust widget delayed send returned no delay_id", new k(null, 2, [Sx, "org.matrix.msc3401.call.member", kF, d], null)], null));
+                      }),
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null
+                    );
                     return p(null) ? null.g ? null.g(n) : null.call(null, n) : n;
                   })));
                   return p(null) ? null.j ? null.j() : null.call(null) : true;
@@ -40817,12 +40799,13 @@ var wAa = function(a, b, c) {
               return null;
             }), function(f) {
               (function() {
-                if (p(p(T) ? T.o ? T.o(
+                if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.call", null, cv) : T.call(
+                  null,
                   U,
                   "paradise.engine.matrix.call",
                   null,
                   cv
-                ) : T.call(null, U, "paradise.engine.matrix.call", null, cv) : true)) {
+                ) : true)) {
                   var l = /* @__PURE__ */ new Date();
                   y(null);
                   qd(null);
@@ -40846,33 +40829,16 @@ var wAa = function(a, b, c) {
                       y(null);
                       qd(null);
                       Hs(new Gs(U, "paradise.engine.matrix.call", null, xy, new yi(function() {
-                        var l = new Fs(
-                          1,
-                          f,
-                          null,
-                          "paradise.engine.matrix.call",
-                          new H(null, 2, 5, J, [320, 15], null),
-                          null,
-                          U,
-                          null,
-                          xy,
-                          null,
-                          null,
-                          null,
-                          null,
-                          null,
-                          new yi(function() {
-                            return dr(new H(null, 2, 5, J, ["MatrixRTC delayed leave armed through Rust widget", new k(null, 3, [loa, 8e3, qGa, 5e3, fGa, t(e)], null)], null));
-                          }),
-                          null,
-                          null,
-                          null,
-                          null,
-                          null,
-                          null,
-                          null,
-                          null
-                        );
+                        var l = new Fs(1, f, null, "paradise.engine.matrix.call", new H(null, 2, 5, J, [320, 15], null), null, U, null, xy, null, null, null, null, null, new yi(function() {
+                          return dr(new H(
+                            null,
+                            2,
+                            5,
+                            J,
+                            ["MatrixRTC delayed leave armed through Rust widget", new k(null, 3, [loa, 8e3, uGa, 5e3, rGa, t(e)], null)],
+                            null
+                          ));
+                        }), null, null, null, null, null, null, null, null);
                         return p(null) ? null.g ? null.g(l) : null.call(null, l) : l;
                       })));
                       return p(null) ? null.j ? null.j() : null.call(null) : true;
@@ -40891,7 +40857,7 @@ var wAa = function(a, b, c) {
                     }
                     return null;
                   })());
-                  return new k(null, 2, [P, w(t(e)) ? it : LA, fGa, t(e)], null);
+                  return new k(null, 2, [P, w(t(e)) ? it : LA, rGa, t(e)], null);
                 })());
               } catch (f) {
                 return bk(f);
@@ -41005,7 +40971,7 @@ var BAa = function(a, b, c) {
                             }
                             return null;
                           })();
-                          return new k(null, 2, [P, rGa, wA, sGa], null);
+                          return new k(null, 2, [P, vGa, wA, wGa], null);
                         })() : (function() {
                           try {
                             return O(N(new k(null, 5, ["notification_type", l, "sender_ts", xl(), "lifetime", 5e3, "m.call.intent", "video", "m.mentions", new k(null, 1, ["user_ids", e], null)], null)), function(n) {
@@ -41205,7 +41171,7 @@ var FAa = function(a) {
 };
 var vJ = function(a, b, c) {
   c = jf(c);
-  var d = A(c, uGa), e = FI();
+  var d = A(c, xGa), e = FI();
   if (p(e)) {
     var f = t(TI), l = t(UI), n = t(gJ), r = q.g(a), u = wB(oE.g(e), r);
     return Ha(u) ? N(new k(null, 1, [P, it], null)) : Fk(Ek((function() {
@@ -41949,7 +41915,7 @@ var zJ = function(a, b, c) {
             for (var I = 0, K = id(F), ba = v; ; ) {
               if (I >= K) return ba;
               var Y = jd(F, I), ka = I + 1;
-              ba = Bk(Y) ? ze.h(ba, new H(null, 4, 5, J, [vGa, r, I, Y], null)) : ba;
+              ba = Bk(Y) ? ze.h(ba, new H(null, 4, 5, J, [yGa, r, I, Y], null)) : ba;
               I = ka;
             }
           })();
@@ -41986,21 +41952,21 @@ var zJ = function(a, b, c) {
       x = jd(x, 2);
       var G = jd(r, u);
       u += 1;
-      v = z.h(D, vGa) ? iG(v, new H(null, 2, 5, J, [F, x], null), G) : Ih.l(v, F, G);
+      v = z.h(D, yGa) ? iG(v, new H(null, 2, 5, J, [F, x], null), G) : Ih.l(v, F, G);
     } else break a;
     return MFa(d, e, v);
   });
 };
 var UAa = function() {
   var a = QM.g(t(BJ));
-  return p(a) ? a : wGa;
+  return p(a) ? a : zGa;
 };
 var VAa = function(a) {
   return Ki.h(BJ, function(b) {
     b = B(a, $M) ? Ih.l(b, $M, Rd($M.g(a))) : b;
     b = B(a, QM) ? Ih.l(b, QM, ni.g((function() {
       var c = QM.g(a);
-      return p(c) ? c : wGa;
+      return p(c) ? c : zGa;
     })())) : b;
     b = B(a, wN) ? Ih.l(b, wN, Rd(wN.g(a))) : b;
     return B(a, GN) ? Ih.l(b, GN, ni.g((function() {
@@ -42129,7 +42095,7 @@ var eK = function(a, b) {
     var c = new k(null, 1, [Vz, function(f) {
       return fG(eu, new k(null, 3, [Hp, "typing-update", Js, a, Mz, vg(p(f) ? f : Yf)], null));
     }], null), d = fua(b, c);
-    p(d) && Ki.o(JJ, Ih, a, new k(null, 2, [dm, d, xGa, c], null));
+    p(d) && Ki.o(JJ, Ih, a, new k(null, 2, [dm, d, AGa, c], null));
   } catch (f) {
     var e = f;
     (function() {
@@ -42412,7 +42378,7 @@ var sBa = function(a, b) {
     return ka > ha ? ka : ha;
   })();
   var v = jK($z.g(a)), x = z.h(v, "Invited"), D = Rd(Tz.g(a)), F = 0 < l || 0 < f || 0 < u || x || D;
-  x = new k(null, 5, [yGa, 0 < u, zGa, 0 < f || D, AGa, 0 < l && 0 >= f, CGa, F, GB, x], null);
+  x = new k(null, 5, [CGa, 0 < u, DGa, 0 < f || D, EGa, 0 < l && 0 >= f, FGa, F, GB, x], null);
   var G = (function() {
     var ka = xt.g(a);
     ka = null == ka ? null : pj(ka);
@@ -42431,7 +42397,7 @@ var sBa = function(a, b) {
       IJ(K);
     }
   })();
-  return Ah([HFa, AM, HK, Pz, DGa, Ln, LK, FK, $z, Sz, GM, EGa, FGa, EK, GK, wq, Oy, hGa, iGa, jGa, DK, kGa, wL, IFa], [
+  return Ah([KFa, AM, HK, Pz, GGa, Ln, LK, FK, $z, Sz, GM, HGa, IGa, EK, GK, wq, Oy, hGa, iGa, jGa, DK, kGa, wL, TFa], [
     r ? 0 : c,
     Rd(Ioa.g(a)),
     Rd(Ky.g(a)),
@@ -42674,12 +42640,12 @@ var vK = function(a) {
   switch (b instanceof C ? b.G : null) {
     case "same-server":
       return vg(ce(function(f) {
-        return p(GGa.g(f)) ? 1 : 0;
+        return p(JGa.g(f)) ? 1 : 0;
       }, Zf(function(f) {
         var l = bg(f, new H(null, 2, 5, J, [wL, az], null));
         l = p(l) ? l : Sz.g(f);
         l = p(d) ? z.h(d, wBa(l)) : d;
-        return p(l) ? f : Ih.l(f, GGa, true);
+        return p(l) ? f : Ih.l(f, JGa, true);
       }, a)));
     case "known-only":
       var e = (function() {
@@ -42980,13 +42946,13 @@ var PBa = function(a, b, c, d) {
         return "shared";
     }
   })(), v = (function() {
-    var x = new H(null, 1, 5, J, [new k(null, 3, [Hp, "m.room.history_visibility", KN, "", hx, new k(null, 1, [HGa, u], null)], null)], null);
+    var x = new H(null, 1, 5, J, [new k(null, 3, [Hp, "m.room.history_visibility", KN, "", hx, new k(null, 1, [KGa, u], null)], null)], null);
     return p(n) ? ze.h(x, new k(null, 3, [Hp, "m.room.encryption", KN, "", hx, new k(null, 1, [SM, "m.megolm.v1.aes-sha2"], null)], null)) : x;
   })();
   b = (function() {
-    var x = new k(null, 5, [Ln, e, By, z.h(l, "Public") ? "public" : "private", Cy, z.h(l, "Public") ? "public_chat" : "private_chat", IGa, new k(null, 1, [Hp, c], null), JGa, v], null);
+    var x = new k(null, 5, [Ln, e, By, z.h(l, "Public") ? "public" : "private", Cy, z.h(l, "Public") ? "public_chat" : "private_chat", LGa, new k(null, 1, [Hp, c], null), MGa, v], null);
     x = qj(f) ? x : Ih.l(x, Gy, f);
-    return p(d) ? Ih.l(x, KGa, new k(null, 1, [Dv, new k(null, 2, [LGa, 0, MGa, 0], null)], null)) : x;
+    return p(d) ? Ih.l(x, NGa, new k(null, 1, [Dv, new k(null, 2, [OGa, 0, PGa, 0], null)], null)) : x;
   })();
   return O(GI(a, "/_matrix/client/v3/createRoom", new k(null, 3, [Ol, "POST", El, b, al, true], null)), hN);
 };
@@ -43045,21 +43011,21 @@ var ECa = function(a, b) {
                                 return O(N(Rd(v)), function(x) {
                                   try {
                                     IJ(Xz.g(e));
-                                    var D = Rd(f), F = p(r) ? NGa : OGa, G = p(r) ? PGa : RGa, I = new H(null, 2, 5, J, [new k(null, 5, [wq, TM, lt, TGa, rt, p(r) ? UGa : VGa, oN, "indigo", pN, FA], null), new k(null, 6, [wq, Qx, lt, XGa, rt, ZGa, gHa, kHa, oN, "pink", pN, nHa], null)], null), K = Ha(u) ? ze.A(I, new k(null, 6, [wq, vN, lt, AHa, rt, GHa, gHa, HHa, oN, "violet", pN, LHa], null), od([new k(null, 5, [
+                                    var D = Rd(f), F = p(r) ? RGa : TGa, G = p(r) ? UGa : VGa, I = new H(null, 2, 5, J, [new k(null, 5, [wq, TM, lt, XGa, rt, p(r) ? ZGa : gHa, oN, "indigo", pN, FA], null), new k(null, 6, [wq, Qx, lt, kHa, rt, nHa, AHa, GHa, oN, "pink", pN, HHa], null)], null), K = Ha(u) ? ze.A(I, new k(null, 6, [wq, vN, lt, LHa, rt, NHa, AHa, PHa, oN, "violet", pN, QHa], null), od([new k(null, 5, [
                                       wq,
                                       eN,
                                       lt,
-                                      NHa,
+                                      $Ha,
                                       rt,
-                                      PHa,
+                                      aIa,
                                       oN,
                                       "sky",
                                       pN,
-                                      QHa
-                                    ], null)])) : I, ba = p(true) ? ze.h(K, new k(null, 5, [wq, gN, lt, $Ha, rt, aIa, oN, "amber", pN, bIa], null)) : K;
-                                    var Y = ze.h(ba, new k(null, 6, [wq, mL, lt, dIa, rt, gIa, gHa, hIa, oN, "emerald", pN, mL], null));
+                                      bIa
+                                    ], null)])) : I, ba = p(true) ? ze.h(K, new k(null, 5, [wq, gN, lt, dIa, rt, gIa, oN, "amber", pN, hIa], null)) : K;
+                                    var Y = ze.h(ba, new k(null, 6, [wq, mL, lt, iIa, rt, jIa, AHa, kIa, oN, "emerald", pN, mL], null));
                                     var ka = xt.g(e);
-                                    var ha = Ah([sJ, iIa, QGa, jIa, SGa, Ln, CK, vt, oJ, lt, Gy, kIa, lIa, jN, mIa, YGa, wq, nIa, $Ga, st], [D, F, true, G, Y, p(ka) ? ka : c, r, vt.g(e), x, p(r) ? oIa : pIa, p(n) ? n : "", p(r) ? "space" : "room", p(r) ? UGa : VGa, true, p(r) ? qIa : rIa, true, c, c, true, u]);
+                                    var ha = Ah([oJ, lIa, QGa, mIa, SGa, Ln, CK, vt, tp, lt, Gy, nIa, oIa, jN, pIa, YGa, wq, qIa, $Ga, st], [D, F, true, G, Y, p(ka) ? ka : c, r, vt.g(e), x, p(r) ? rIa : sIa, p(n) ? n : "", p(r) ? "space" : "room", p(r) ? ZGa : gHa, true, p(r) ? tIa : uIa, true, c, c, true, u]);
                                     return N(ha);
                                   } catch (Ca) {
                                     return bk(Ca);
@@ -43215,7 +43181,7 @@ var LCa = function(a, b) {
                                               return O(N(FCa(v)), function(D) {
                                                 try {
                                                   var F = new k(null, 6, [Mn, true, av, x, BHa, D, tN, new H(null, 4, 5, J, [Zi, ju, Vx, WE], null), CK, l, jN, true], null);
-                                                  var G = p(l) ? Ih.l(F, CHa, sIa) : F;
+                                                  var G = p(l) ? Ih.l(F, CHa, vIa) : F;
                                                   return N(G);
                                                 } catch (I) {
                                                   return bk(I);
@@ -43390,7 +43356,7 @@ var QK = function(a, b) {
 var TK = function(a) {
   var b = jf(a);
   a = A(b, dm);
-  var c = A(b, tIa), d = A(b, LN);
+  var c = A(b, wIa), d = A(b, LN);
   b = A(b, yN);
   MK(a);
   MK(c);
@@ -43591,7 +43557,7 @@ var UCa = function(a, b) {
   var D = eL(r), F = fL(r), G = eL(u), I = fL(u);
   NK(r);
   NK(u);
-  c = Ah([Is, vw, vy, uIa, xy, Zy, gr, Aq, Xy, Bs], [
+  c = Ah([Is, vw, vy, xIa, xy, Zy, gr, Aq, Xy, Bs], [
     Is.g(b),
     D,
     (function() {
@@ -43635,7 +43601,7 @@ var $Ca = function(a) {
     return z.h(D, r) ? new k(null, 3, [wq, v, Vl, x, gE, D], null) : null;
   }, b)) : Yf;
   return Ah(
-    [gE, Fz, vIa, wIa, Bz, xIa, Xt, yIa, vq, zIa, Ez, AIa],
+    [gE, Fz, yIa, zIa, Bz, AIa, Xt, BIa, vq, CIa, Ez, DIa],
     [c, (function() {
       var v = Fz.g(a);
       v = (p(v) ? v : 1) | 0;
@@ -43675,7 +43641,7 @@ var bDa = function(a) {
     var l = hx.g(b);
     return p(l) ? l : b;
   })(), d = (function() {
-    var l = BIa.g(c);
+    var l = FIa.g(c);
     return p(l) ? l : A(c, ni.g("m.relates_to"));
   })(), e = (function() {
     var l = RN.g(d);
@@ -43704,7 +43670,7 @@ var bDa = function(a) {
     })();
     return p(l) ? l : "";
   })();
-  return new k(null, 3, [Aq, "PollResult", vz, null, As, new k(null, 5, [Bz, f, NN, e, yIa, 0, wIa, Yf, AIa, false], null)], null);
+  return new k(null, 3, [Aq, "PollResult", vz, null, As, new k(null, 5, [Bz, f, NN, e, BIa, 0, zIa, Yf, DIa, false], null)], null);
 };
 var pL = function(a) {
   if (Jd(a) && z.h(jF, X.g(a)) && (a = hx.g(a), Jd(a))) {
@@ -43993,7 +43959,7 @@ var yL = function(a, b, c) {
           case "room-name":
             return new k(null, 1, [Ln, Ln.g(Rb)], null);
           default:
-            return new k(null, 1, [CIa, Rb], null);
+            return new k(null, 1, [GIa, Rb], null);
         }
       })()], null);
     })() : z.h(ka, uF) ? new k(null, 2, [vk, vk.g(Y), Sx, Sx.g(Y)], null) : z.h(ka, AA) ? new k(null, 1, [iE, (function() {
@@ -44002,7 +43968,7 @@ var yL = function(a, b, c) {
     })()], null) : z.h(ka, ay) ? new k(null, 1, [wq, G], null) : null, Yc = Ah([eIa, PN, QN, hx, Hp, fIa, LI, Yt, Ct, wq, au, SN, bu, Uy, uz, TN, UN], [I, e, r, ad, vF, K, ba, f, qe((function() {
       var Rb = cz.g(a);
       return p(Rb) ? Rb : 0;
-    })()), G, l, db, d, D, Ea, Rd(n && !ba), b]), Vc = p(Mb) ? Ih.l(Yc, DIa, Mb) : Yc, Wc = p(lc) ? Ih.l(Vc, xz, lc) : Vc;
+    })()), G, l, db, d, D, Ea, Rd(n && !ba), b]), Vc = p(Mb) ? Ih.l(Yc, HIa, Mb) : Yc, Wc = p(lc) ? Ih.l(Vc, xz, lc) : Vc;
     return p(c) ? Ih.A(Wc, Js, c, od([hN, c])) : Wc;
   } finally {
     b = z.h(jF, X.g(hx.g(a))) ? hx.g(hx.g(a)) : null, p(b) && (NK(vz.g(b)), NK(xz.g(b))), NK(Vy.g(a));
@@ -44034,9 +44000,9 @@ var qDa = function(a, b) {
   return z.h(a, 3) && 0 === b ? new k(
     null,
     1,
-    [FIa, "1 / span 2"],
+    [IIa, "1 / span 2"],
     null
-  ) : 5 <= a ? 2 > b ? new k(null, 1, [GIa, "span 3"], null) : new k(null, 1, [GIa, "span 2"], null) : hf;
+  ) : 5 <= a ? 2 > b ? new k(null, 1, [JIa, "span 3"], null) : new k(null, 1, [JIa, "span 2"], null) : hf;
 };
 var DL = function(a) {
   var b = bg(a, new H(null, 2, 5, J, [hx, As], null)), c = hx.g(b), d;
@@ -44094,34 +44060,34 @@ var EDa = function(a, b, c, d) {
     return p(v) ? v : n ? null : vw.g(l);
   })();
   var r = (function() {
-    var v = uIa.g(l);
+    var v = xIa.g(l);
     return p(v) ? v : n ? null : gr.g(l);
   })(), u = Rd((function() {
     var v = Jd(r);
     return v ? Zn.g(r) : v;
   })());
   u = null != e && !u;
-  return Ih.A(l, HIa, c, od([
-    IIa,
-    f,
-    JIa,
-    n,
-    KIa,
-    e,
+  return Ih.A(l, KIa, c, od([
     LIa,
-    r,
+    f,
     MIa,
+    n,
+    NIa,
+    e,
+    OIa,
+    r,
+    PIa,
     (function() {
       var v = bg(l, new H(null, 2, 5, J, [Xy, uy], null));
       return p(v) ? v : bg(l, new H(null, 2, 5, J, [xy, uy], null));
     })(),
-    NIa,
-    u ? 360 : null,
-    OIa,
-    u ? "crop" : null,
-    PIa,
-    qDa(b, c),
     QIa,
+    u ? 360 : null,
+    RIa,
+    u ? "crop" : null,
+    SIa,
+    qDa(b, c),
+    TIa,
     z.h(c, 4) && 5 < b ? b - 5 : 0,
     zA,
     wq.g(d),
@@ -44152,7 +44118,7 @@ var IDa = function(a, b) {
     return EDa(a, c, n, r);
   }, b));
   return iG(Ih.A(d, wq, p(f) ? f : wq.g(e), od([
-    RIa,
+    UIa,
     wq.g(d),
     UN,
     ["gallery-", q.g(UN.g(d)), "-", q.g(c)].join(""),
@@ -44166,7 +44132,7 @@ var IDa = function(a, b) {
     SN.g(e),
     uz,
     tDa(b)
-  ])), new H(null, 2, 5, J, [hx, As], null), new k(null, 2, [Aq, "Gallery", hx, new k(null, 4, [MI, l, SIa, vg(zo.h(5, l)), TIa, nDa(c), xy, new k(null, 2, [WN, 400, XN, (function() {
+  ])), new H(null, 2, 5, J, [hx, As], null), new k(null, 2, [Aq, "Gallery", hx, new k(null, 4, [MI, l, VIa, vg(zo.h(5, l)), WIa, nDa(c), xy, new k(null, 2, [WN, 400, XN, (function() {
     switch (c) {
       case 2:
         return 210;
@@ -44272,7 +44238,7 @@ var MDa = function(a, b) {
       new H(null, 2, 5, J, [hx, Aq], null)
     ), l = bg(b, new H(null, 3, 5, J, [hx, As, Aq], null)), n = bg(b, new H(null, 3, 5, J, [hx, As, hx], null));
     if (z.h(f, "Redacted") || z.h(e, "Redacted")) return new k(null, 3, [xL, du, Js, c, wq, d], null);
-    if (z.h(f, "UnableToDecrypt") || z.h(e, "UnableToDecrypt")) return new k(null, 4, [xL, UIa, Js, c, wq, d, Ct, qe((function() {
+    if (z.h(f, "UnableToDecrypt") || z.h(e, "UnableToDecrypt")) return new k(null, 4, [xL, XIa, Js, c, wq, d, Ct, qe((function() {
       var x = Ct.g(b);
       return p(x) ? x : 0;
     })())], null);
@@ -44305,7 +44271,7 @@ var MDa = function(a, b) {
         x = null == x ? null : q.g(x);
         x = null == x ? null : pj(x);
         return null == x ? null : kf(x);
-      }, wIa.g(u)));
+      }, zIa.g(u)));
       e = pj(kj(" ", Wf(qj, new H(null, 2, 5, J, [e, n], null))));
       return qj(e) ? null : new k(null, 2, [xL, $N, vF, Ah([Xt, Yt, Ct, $t, wq, au, Js, bu, El, Bs], [false, Yt.g(b), qe((function() {
         var x = Ct.g(b);
@@ -44351,7 +44317,7 @@ var HL = function(a, b) {
     }), b), Fv, Vg.l(Yf, Bf(function(c) {
       return z.h(xL.g(c), du) ? wq.g(c) : null;
     }), b), Ou, Vg.l(Yf, Bf(function(c) {
-      return z.h(xL.g(c), UIa) ? wq.g(c) : null;
+      return z.h(xL.g(c), XIa) ? wq.g(c) : null;
     }), b)],
     null
   );
@@ -44390,7 +44356,7 @@ var JL = function(a) {
   var b = jf(a);
   a = A(b, Hp);
   var c = A(b, wq), d = A(b, $m), e = A(b, aO);
-  b = A(b, VIa);
+  b = A(b, YIa);
   switch (a instanceof C ? a.G : null) {
     case "event":
       return new k(null, 4, [X, vF, zA, q.g(c), nAa, (p(d) ? d : 20) | 0, uAa, new k(null, 2, [X, yAa, gF, false], null)], null);
@@ -44414,7 +44380,7 @@ var KL = function(a, b, c) {
 };
 var RL = function(a) {
   a = jf(a);
-  var b = A(a, vw), c = A(a, iu), d = A(a, Js), e = A(a, jO), f = A(a, nO), l = A(a, oO), n = A(a, WIa), r = PK(d, b);
+  var b = A(a, vw), c = A(a, iu), d = A(a, Js), e = A(a, jO), f = A(a, nO), l = A(a, oO), n = A(a, ZIa), r = PK(d, b);
   a = bg(t(bL), new H(null, 2, 5, J, [d, b], null));
   p(a) && (TK(a), Ki.A(bL, Vk, d, Wo, od([b])));
   Ki.l(aL, Wo, new H(null, 2, 5, J, [d, b], null));
@@ -44650,7 +44616,7 @@ var VL = function(a) {
     return z.h(b, TA) ? new k(null, 2, [X, TA, TA, q.g((function() {
       var d = TA.g(a);
       if (p(d)) return d;
-      d = XIa.g(a);
+      d = $Ia.g(a);
       return p(d) ? d : "";
     })())], null) : new k(null, 2, [X, zA, zA, q.g((function() {
       var d = zA.g(a);
@@ -44673,7 +44639,7 @@ var VL = function(a) {
       var d = dL.g(c);
       return p(d) ? d : zA.g(c);
     })())], null) : new k(null, 2, [X, TA, TA, q.g((function() {
-      var d = XIa.g(c);
+      var d = $Ia.g(c);
       return p(d) ? d : TA.g(c);
     })())], null);
   }
@@ -44686,7 +44652,7 @@ var XL = function(a, b) {
     e = TA.g(b);
     if (p(e)) return e;
     e = bg(b, new H(null, 2, 5, J, [As, dL], null));
-    return p(e) ? e : bg(b, new H(null, 2, 5, J, [As, XIa], null));
+    return p(e) ? e : bg(b, new H(null, 2, 5, J, [As, $Ia], null));
   })() : null;
   a = vd(t(bL), a, hf);
   var d = p(c) ? tf(function(e) {
@@ -44713,7 +44679,7 @@ var TL = function(a) {
   var b = A(t(SL), a);
   if (p(b)) {
     var c = jf(b);
-    b = A(c, YIa);
+    b = A(c, aJa);
     var d = A(c, LN);
     c = A(c, qO);
     Ki.l(SL, Wo, a);
@@ -44880,7 +44846,7 @@ var XDa = function(a, b) {
     })()), v = p(d) ? q.g(az.g(d)) : null, x = p(d) ? rL(Qy.g(d), v) : null, D = p(d) ? hx.g(d) : null, F = p(D) ? qL(D) : null, G = p(p(d) ? null != cz.g(d) : d) ? qe(cz.g(d)) : null;
     pL(n);
     pL(D);
-    return Ah([ZIa, EN, FN, $Ia, hF, aJa, HN, rO, MN, Js, JN, sO, Gu], [f, qe((function() {
+    return Ah([bJa, EN, FN, dJa, hF, fJa, HN, rO, MN, Js, JN, sO, Gu], [f, qe((function() {
       var I = dpa.g(b);
       return p(I) ? I : 0;
     })()), Ln.g(x), Oy.g(l), e, Ln.g(l), F, u, Oy.g(x), a, e, r, p(G) ? G : u]);
@@ -44976,10 +44942,10 @@ var gM = function(a, b, c) {
         return p(u) ? Wk.A(od([u, new k(null, 6, [kt, (function() {
           var G = kt.g(u);
           return p(G) ? G : D;
-        })(), ZIa, bu.g(r), aJa, Yt.g(r), $Ia, au.g(r), sO, (function() {
+        })(), bJa, bu.g(r), fJa, Yt.g(r), dJa, au.g(r), sO, (function() {
           var G = kf(F);
           return p(G) ? G : v;
-        })(), rO, Ct.g(r)], null)])) : p(p(c) ? z.h(PN.g(r), "MsgLike") && null == DIa.g(r) && sj(q.g(wq.g(r)), "$") : c) ? Ah([ZIa, EN, $Ia, hF, aJa, kt, rO, Js, JN, sO, Gu], [bu.g(r), 0, au.g(r), wq.g(r), Yt.g(r), D, Ct.g(r), d, wq.g(r), (function() {
+        })(), rO, Ct.g(r)], null)])) : p(p(c) ? z.h(PN.g(r), "MsgLike") && null == HIa.g(r) && sj(q.g(wq.g(r)), "$") : c) ? Ah([bJa, EN, dJa, hF, fJa, kt, rO, Js, JN, sO, Gu], [bu.g(r), 0, au.g(r), wq.g(r), Yt.g(r), D, Ct.g(r), d, wq.g(r), (function() {
           var G = kf(F);
           return p(G) ? G : v;
         })(), Ct.g(r)]) : null;
@@ -45013,7 +44979,7 @@ var ZDa = function(a, b) {
   a = Xua(d, new k(null, 1, [wF, function() {
     return gM(c, d, gK(c));
   }], null));
-  b = new k(null, 3, [qO, d, YIa, b, LN, a], null);
+  b = new k(null, 3, [qO, d, aJa, b, LN, a], null);
   Ki.o(
     SL,
     Ih,
@@ -45097,11 +45063,11 @@ var $Da = function(a, b) {
 };
 var aEa = function(a, b, c) {
   c = jf(c);
-  var d = vd(c, Cv, 30), e = vd(c, bJa, 1), f = vd(c, dJa, 4), l = $Da(a, b);
+  var d = vd(c, Cv, 30), e = vd(c, gJa, 1), f = vd(c, iJa, 4), l = $Da(a, b);
   return Lk(new H(null, 1, 5, J, [0], null), function(n) {
     if (n < f && Ha(t(tO.g(a)))) try {
       return O(N(Ek(O(NC(yN.g(a), d), function(r) {
-        return new k(null, 2, [SO, true, fJa, Rd(r)], null);
+        return new k(null, 2, [SO, true, kJa, Rd(r)], null);
       }), function(r) {
         (function() {
           if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.timeline", null, cv) : T.call(
@@ -45124,13 +45090,13 @@ var aEa = function(a, b, c) {
           }
           return null;
         })();
-        return new k(null, 2, [SO, false, fJa, false], null);
+        return new k(null, 2, [SO, false, kJa, false], null);
       })), function(r) {
         try {
           return N(Ha(SO.g(r)) ? 0 === n ? O(yk(250), function() {
             return Gk(od([n + 1]));
           }) : null : (function() {
-            p(fJa.g(r)) && Gf(tO.g(a), true);
+            p(kJa.g(r)) && Gf(tO.g(a), true);
             try {
               return O(N(yk(50)), function() {
                 try {
@@ -45171,7 +45137,7 @@ var rM = function(a, b) {
   if (p(e)) {
     var f = Dj.g(Yf), l = Dj.g(N(Yf)), n = Dj.g(false), r = Dj.g(null), u = Dj.g(false), v = function(D) {
       return AL(D, a);
-    }, x = KL(JL(new k(null, 2, [Hp, Xs, VIa, b], null)), vv, false);
+    }, x = KL(JL(new k(null, 2, [Hp, Xs, YIa, b], null)), vv, false);
     return Fk((function() {
       try {
         return O(N(hC(e, x)), function(D) {
@@ -45382,7 +45348,7 @@ var iEa = function(a, b, c, d) {
           });
         }], null))), function(D) {
           try {
-            return O(N(new k(null, 7, [yN, x, dm, D, pO, n, AO, r, CO, u, gJa, v, av, c], null)), function(F) {
+            return O(N(new k(null, 7, [yN, x, dm, D, pO, n, AO, r, CO, u, lJa, v, av, c], null)), function(F) {
               try {
                 return Ki.o(sM, Ih, f, F), N(F);
               } catch (G) {
@@ -45406,7 +45372,7 @@ var jEa = function(a, b) {
   var c = A(
     a,
     AO
-  ), d = A(a, CO), e = A(a, gJa);
+  ), d = A(a, CO), e = A(a, lJa);
   try {
     return O(N(z.h(t(d), b) ? (function() {
       function f() {
@@ -45483,10 +45449,10 @@ var nEa = function(a, b, c) {
                       NK(r);
                       if (p(u)) {
                         var v = yL(u, l, b), x = bg(v, new H(null, 2, 5, J, [hx, Aq], null));
-                        var D = z.h(x, "UnableToDecrypt") ? new k(null, 1, [P, iJa], null) : new k(
+                        var D = z.h(x, "UnableToDecrypt") ? new k(null, 1, [P, mJa], null) : new k(
                           null,
                           2,
-                          [P, kJa, WO, v],
+                          [P, nJa, WO, v],
                           null
                         );
                       } else D = new k(null, 1, [P, HH], null);
@@ -45537,7 +45503,7 @@ var oEa = function() {
     if (p(c)) {
       c = q.g(c);
       var f = A(a, c);
-      return Ih.l(a, c, new k(null, 2, [lJa, d ? d : lJa.g(f), Gu, (function() {
+      return Ih.l(a, c, new k(null, 2, [oJa, d ? d : oJa.g(f), Gu, (function() {
         var l = Gu.g(f);
         l = qe(p(l) ? l : 0);
         return e > l ? e : l;
@@ -45566,7 +45532,7 @@ var pEa = function() {
         else l = null;
         var n = Rd(l);
         if (qj(e) || f || !n) return null;
-        var r = cEa(d), u = A(b, e), v = Rd(lJa.g(u)), x = Gu.g(u);
+        var r = cEa(d), u = A(b, e), v = Rd(oJa.g(u)), x = Gu.g(u);
         return new k(null, 3, [Js, e, Gu, qe(p(x) ? x : 0), vp, r && v ? 0 : r ? 1 : v ? 2 : 3], null);
       } catch (D) {
         return null;
@@ -45831,23 +45797,23 @@ var rEa = function(a, b, c) {
 var CEa = function(a, b, c, d) {
   if (Ha(a)) return N(Yf);
   var e = (function() {
-    var f = new k(null, 3, [mJa, c, nJa, "recent", oJa, new k(null, 2, [qJa, 0, rJa, 0], null)], null), l = Ha(d);
+    var f = new k(null, 3, [qJa, c, rJa, "recent", sJa, new k(null, 2, [tJa, 0, uJa, 0], null)], null), l = Ha(d);
     return p(l ? b : l) ? Ih.l(f, rA, new k(null, 1, [WI, new H(null, 1, 5, J, [b], null)], null)) : f;
   })();
   return Ek(O(GI(a, "/_matrix/client/v3/search", new k(null, 3, [Ol, "POST", El, new k(
     null,
     1,
-    [sJa, new k(null, 1, [tJa, e], null)],
+    [vJa, new k(null, 1, [wJa, e], null)],
     null
   ), al, true], null)), function(f) {
-    f = bg(f, new H(null, 3, 5, J, [sJa, tJa, bP], null));
+    f = bg(f, new H(null, 3, 5, J, [vJa, wJa, bP], null));
     return Zf(function(l) {
-      var n = uJa.g(l);
+      var n = xJa.g(l);
       l = hN.g(n);
-      var r = hx.g(n), u = null != vJa.g(r);
-      r = u ? vJa.g(r) : r;
+      var r = hx.g(n), u = null != zJa.g(r);
+      r = u ? zJa.g(r) : r;
       var v = fE.g(r);
-      n = Ah([PN, hx, Hp, Xt, Yt, Ct, wq, bu, cz, UN], ["MsgLike", new k(null, 2, [Aq, "Message", As, new k(null, 2, [Aq, bEa(v), hx, r], null)], null), yN, u, az.g(n), wJa.g(n), RN.g(n), az.g(n), wJa.g(n), RN.g(n)]);
+      n = Ah([PN, hx, Hp, Xt, Yt, Ct, wq, bu, cz, UN], ["MsgLike", new k(null, 2, [Aq, "Message", As, new k(null, 2, [Aq, bEa(v), hx, r], null)], null), yN, u, az.g(n), AJa.g(n), RN.g(n), az.g(n), AJa.g(n), RN.g(n)]);
       l = p(l) ? Ih.A(n, Js, l, od([hN, l])) : n;
       return p(Js.g(l)) ? l : Ih.A(l, Js, b, od([hN, b]));
     }, p(f) ? f : Yf);
@@ -46138,7 +46104,7 @@ var AP = function(a) {
   var b = (function() {
     var d = "string" === typeof yP.g(a) ? yP.g(a) : null;
     if (p(d)) return d;
-    d = "string" === typeof xJa.g(a) ? xJa.g(a) : null;
+    d = "string" === typeof BJa.g(a) ? BJa.g(a) : null;
     if (p(d)) return d;
     d = "string" === typeof zP.g(a) ? zP.g(a) : null;
     return p(d) ? d : "string" === typeof Gl.g(a) ? Gl.g(a) : null;
@@ -46147,6 +46113,9 @@ var AP = function(a) {
     return p(d) ? d : null != Gl.g(a) && "string" !== typeof Gl.g(a) ? Gl.g(a) : null;
   })();
   return "string" !== typeof b || qj(b) ? null != c ? ql(c) : new Uint8Array(0) : fl(b);
+};
+var CJa = function(a, b, c, d) {
+  return OM(a, b, c, d, null, null);
 };
 var OM = function(a, b, c, d, e, f) {
   function l(x) {
@@ -46158,13 +46127,18 @@ var OM = function(a, b, c, d, e, f) {
           try {
             return O(N(Sl(F, new k(null, 3, [Ol, "POST", Ak, new k(null, 2, ["Authorization", ["Bearer ", q.g(r)].join(""), "Content-Type", n], null), El, b], null))), function(G) {
               try {
-                return N(new k(null, 3, [Pl, Rd(Pl.g(G)), P, (function() {
-                  var I = P.g(G);
-                  return p(I) ? I : 0;
-                })() | 0, Vl, q.g((function() {
-                  var I = El.g(G);
-                  return p(I) ? I : "";
-                })())], null));
+                return N(new k(
+                  null,
+                  3,
+                  [Pl, Rd(Pl.g(G)), P, (function() {
+                    var I = P.g(G);
+                    return p(I) ? I : 0;
+                  })() | 0, Vl, q.g((function() {
+                    var I = El.g(G);
+                    return p(I) ? I : "";
+                  })())],
+                  null
+                ));
               } catch (I) {
                 return bk(I);
               }
@@ -46190,7 +46164,10 @@ var OM = function(a, b, c, d, e, f) {
       try {
         return O(N(EM(f)), function() {
           try {
-            return O(N(z.h(P.g(x), 404) ? l("/_matrix/media/r0/upload") : x), function(D) {
+            return O(N(z.h(
+              P.g(x),
+              404
+            ) ? l("/_matrix/media/r0/upload") : x), function(D) {
               try {
                 a: {
                   EM(f);
@@ -46200,7 +46177,7 @@ var OM = function(a, b, c, d, e, f) {
                     } catch (K) {
                       F = null;
                     }
-                    var G = zJa.g(F);
+                    var G = EJa.g(F);
                     if (p(G)) {
                       var I = G;
                       break a;
@@ -46231,16 +46208,13 @@ var REa = function(a) {
   try {
     return O(N(kba(b, e, a)), function(f) {
       try {
-        return O(
-          N(iba(f)),
-          function(l) {
-            try {
-              return N(new k(null, 2, [KFa, f, ir, new k(null, 4, [Sn, new k(null, 5, [AJa, "oct", BJa, new H(null, 2, 5, J, ["encrypt", "decrypt"], null), CJa, "A256CTR", cJa, jj(jj(jj(jj(el(b), "+", "-"), "/", "_"), /=+$/, ""), /=+$/, ""), EJa, true], null), Pn, jj(el(e), /=+$/, ""), cP, new k(null, 1, [FJa, jj(el(l), /=+$/, "")], null), AJ, "v2"], null)], null));
-            } catch (n) {
-              return bk(n);
-            }
+        return O(N(iba(f)), function(l) {
+          try {
+            return N(new k(null, 2, [ZFa, f, ir, new k(null, 4, [Sn, new k(null, 5, [FJa, "oct", GJa, new H(null, 2, 5, J, ["encrypt", "decrypt"], null), HJa, "A256CTR", cJa, jj(jj(jj(jj(el(b), "+", "-"), "/", "_"), /=+$/, ""), /=+$/, ""), IJa, true], null), Pn, jj(el(e), /=+$/, ""), cP, new k(null, 1, [JJa, jj(el(l), /=+$/, "")], null), AJ, "v2"], null)], null));
+          } catch (n) {
+            return bk(n);
           }
-        );
+        });
       } catch (l) {
         return bk(l);
       }
@@ -46254,9 +46228,9 @@ var SEa = function(a) {
   return ia(a, "image/") ? "m.image" : ia(a, "video/") ? "m.video" : ia(a, "audio/") ? "m.audio" : "m.file";
 };
 var XEa = function(a) {
-  var b = jf(a), c = A(b, GJa), d = A(b, HJa);
+  var b = jf(a), c = A(b, LJa), d = A(b, MJa);
   a = A(b, Is);
-  var e = A(b, WN), f = A(b, dP), l = A(b, IJa), n = A(b, DP), r = A(b, vy), u = A(b, JJa), v = A(b, XN);
+  var e = A(b, WN), f = A(b, dP), l = A(b, NJa), n = A(b, DP), r = A(b, vy), u = A(b, OJa), v = A(b, XN);
   b = (function() {
     var ba = Zn.g(c);
     return p(ba) ? Ata(dl(new k(null, 1, [Zn, ba], null), false)) : Bta(Ql.g(c));
@@ -46268,12 +46242,12 @@ var XEa = function(a) {
   v = "number" === typeof v && 0 < v ? qe(v + 0.5) : null;
   u = FEa(u);
   var F = lj(q.g(p(n) ? n : ""));
-  n = ia(F, "image/") ? new k(null, 2, [X, fw, hx, new k(null, 5, [vy, r, Is, D, cy, d, vw, b, xy, new k(null, 8, [pz, v, rz, e, uy, n, ky, l, Xy, null, Zy, null, hz, null, iz, null], null)], null)], null) : ia(F, "video/") ? new k(null, 2, [X, Nw, hx, new k(null, 5, [vy, r, Is, D, cy, d, vw, b, xy, new k(null, 8, [jy, u, pz, v, rz, e, uy, n, ky, l, Xy, null, Zy, null, hz, null], null)], null)], null) : ia(F, "audio/") ? new k(null, 2, [X, Tv, hx, new k(null, 7, [vy, r, Is, D, cy, d, vw, b, xy, new k(null, 3, [jy, u, ky, l, uy, n], null), Tv, null, Ow, null], null)], null) : new k(null, 2, [
-    X,
-    Zn,
-    hx,
-    new k(null, 5, [vy, r, Is, D, cy, d, vw, b, xy, new k(null, 4, [uy, n, ky, l, Xy, null, Zy, null], null)], null)
-  ], null);
+  n = ia(F, "image/") ? new k(null, 2, [X, fw, hx, new k(null, 5, [vy, r, Is, D, cy, d, vw, b, xy, new k(null, 8, [pz, v, rz, e, uy, n, ky, l, Xy, null, Zy, null, hz, null, iz, null], null)], null)], null) : ia(F, "video/") ? new k(null, 2, [X, Nw, hx, new k(null, 5, [vy, r, Is, D, cy, d, vw, b, xy, new k(null, 8, [jy, u, pz, v, rz, e, uy, n, ky, l, Xy, null, Zy, null, hz, null], null)], null)], null) : ia(F, "audio/") ? new k(null, 2, [X, Tv, hx, new k(null, 7, [vy, r, Is, D, cy, d, vw, b, xy, new k(
+    null,
+    3,
+    [jy, u, ky, l, uy, n],
+    null
+  ), Tv, null, Ow, null], null)], null) : new k(null, 2, [X, Zn, hx, new k(null, 5, [vy, r, Is, D, cy, d, vw, b, xy, new k(null, 4, [uy, n, ky, l, Xy, null, Zy, null], null)], null)], null);
   a: {
     try {
       var G = Iva(n);
@@ -46304,7 +46278,7 @@ var RM = function(a, b, c) {
 };
 var UM = function(a, b, c, d, e) {
   e = jf(e);
-  var f = A(e, OO), l = A(e, Bs), n = A(e, LJa), r = A(e, Is), u = A(e, Rl), v = A(e, RO), x = A(e, wz), D = A(e, dP), F = A(e, Js);
+  var f = A(e, OO), l = A(e, Bs), n = A(e, PJa), r = A(e, Is), u = A(e, Rl), v = A(e, RO), x = A(e, wz), D = A(e, dP), F = A(e, Js);
   try {
     return O(N(EM(u)), function() {
       try {
@@ -46326,7 +46300,10 @@ var UM = function(a, b, c, d, e) {
                       try {
                         return O(N(rl(ba)), function(Y) {
                           try {
-                            if (0 === Y) throw M(["Empty attachment buffer for ", q.g(K)].join(""), hf);
+                            if (0 === Y) throw M([
+                              "Empty attachment buffer for ",
+                              q.g(K)
+                            ].join(""), hf);
                             return O(N(null), function() {
                               try {
                                 return O(N((function() {
@@ -46352,191 +46329,182 @@ var UM = function(a, b, c, d, e) {
                                                   try {
                                                     return O(N(Ek($B(b), wf(false))), function(Mb) {
                                                       try {
-                                                        return O(
-                                                          N(EM(u)),
-                                                          function() {
-                                                            try {
-                                                              return O(N(p(Mb) ? (function() {
-                                                                NM(new k(null, 7, [LO, G, Js, F, rB, Y, RO, Ca, OO, Ea, vy, K, LM, "encrypting"], null));
-                                                                try {
-                                                                  return O(N(REa(ba)), function(Nb) {
-                                                                    Nb = jf(Nb);
-                                                                    var lc = A(Nb, KFa), pc = A(Nb, ir);
-                                                                    try {
-                                                                      return O(N(EM(u)), function() {
-                                                                        try {
-                                                                          return O(N(NM(Ah([RO, LO, wP, LM, aP, vy, rB, Js, OO], [Ca, G, 0, "uploading", (Ca - 1) / Ea * 100, K, rl(lc), F, Ea]))), function() {
-                                                                            try {
-                                                                              return O(N(OM(a, lc, "application/octet-stream", null, db, u)), function(ad) {
+                                                        return O(N(EM(u)), function() {
+                                                          try {
+                                                            return O(N(p(Mb) ? (function() {
+                                                              NM(new k(null, 7, [LO, G, Js, F, rB, Y, RO, Ca, OO, Ea, vy, K, LM, "encrypting"], null));
+                                                              try {
+                                                                return O(N(REa(ba)), function(Nb) {
+                                                                  Nb = jf(Nb);
+                                                                  var lc = A(Nb, ZFa), pc = A(Nb, ir);
+                                                                  try {
+                                                                    return O(N(EM(u)), function() {
+                                                                      try {
+                                                                        return O(N(NM(Ah([RO, LO, wP, LM, aP, vy, rB, Js, OO], [Ca, G, 0, "uploading", (Ca - 1) / Ea * 100, K, rl(lc), F, Ea]))), function() {
+                                                                          try {
+                                                                            return O(
+                                                                              N(OM(a, lc, "application/octet-stream", null, db, u)),
+                                                                              function(ad) {
                                                                                 try {
                                                                                   return N(new k(null, 1, [Zn, Ih.l(pc, Ql, ad)], null));
                                                                                 } catch (Yc) {
                                                                                   return bk(Yc);
                                                                                 }
-                                                                              });
-                                                                            } catch (ad) {
-                                                                              return bk(ad);
-                                                                            }
-                                                                          });
-                                                                        } catch (ad) {
-                                                                          return bk(ad);
-                                                                        }
-                                                                      });
-                                                                    } catch (ad) {
-                                                                      return bk(ad);
-                                                                    }
-                                                                  });
-                                                                } catch (Nb) {
-                                                                  return bk(Nb);
-                                                                }
-                                                              })() : (function() {
-                                                                NM(Ah([RO, LO, wP, LM, aP, vy, rB, Js, OO], [Ca, G, 0, "uploading", (Ca - 1) / Ea * 100, K, Y, F, Ea]));
-                                                                try {
-                                                                  return O(N(OM(a, ba, I, K, db, u)), function(Nb) {
-                                                                    try {
-                                                                      return N(new k(null, 1, [Ql, Nb], null));
-                                                                    } catch (lc) {
-                                                                      return bk(lc);
-                                                                    }
-                                                                  });
-                                                                } catch (Nb) {
-                                                                  return bk(Nb);
-                                                                }
-                                                              })()), function(Nb) {
-                                                                try {
-                                                                  return O(N(EM(u)), function() {
-                                                                    try {
-                                                                      return O(N(NM(Ah([RO, LO, wP, LM, aP, vy, rB, Js, OO], [Ca, G, Y, "sending", Ca / Ea * 100, K, Y, F, Ea]))), function() {
-                                                                        try {
-                                                                          return O(N(rz.g(d)), function(lc) {
-                                                                            try {
-                                                                              return O(N(pz.g(d)), function(pc) {
-                                                                                try {
-                                                                                  return O(N(jy.g(d)), function(ad) {
-                                                                                    try {
-                                                                                      return O(N("string" === typeof r && !qj(r)), function(Yc) {
-                                                                                        try {
-                                                                                          return O(N(p(p(Yc) ? "string" === typeof l && !qj(l) : Yc) ? zM(l) : null), function(Vc) {
-                                                                                            try {
-                                                                                              return O(N(function() {
-                                                                                                var Wc = SEa(I), Rb = (function() {
-                                                                                                  var bc = new k(null, 2, [uy, I, ky, ha], null);
-                                                                                                  bc = "number" === typeof lc && 0 < lc ? Ih.l(bc, WN, qe(lc + 0.5)) : bc;
-                                                                                                  bc = "number" === typeof pc && 0 < pc ? Ih.l(bc, XN, qe(pc + 0.5)) : bc;
-                                                                                                  return "number" === typeof ad && 0 < ad ? Ih.l(bc, jy, qe(ad + 0.5)) : bc;
-                                                                                                })(), wc = p(Yc) ? r : K, tc = p(Yc) ? (function() {
-                                                                                                  var bc = BM(r, D), Oc = jf(bc);
-                                                                                                  bc = A(Oc, nz);
-                                                                                                  Oc = A(Oc, DO);
-                                                                                                  var Md = w(bc);
-                                                                                                  return p(Md ? Md : Oc) ? (bc = w(bc) ? Ih.l(
-                                                                                                    hf,
-                                                                                                    MJa,
-                                                                                                    bc
-                                                                                                  ) : hf, p(Oc) ? Ih.l(bc, iu, true) : bc) : null;
-                                                                                                })() : null, Kc = w(x) ? new k(null, 4, [NJa, "m.thread", RN, x, OJa, true, eP, new k(null, 1, [RN, (function() {
-                                                                                                  var bc = kf(n);
-                                                                                                  return p(bc) ? bc : x;
-                                                                                                })()], null)], null) : w(n) ? new k(null, 1, [eP, new k(null, 1, [RN, n], null)], null) : null, zc = (function() {
-                                                                                                  var bc = Wk.A(od([new k(null, 3, [fE, Wc, El, wc, xy, Rb], null), Nb]));
-                                                                                                  bc = p(p(Yc) ? E(wc, K) : Yc) ? Ih.l(bc, vy, K) : bc;
-                                                                                                  bc = p(Vc) ? Ih.A(bc, fz, "org.matrix.custom.html", od([PJa, Vc])) : bc;
-                                                                                                  bc = p(tc) ? Ih.l(bc, QJa, tc) : bc;
-                                                                                                  return p(Kc) ? Ih.l(bc, BIa, Kc) : bc;
-                                                                                                })();
-                                                                                                return dua(
-                                                                                                  b,
-                                                                                                  "m.room.message",
-                                                                                                  dl(zc, false)
-                                                                                                );
-                                                                                              }), function(Wc) {
-                                                                                                try {
-                                                                                                  return N(p(c) ? Ek((function() {
-                                                                                                    var Rb = XEa(Ah([HJa, Is, WN, dP, IJa, DP, vy, XN, JJa, GJa], [Vc, r, lc, D, ha, I, K, pc, ad, Nb]));
-                                                                                                    return RM(c, Rb, n);
-                                                                                                  })(), function(Rb) {
-                                                                                                    (function() {
-                                                                                                      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, cv) : T.call(null, U, "paradise.engine.matrix.composer", null, cv) : true)) {
-                                                                                                        var wc = /* @__PURE__ */ new Date();
-                                                                                                        y(null);
-                                                                                                        qd(null);
-                                                                                                        Hs(new Gs(U, "paradise.engine.matrix.composer", null, cv, new yi(function() {
-                                                                                                          var tc = new Fs(
-                                                                                                            1,
-                                                                                                            wc,
-                                                                                                            null,
-                                                                                                            "paradise.engine.matrix.composer",
-                                                                                                            new H(null, 2, 5, J, [494, 22], null),
-                                                                                                            null,
-                                                                                                            U,
-                                                                                                            null,
-                                                                                                            cv,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            new yi(function() {
-                                                                                                              return dr(new H(null, 2, 5, J, ["Typed timeline media send failed, falling back to room.sendRaw:", Hl(Rb)], null));
-                                                                                                            }),
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null,
-                                                                                                            null
-                                                                                                          );
-                                                                                                          return p(null) ? null.g ? null.g(tc) : null.call(null, tc) : tc;
-                                                                                                        })));
-                                                                                                        return p(null) ? null.j ? null.j() : null.call(null) : true;
-                                                                                                      }
-                                                                                                      return null;
-                                                                                                    })();
-                                                                                                    return Wc.j ? Wc.j() : Wc.call(null);
-                                                                                                  }) : Wc.j ? Wc.j() : Wc.call(null));
-                                                                                                } catch (Rb) {
-                                                                                                  return bk(Rb);
-                                                                                                }
-                                                                                              });
-                                                                                            } catch (Wc) {
-                                                                                              return bk(Wc);
-                                                                                            }
-                                                                                          });
-                                                                                        } catch (Vc) {
-                                                                                          return bk(Vc);
-                                                                                        }
-                                                                                      });
-                                                                                    } catch (Yc) {
-                                                                                      return bk(Yc);
-                                                                                    }
-                                                                                  });
-                                                                                } catch (ad) {
-                                                                                  return bk(ad);
-                                                                                }
-                                                                              });
-                                                                            } catch (pc) {
-                                                                              return bk(pc);
-                                                                            }
-                                                                          });
-                                                                        } catch (lc) {
-                                                                          return bk(lc);
-                                                                        }
-                                                                      });
-                                                                    } catch (lc) {
-                                                                      return bk(lc);
-                                                                    }
-                                                                  });
-                                                                } catch (lc) {
-                                                                  return bk(lc);
-                                                                }
-                                                              });
-                                                            } catch (Nb) {
-                                                              return bk(Nb);
-                                                            }
+                                                                              }
+                                                                            );
+                                                                          } catch (ad) {
+                                                                            return bk(ad);
+                                                                          }
+                                                                        });
+                                                                      } catch (ad) {
+                                                                        return bk(ad);
+                                                                      }
+                                                                    });
+                                                                  } catch (ad) {
+                                                                    return bk(ad);
+                                                                  }
+                                                                });
+                                                              } catch (Nb) {
+                                                                return bk(Nb);
+                                                              }
+                                                            })() : (function() {
+                                                              NM(Ah([RO, LO, wP, LM, aP, vy, rB, Js, OO], [Ca, G, 0, "uploading", (Ca - 1) / Ea * 100, K, Y, F, Ea]));
+                                                              try {
+                                                                return O(N(OM(a, ba, I, K, db, u)), function(Nb) {
+                                                                  try {
+                                                                    return N(new k(null, 1, [Ql, Nb], null));
+                                                                  } catch (lc) {
+                                                                    return bk(lc);
+                                                                  }
+                                                                });
+                                                              } catch (Nb) {
+                                                                return bk(Nb);
+                                                              }
+                                                            })()), function(Nb) {
+                                                              try {
+                                                                return O(N(EM(u)), function() {
+                                                                  try {
+                                                                    return O(N(NM(Ah([
+                                                                      RO,
+                                                                      LO,
+                                                                      wP,
+                                                                      LM,
+                                                                      aP,
+                                                                      vy,
+                                                                      rB,
+                                                                      Js,
+                                                                      OO
+                                                                    ], [Ca, G, Y, "sending", Ca / Ea * 100, K, Y, F, Ea]))), function() {
+                                                                      try {
+                                                                        return O(N(rz.g(d)), function(lc) {
+                                                                          try {
+                                                                            return O(N(pz.g(d)), function(pc) {
+                                                                              try {
+                                                                                return O(N(jy.g(d)), function(ad) {
+                                                                                  try {
+                                                                                    return O(N("string" === typeof r && !qj(r)), function(Yc) {
+                                                                                      try {
+                                                                                        return O(N(p(p(Yc) ? "string" === typeof l && !qj(l) : Yc) ? zM(l) : null), function(Vc) {
+                                                                                          try {
+                                                                                            return O(N(function() {
+                                                                                              var Wc = SEa(I), Rb = (function() {
+                                                                                                var bc = new k(null, 2, [uy, I, ky, ha], null);
+                                                                                                bc = "number" === typeof lc && 0 < lc ? Ih.l(bc, WN, qe(lc + 0.5)) : bc;
+                                                                                                bc = "number" === typeof pc && 0 < pc ? Ih.l(bc, XN, qe(pc + 0.5)) : bc;
+                                                                                                return "number" === typeof ad && 0 < ad ? Ih.l(bc, jy, qe(ad + 0.5)) : bc;
+                                                                                              })(), wc = p(Yc) ? r : K, tc = p(Yc) ? (function() {
+                                                                                                var bc = BM(r, D), Oc = jf(bc);
+                                                                                                bc = A(Oc, nz);
+                                                                                                Oc = A(Oc, DO);
+                                                                                                var Md = w(bc);
+                                                                                                return p(Md ? Md : Oc) ? (bc = w(bc) ? Ih.l(hf, QJa, bc) : hf, p(Oc) ? Ih.l(bc, iu, true) : bc) : null;
+                                                                                              })() : null, Kc = w(x) ? new k(null, 4, [RJa, "m.thread", RN, x, SJa, true, eP, new k(null, 1, [RN, (function() {
+                                                                                                var bc = kf(n);
+                                                                                                return p(bc) ? bc : x;
+                                                                                              })()], null)], null) : w(n) ? new k(null, 1, [eP, new k(null, 1, [RN, n], null)], null) : null, zc = (function() {
+                                                                                                var bc = Wk.A(od([new k(null, 3, [
+                                                                                                  fE,
+                                                                                                  Wc,
+                                                                                                  El,
+                                                                                                  wc,
+                                                                                                  xy,
+                                                                                                  Rb
+                                                                                                ], null), Nb]));
+                                                                                                bc = p(p(Yc) ? E(wc, K) : Yc) ? Ih.l(bc, vy, K) : bc;
+                                                                                                bc = p(Vc) ? Ih.A(bc, fz, "org.matrix.custom.html", od([TJa, Vc])) : bc;
+                                                                                                bc = p(tc) ? Ih.l(bc, UJa, tc) : bc;
+                                                                                                return p(Kc) ? Ih.l(bc, FIa, Kc) : bc;
+                                                                                              })();
+                                                                                              return dua(b, "m.room.message", dl(zc, false));
+                                                                                            }), function(Wc) {
+                                                                                              try {
+                                                                                                return N(p(c) ? Ek((function() {
+                                                                                                  var Rb = XEa(Ah([MJa, Is, WN, dP, NJa, DP, vy, XN, OJa, LJa], [Vc, r, lc, D, ha, I, K, pc, ad, Nb]));
+                                                                                                  return RM(c, Rb, n);
+                                                                                                })(), function(Rb) {
+                                                                                                  (function() {
+                                                                                                    if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, cv) : T.call(
+                                                                                                      null,
+                                                                                                      U,
+                                                                                                      "paradise.engine.matrix.composer",
+                                                                                                      null,
+                                                                                                      cv
+                                                                                                    ) : true)) {
+                                                                                                      var wc = /* @__PURE__ */ new Date();
+                                                                                                      y(null);
+                                                                                                      qd(null);
+                                                                                                      Hs(new Gs(U, "paradise.engine.matrix.composer", null, cv, new yi(function() {
+                                                                                                        var tc = new Fs(1, wc, null, "paradise.engine.matrix.composer", new H(null, 2, 5, J, [494, 22], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
+                                                                                                          return dr(new H(null, 2, 5, J, ["Typed timeline media send failed, falling back to room.sendRaw:", Hl(Rb)], null));
+                                                                                                        }), null, null, null, null, null, null, null, null);
+                                                                                                        return p(null) ? null.g ? null.g(tc) : null.call(null, tc) : tc;
+                                                                                                      })));
+                                                                                                      return p(null) ? null.j ? null.j() : null.call(null) : true;
+                                                                                                    }
+                                                                                                    return null;
+                                                                                                  })();
+                                                                                                  return Wc.j ? Wc.j() : Wc.call(null);
+                                                                                                }) : Wc.j ? Wc.j() : Wc.call(null));
+                                                                                              } catch (Rb) {
+                                                                                                return bk(Rb);
+                                                                                              }
+                                                                                            });
+                                                                                          } catch (Wc) {
+                                                                                            return bk(Wc);
+                                                                                          }
+                                                                                        });
+                                                                                      } catch (Vc) {
+                                                                                        return bk(Vc);
+                                                                                      }
+                                                                                    });
+                                                                                  } catch (Yc) {
+                                                                                    return bk(Yc);
+                                                                                  }
+                                                                                });
+                                                                              } catch (ad) {
+                                                                                return bk(ad);
+                                                                              }
+                                                                            });
+                                                                          } catch (pc) {
+                                                                            return bk(pc);
+                                                                          }
+                                                                        });
+                                                                      } catch (lc) {
+                                                                        return bk(lc);
+                                                                      }
+                                                                    });
+                                                                  } catch (lc) {
+                                                                    return bk(lc);
+                                                                  }
+                                                                });
+                                                              } catch (lc) {
+                                                                return bk(lc);
+                                                              }
+                                                            });
+                                                          } catch (Nb) {
+                                                            return bk(Nb);
                                                           }
-                                                        );
+                                                        });
                                                       } catch (Nb) {
                                                         return bk(Nb);
                                                       }
@@ -46722,7 +46690,7 @@ var lFa = function(a) {
         return jFa(d, "io.element.recent_emoji", new k(
           null,
           1,
-          [RJa, f],
+          [VJa, f],
           null
         ));
       }
@@ -46757,11 +46725,11 @@ var oFa = function(a) {
                       })(), fP, (function() {
                         var K = fP.g(F);
                         if (p(K)) return K;
-                        K = SJa.g(F);
+                        K = WJa.g(F);
                         return p(K) ? K : 0;
                       })(), sP, Rd((function() {
                         var K = sP.g(F);
-                        return p(K) ? K : TJa.g(F);
+                        return p(K) ? K : XJa.g(F);
                       })()), IP, (function() {
                         var K = IP.g(F);
                         return p(K) ? K : "";
@@ -46796,7 +46764,7 @@ var oFa = function(a) {
                   return qj(x) || B(u, F) ? u : Ih.l(u, F, D ? Ah([Sn, sP, IP, wq, vq, $m, Ql, hr, fP], [F, false, "", x, CA, v, x, x, l - 864e5]) : new k(null, 7, [Sn, F, vq, CA, $m, v, fP, l - 864e5, sP, true, tP, x, IP, ""], null));
                 }
                 return u;
-              }, n, RJa.g(e));
+              }, n, VJa.g(e));
               r = new k(null, 5, [wt, b, vP, true, so, n, FP, r, uP, qe((function() {
                 var u = uP.g(c);
                 return p(u) ? u : 0;
@@ -47077,7 +47045,7 @@ var DFa = function(a, b, c, d) {
     var u = Rd(d);
     return u ? (u = Rd(e)) ? lN(a, e) : u : u;
   })(), r = (function() {
-    var u = new k(null, 3, [xP, false, UJa, "omit", VJa, "no-referrer"], null);
+    var u = new k(null, 3, [xP, false, YJa, "omit", ZJa, "no-referrer"], null);
     return p(n) ? Ih.l(u, Ak, new k(null, 1, ["Authorization", ["Bearer ", q.g(d)].join("")], null)) : u;
   })();
   return Ha(e) ? bk(M("Invalid media URI", hf)) : Ek(O(nN(e, r, 2), function(u) {
@@ -47113,14 +47081,14 @@ var LFa = function(a, b, c, d, e, f) {
   var v = new k(
     null,
     7,
-    [P, "plan", Ql, l, WJa, n, BP, 2, XJa, 1, YJa, 450, ZJa, false],
+    [P, "plan", Ql, l, $Ja, n, BP, 2, aKa, 1, bKa, 450, cKa, false],
     null
   );
-  r = p(r) ? Ih.l(v, $Ja, r) : v;
-  r = w(u) ? Ih.l(r, aKa, u) : r;
+  r = p(r) ? Ih.l(v, dKa, r) : v;
+  r = w(u) ? Ih.l(r, eKa, u) : r;
   n = p(n) ? Ih.l(r, Ak, new k(null, 1, ["Authorization", ["Bearer ", q.g(d)].join("")], null)) : r;
-  e = p(e) ? Ih.l(n, bKa, q.g(e)) : n;
-  return p(f) ? Ih.l(e, cKa, (function() {
+  e = p(e) ? Ih.l(n, fKa, q.g(e)) : n;
+  return p(f) ? Ih.l(e, gKa, (function() {
     var x = new k(null, 2, [Sn, Sn.g(f), Pn, Pn.g(f)], null);
     return p(cP.g(f)) ? Ih.l(x, cP, cP.g(f)) : x;
   })()) : e;
@@ -47138,15 +47106,15 @@ var qN = function(a) {
       b = null == b ? null : kf(b);
     } else b = null;
     var c = Bca.g(a);
-    a = p(c) ? new k(null, 3, [P, "success", Gl, c, dKa, new H(null, 1, 5, J, [Gl], null)], null) : new k(null, 2, [P, "success", Gl, Gl.g(a)], null);
+    a = p(c) ? new k(null, 3, [P, "success", Gl, c, hKa, new H(null, 1, 5, J, [Gl], null)], null) : new k(null, 2, [P, "success", Gl, Gl.g(a)], null);
     return p(b) ? Ih.l(a, Nya, b) : a;
   }
-  return new k(null, 3, [P, "success", Gl, a, dKa, new H(null, 1, 5, J, [Gl], null)], null);
+  return new k(null, 3, [P, "success", Gl, a, hKa, new H(null, 1, 5, J, [Gl], null)], null);
 };
 var KJa = function(a) {
   var b = jf(a), c = A(b, wt);
   a = A(b, rz);
-  var d = A(b, pz), e = A(b, Ol), f = A(b, eKa), l = A(b, fKa);
+  var d = A(b, pz), e = A(b, Ol), f = A(b, iKa), l = A(b, jKa);
   b = wFa(b);
   b = jf(b);
   var n = A(b, ir), r = A(b, Lia), u = new k(null, 3, [rz, a, pz, d, Ol, e], null);
@@ -47225,12 +47193,12 @@ var KJa = function(a) {
                                   }
                                 })() : p(xFa(I, r)) ? (function() {
                                   var K = q.g(r);
-                                  return p(p(l) ? f : l) ? new k(null, 6, [P, "plan", Ql, K, WJa, false, BP, 1, YJa, 450, ZJa, true], null) : p(f) ? Ek(O(nN(K, new k(null, 3, [
+                                  return p(p(l) ? f : l) ? new k(null, 6, [P, "plan", Ql, K, $Ja, false, BP, 1, bKa, 450, cKa, true], null) : p(f) ? Ek(O(nN(K, new k(null, 3, [
                                     xP,
                                     false,
-                                    UJa,
+                                    YJa,
                                     "omit",
-                                    VJa,
+                                    ZJa,
                                     "no-referrer"
                                   ], null), 1), function(ba) {
                                     return p(Pl.g(ba)) ? qN(ba) : new k(null, 2, [P, "direct", Ql, K], null);
@@ -47414,7 +47382,7 @@ var SFa = function(a, b) {
 };
 var xN = function() {
   return Zf(function(a) {
-    return new k(null, 8, [wt, a, xt, a, OI, a, dm, a, vt, null, Hp, LP, gKa, true, RP, null], null);
+    return new k(null, 8, [wt, a, xt, a, OI, a, dm, a, vt, null, Hp, LP, kKa, true, RP, null], null);
   }, ae(Xd, t(uN)));
 };
 var zN = function() {
@@ -47428,7 +47396,7 @@ var AN = function(a) {
   ), function(b) {
     var c = (function() {
       var d = A(b, "ignored_users");
-      return p(d) ? d : hKa.g(b);
+      return p(d) ? d : lKa.g(b);
     })();
     return Jd(c) ? Vg.l(Mh, Bf(function(d) {
       var e = ud(d, 0, null);
@@ -47442,7 +47410,7 @@ var AN = function(a) {
   });
 };
 var VFa = function(a, b) {
-  b = new k(null, 1, [hKa, Vg.l(hf, Mf.g(function(c) {
+  b = new k(null, 1, [lKa, Vg.l(hf, Mf.g(function(c) {
     return new H(null, 2, 5, J, [c, hf], null);
   }), b)], null);
   return GI(a, ["/_matrix/client/v3/user/", q.g(gl(zq.g(a))), "/account_data/m.ignored_user_list"].join(""), new k(
@@ -47503,7 +47471,7 @@ var bGa = function(a, b) {
       x = Mr.g(r);
       return p(x) ? x : "#818cf8";
     })();
-    return new k(null, 8, [wq, l, hA, f, DJa, f, Ln, u, Mr, v, iKa, z.h(f, c), jKa, z.h(f, c), kKa, !B(Nh([0, c, 50, 100]), f) && B(e, f)], null);
+    return new k(null, 8, [wq, l, hA, f, DJa, f, Ln, u, Mr, v, mKa, z.h(f, c), nKa, z.h(f, c), oKa, !B(Nh([0, c, 50, 100]), f) && B(e, f)], null);
   }, d);
 };
 var cGa = function(a) {
@@ -47554,40 +47522,40 @@ var cGa = function(a) {
   })() | 0]);
 };
 var WGa = function(a, b, c) {
-  var d = Wz.h(b, "invite"), e = Oz.h(b, "shared"), f = Rd(c) || w(lKa.g(b)) || z.h(d, "restricted");
+  var d = Wz.h(b, "invite"), e = Oz.h(b, "shared"), f = Rd(c) || w(pKa.g(b)) || z.h(d, "restricted");
   b = (function() {
-    var n = new H(null, 3, 5, J, [new k(null, 3, [qm, "invite", lt, mKa, qt, nKa], null), new k(null, 3, [qm, "public", lt, oKa, qt, pKa], null), new k(null, 3, [qm, "knock", lt, qKa, qt, rKa], null)], null);
-    return f ? ze.h(n, new k(null, 3, [qm, "restricted", lt, sKa, qt, tKa], null)) : n;
+    var n = new H(null, 3, 5, J, [new k(null, 3, [qm, "invite", lt, qKa, qt, rKa], null), new k(null, 3, [qm, "public", lt, sKa, qt, tKa], null), new k(null, 3, [qm, "knock", lt, uKa, qt, vKa], null)], null);
+    return f ? ze.h(n, new k(null, 3, [qm, "restricted", lt, wKa, qt, yKa], null)) : n;
   })();
-  c = new H(null, 4, 5, J, [new k(null, 3, [qm, "shared", lt, uKa, qt, vKa], null), new k(null, 3, [
+  c = new H(null, 4, 5, J, [new k(null, 3, [qm, "shared", lt, zKa, qt, AKa], null), new k(null, 3, [
     qm,
     "invited",
     lt,
-    wKa,
+    BKa,
     qt,
-    yKa
-  ], null), new k(null, 3, [qm, "joined", lt, zKa, qt, AKa], null), new k(null, 3, [qm, "world_readable", lt, BKa, qt, CKa], null)], null);
+    CKa
+  ], null), new k(null, 3, [qm, "joined", lt, DKa, qt, FKa], null), new k(null, 3, [qm, "world_readable", lt, GKa, qt, HKa], null)], null);
   var l = Zf(function(n) {
     var r = Ih.l, u = A(a, Sn.g(n));
     return r.call(Ih, n, qm, (p(u) ? u : 50) | 0);
   }, tGa);
-  d = new k(null, 3, [WP, new k(null, 7, [DKa, FKa, GKa, false, HKa, false, KKa, Yf, LKa, new k(null, 6, [bQ, true, jp, -10, Lo, 100, Zi, 25, MKa, new Lh(null, new k(null, 3, [0, null, 50, null, 100, null], null), null), NKa, BGa], null), OKa, new k(null, 4, [Ln, "New Role", Mr, "#818cf8", PKa, 25, hA, 25], null), QKa, new k(null, 4, [
-    TKa,
-    UKa,
-    VKa,
-    WKa,
+  d = new k(null, 3, [WP, new k(null, 7, [KKa, LKa, MKa, false, NKa, false, OKa, Yf, PKa, new k(null, 6, [bQ, true, jp, -10, Lo, 100, Zi, 25, QKa, new Lh(null, new k(null, 3, [0, null, 50, null, 100, null], null), null), TKa, BGa], null), UKa, new k(null, 4, [Ln, "New Role", Mr, "#818cf8", VKa, 25, hA, 25], null), WKa, new k(null, 4, [
     XKa,
+    YKa,
+    mLa,
+    nLa,
+    oLa,
     eN,
     MI,
     Zf(function(n) {
-      return new k(null, 3, [Sn, Sn.g(n), lt, lt.g(n), YKa, qm.g(n)], null);
+      return new k(null, 3, [Sn, Sn.g(n), lt, lt.g(n), pLa, qm.g(n)], null);
     }, l)
-  ], null)], null), YP, new k(null, 2, [DKa, mLa, nLa, new H(null, 2, 5, J, [new k(null, 4, [wq, ZP, Hp, oLa, lt, pLa, $P, new H(null, 2, 5, J, [new k(null, 6, [wq, Wz, Hp, vLa, nt, wLa, dG, new H(null, 2, 5, J, [ZP, Wz], null), qm, d, aQ, b], null), new k(null, 6, [wq, Oz, Hp, vLa, nt, yLa, dG, new H(null, 2, 5, J, [ZP, Oz], null), qm, e, aQ, c], null)], null)], null), new k(null, 6, [wq, jE, Hp, jE, lt, zLa, jp, 0, Lo, 100, MI, l], null)], null)], null), cQ, new k(null, 3, [
-    DKa,
-    FLa,
-    GKa,
+  ], null)], null), YP, new k(null, 2, [KKa, vLa, wLa, new H(null, 2, 5, J, [new k(null, 4, [wq, ZP, Hp, yLa, lt, zLa, $P, new H(null, 2, 5, J, [new k(null, 6, [wq, Wz, Hp, FLa, nt, GLa, dG, new H(null, 2, 5, J, [ZP, Wz], null), qm, d, aQ, b], null), new k(null, 6, [wq, Oz, Hp, FLa, nt, ILa, dG, new H(null, 2, 5, J, [ZP, Oz], null), qm, e, aQ, c], null)], null)], null), new k(null, 6, [wq, jE, Hp, jE, lt, KLa, jp, 0, Lo, 100, MI, l], null)], null)], null), cQ, new k(null, 3, [
+    KKa,
+    TLa,
+    MKa,
     false,
-    GLa,
+    VLa,
     false
   ], null)], null);
   return Ih.l(d, xKa, Di.A(od([d])));
@@ -47641,15 +47609,15 @@ var bO = function(a, b, c) {
                               ha = new k(null, 4, [Wz, (function() {
                                 var Ea = CN(l, "join_rule");
                                 return p(Ea) ? Ea : "invite";
-                              })(), lKa, ha, Oz, (function() {
+                              })(), pKa, ha, Oz, (function() {
                                 var Ea = CN(n, "history_visibility");
                                 return p(Ea) ? Ea : "shared";
-                              })(), ILa, (function() {
+                              })(), ZLa, (function() {
                                 var Ea = CN(r, "guest_access");
                                 return p(Ea) ? Ea : "forbidden";
                               })()], null);
                               var Ca = WGa(I, ha, c);
-                              return Wk.A(od([Ah([eQ, fQ, gQ, CK, vN, hQ, iQ, IKa, KLa, P, jE, ZP, TLa, VLa], [G >= (ba < ka ? ba : ka), G >= ba, G >= K, u, bGa(x, v), G >= Zx.g(I), G >= Gz.g(I), G >= Y, G, it, I, ha, G, z.h(G, 100)]), Ca]));
+                              return Wk.A(od([Ah([eQ, fQ, gQ, CK, vN, hQ, iQ, IKa, bMa, P, jE, ZP, cMa, jMa], [G >= (ba < ka ? ba : ka), G >= ba, G >= K, u, bGa(x, v), G >= Zx.g(I), G >= Gz.g(I), G >= Y, G, it, I, ha, G, z.h(G, 100)]), Ca]));
                             })());
                           } catch (v) {
                             return bk(v);
@@ -47855,7 +47823,7 @@ var uO = function(a, b) {
                                                                             xt,
                                                                             XP,
                                                                             xQ,
-                                                                            ZLa
+                                                                            kMa
                                                                           ], [I, w(db) ? db : null, K, ha, dO(x, "avatar_url"), F, ba, Y, ka, D, dO(x, "displayname"), Ca, G, Jd(v) ? v : hf]));
                                                                         } catch (Mb) {
                                                                           return bk(Mb);
@@ -48030,7 +47998,7 @@ var jHa = function(a) {
 };
 var lHa = function(a, b) {
   b = jf(b);
-  var c = A(b, vQ), d = A(b, bMa), e = A(b, rQ), f = A(b, cMa), l = A(b, jMa), n = A(b, kMa), r = gl(zq.g(a)), u = (function() {
+  var c = A(b, vQ), d = A(b, nMa), e = A(b, rQ), f = A(b, rMa), l = A(b, sMa), n = A(b, tMa), r = gl(zq.g(a)), u = (function() {
     var v = null != l;
     return v ? v : n;
   })();
@@ -48122,7 +48090,7 @@ var lHa = function(a, b) {
                                                     })() : N(null)), function() {
                                                       try {
                                                         return O(N((function() {
-                                                          var ha = ZLa.g(v);
+                                                          var ha = kMa.g(v);
                                                           ha = p(d) ? Ih.l(ha, "bio", x) : ha;
                                                           ha = p(f) ? Ih.l(ha, "pronouns", I) : ha;
                                                           ha = p(l) ? Ih.l(ha, "banner_url", l) : ha;
@@ -48265,23 +48233,23 @@ var JQ = function(a) {
   var b = Jp.g(a), c = bg(a, new H(null, 2, 5, J, [MP, ML], null));
   a = MP.g(b);
   var d = vg((function() {
-    var u = nMa.g(b);
+    var u = DMa.g(b);
     return p(u) ? u : Yf;
   })()), e = vg((function() {
-    var u = rMa.g(b);
+    var u = EMa.g(b);
     return p(u) ? u : Yf;
-  })()), f = Ph(Tf(sMa, od([d]))), l = B(f, "m.login.password"), n = B(f, "m.login.dummy");
+  })()), f = Ph(Tf(GMa, od([d]))), l = B(f, "m.login.password"), n = B(f, "m.login.dummy");
   f = B(f, "m.login.sso") || B(f, "org.matrix.login.jwt");
   var r = tf(function(u) {
-    return y(Wf(Ph(e), sMa.g(u)));
+    return y(Wf(Ph(e), GMa.g(u)));
   }, d);
   c = p(p(c) ? p(a) ? p(r) ? E(r, "m.login.password") && E(r, "m.login.dummy") : r : a : c) ? [q.g(c), "/_matrix/client/v3/auth/", q.g(gl(q.g(r))), "/fallback/web?session=", q.g(gl(q.g(a)))].join("") : null;
-  return Ah([SA, tMa, rMa, dQ, nMa, jQ, vk, kQ, $Ja], [SA.g(b), f, e, l, d, n, vk.g(b), a, c]);
+  return Ah([SA, HMa, EMa, dQ, DMa, jQ, vk, kQ, dKa], [SA.g(b), f, e, l, d, n, vk.g(b), a, c]);
 };
 var ZKa = function(a, b) {
   var c = jf(b), d = A(c, xP), e = A(c, KQ);
   b = A(c, kQ);
-  c = A(c, DMa);
+  c = A(c, MMa);
   if (Jd(d)) return d;
   if (p(c)) return a = new k(null, 1, [Hp, "m.login.dummy"], null), qj(q.g(b)) ? a : Ih.l(a, MP, b);
   if ("string" !== typeof e || qj(e)) return qj(q.g(b)) ? null : new k(null, 1, [MP, b], null);
@@ -48731,15 +48699,15 @@ var rCa = function() {
     function(a) {
       var b = Qy.g(a);
       a = nA.g(a);
-      return Ki.A(CQ, Ih, P, EMa, od([nA, a, az, Jd(b) ? wt.g(b) : null, vk, null]));
+      return Ki.A(CQ, Ih, P, NMa, od([nA, a, az, Jd(b) ? wt.g(b) : null, vk, null]));
     },
     IBa,
     function() {
-      return Ki.A(CQ, Ih, P, GMa, od([vk, null]));
+      return Ki.A(CQ, Ih, P, OMa, od([vk, null]));
     },
     MBa,
     function() {
-      return Ki.A(CQ, Ih, P, HMa, od([vk, null]));
+      return Ki.A(CQ, Ih, P, QMa, od([vk, null]));
     },
     NBa,
     function(a) {
@@ -48765,14 +48733,14 @@ var rCa = function() {
           }, (function() {
             var c = XE.g(a);
             return p(c) ? c : Yf;
-          })()), Ki.A(CQ, Ih, P, MMa, od([XE, b, $E, Yf, vk, null]));
+          })()), Ki.A(CQ, Ih, P, TMa, od([XE, b, $E, Yf, vk, null]));
         case "decimals":
-          return Ki.A(CQ, Ih, P, MMa, od([XE, Yf, $E, vg((function() {
+          return Ki.A(CQ, Ih, P, TMa, od([XE, Yf, $E, vg((function() {
             var c = EE.g(a);
             return p(c) ? c : Yf;
           })()), vk, null]));
         default:
-          return Ki.A(CQ, Ih, P, MMa, od([vk, null]));
+          return Ki.A(CQ, Ih, P, TMa, od([vk, null]));
       }
     },
     GBa,
@@ -48856,7 +48824,7 @@ var mHa = function(a) {
   return null;
 };
 var oHa = function() {
-  bG(eu, NMa, function(a) {
+  bG(eu, VMa, function(a) {
     return KF(gAa(a), JF);
   });
   uLa();
@@ -49380,7 +49348,7 @@ var DHa = function(a) {
   return new k(null, 7, [
     XQ,
     eA.g(a),
-    OMa,
+    cNa,
     fA.g(a),
     eI,
     wt.g(a),
@@ -49388,9 +49356,9 @@ var DHa = function(a) {
     gA.g(a),
     SQ,
     iA.g(a),
-    QMa,
+    dNa,
     kA.g(a),
-    TMa,
+    eNa,
     z.h(lA.g(a), bp) ? "none" : "native"
   ], null);
 };
@@ -49465,9 +49433,9 @@ var IHa = function(a, b, c, d, e) {
                               F,
                               tJ,
                               l,
-                              VMa,
+                              fNa,
                               f,
-                              cNa,
+                              gNa,
                               n
                             ], null), xHa(r, f)]))), function() {
                               try {
@@ -49526,11 +49494,11 @@ var XO = function(a) {
                     try {
                       return O(N(gA.g(l)), function(v) {
                         try {
-                          return O(N(TO.A(od([eu, n, new k(null, 7, [MP, DHa(l), TQ, r, eI, n, XQ, u, tJ, d, VMa, c, cNa, e], null), xHa(f, c)]))), function() {
+                          return O(N(TO.A(od([eu, n, new k(null, 7, [MP, DHa(l), TQ, r, eI, n, XQ, u, tJ, d, fNa, c, gNa, e], null), xHa(f, c)]))), function() {
                             try {
                               return O(N(FHa(c, e)), function() {
                                 try {
-                                  return jm(u, r), Gf(DI, b), Gf(UO, null), Gf(VO, n), N(new k(null, 4, [P, it, wt, n, PI, r, dNa, new k(null, 5, [XQ, u, PI, r, Yl, r, eI, n, YQ, v], null)], null));
+                                  return jm(u, r), Gf(DI, b), Gf(UO, null), Gf(VO, n), N(new k(null, 4, [P, it, wt, n, PI, r, iNa, new k(null, 5, [XQ, u, PI, r, Yl, r, eI, n, YQ, v], null)], null));
                                 } catch (x) {
                                   return bk(x);
                                 }
@@ -49701,7 +49669,7 @@ var OHa = function(a) {
                     })();
                     u = p(p(x) ? E(x, u) : x) ? x : null;
                     v = p(p(D) ? E(D, v) : D) ? D : null;
-                    return new k(null, 2, [P, it, VD, new k(null, 4, [oQ, d, qQ, u, vt, v, eNa, new k(null, 2, [fNa, Rd(u), gNa, Rd(v)], null)], null)], null);
+                    return new k(null, 2, [P, it, VD, new k(null, 4, [oQ, d, qQ, u, vt, v, oNa, new k(null, 2, [pNa, Rd(u), rNa, Rd(v)], null)], null)], null);
                   })());
                 } catch (u) {
                   return bk(u);
@@ -49724,7 +49692,7 @@ var OHa = function(a) {
 };
 var RHa = function(a) {
   a = jf(a);
-  var b = A(a, oQ), c = A(a, Js), d = A(a, qQ), e = A(a, iNa), f = A(a, oNa), l = A(a, pNa), n = A(a, rNa), r = A(a, tNa), u = (function() {
+  var b = A(a, oQ), c = A(a, Js), d = A(a, qQ), e = A(a, tNa), f = A(a, ANa), l = A(a, CNa), n = A(a, INa), r = A(a, JNa), u = (function() {
     var G = p(b) ? b : c;
     G = null == G ? null : q.g(G);
     G = null == G ? null : pj(G);
@@ -56316,12 +56284,12 @@ var xLa = new C(null, "default-enabled?", "default-enabled?", -701264431);
 var Xl = new C(null, "token", "token", -1211463215);
 var Ly = new C(null, "is-direct", "is-direct", 33417830);
 var Mia = new C(null, "plain", "plain", 1368629269);
-var ANa = new C(null, "api", "api", -899839580);
+var KNa = new C(null, "api", "api", -899839580);
 var yDa = new C(null, "strict?", "strict?", 5378085);
 var Qv = new C(null, "widget-id", "widget-id", 1598734855);
 var dR = new C("paradise.engine.spec", "msg", "paradise.engine.spec/msg", 2021969756);
 var PLa = new C(null, "aps", "aps", 265109554);
-var CNa = new C(
+var LNa = new C(
   "navigation.room-list.filters",
   "requests",
   "navigation.room-list.filters/requests",
@@ -56332,7 +56300,7 @@ var vya = new C(null, "display-name-ambiguous", "display-name-ambiguous", -68577
 var mka = new C(null, "title-args", "title-args", -2053134778);
 var ALa = new C("paradise.engine.spec", "search-hit", "paradise.engine.spec/search-hit", -1340594532);
 var $p = new C("taoensso.encore.signals", "default", "taoensso.encore.signals/default", -1402161769);
-var CJ = new C(
+var sJ = new C(
   null,
   "space-layout",
   "space-layout",
@@ -56353,11 +56321,11 @@ var BLa = new C(
   "platforms",
   1418350461
 );
-var zK = new C(null, "own-status-message", "own-status-message", -685757370);
+var yK = new C(null, "own-status-message", "own-status-message", -685757370);
 var Bs = new C(null, "html", "html", -998796897);
 var ELa = new C("stream", "upserts", "stream/upserts", 539684154);
 var hR = new C(null, "pinned-ids", "pinned-ids", 2091600314);
-var INa = new C(null, "issuer", "issuer", -1199257898);
+var MNa = new C(null, "issuer", "issuer", -1199257898);
 var Ez = new C(null, "answers", "answers", -2066449770);
 var Eya = new C(null, "generic-api-error", "generic-api-error", 1828866412);
 var WLa = new C(null, "dmPeerId", "dmPeerId", 1038662869);
@@ -56367,14 +56335,14 @@ var iR = new C(
   "room-preview/is-forum?",
   155185503
 );
-var RGa = new C("creation.room", "name-label", "creation.room/name-label", -802084393);
-var rNa = new C(null, "avatar-mime", "avatar-mime", -1425771564);
+var VGa = new C("creation.room", "name-label", "creation.room/name-label", -802084393);
+var INa = new C(null, "avatar-mime", "avatar-mime", -1425771564);
 var Ora = new C(null, "other-device-not-signed-in", "other-device-not-signed-in", -696027151);
 var YL = new C(null, "expect", "expect", -1170127352);
 var Yia = new C(null, "data-emote", "data-emote", 1245900296);
 var ara = new C(null, "sending-failed", "sending-failed", 1174822787);
 var wH = new C(null, "amp", "amp", 271690571);
-var GJa = new C(null, "media-part", "media-part", 1129620252);
+var LJa = new C(null, "media-part", "media-part", 1129620252);
 var jR = new C(
   "paradise.shared.utils.helpers",
   "format-divider-date",
@@ -56382,7 +56350,7 @@ var jR = new C(
   -2060727376
 );
 var wsa = new C(null, "continuation-already-sent", "continuation-already-sent", -551125958);
-var JNa = new C(null, "modal-title", "modal-title", -709050582);
+var NNa = new C(null, "modal-title", "modal-title", -709050582);
 var yv = new C(null, "schedule-utd-retry?", "schedule-utd-retry?", -1388984614);
 var kR = new C("stream", "has-more?", "stream/has-more?", 447547786);
 var HLa = new Bc("s", "coll-of", "s/coll-of", -1705285349, null);
@@ -56393,14 +56361,14 @@ var ina = new C(
   "room-language",
   1989849
 );
-var KNa = new C(null, "device-ed25519", "device-ed25519", -1675211988);
+var QNa = new C(null, "device-ed25519", "device-ed25519", -1675211988);
 var nr = new C(null, "data-bg-color", "data-bg-color", 1052024551);
-var CJa = new C(null, "alg", "alg", -830920638);
+var HJa = new C(null, "alg", "alg", -830920638);
 var wQ = new C(null, "http", "http", 382524695);
 var ju = new C(null, "all", "all", 892129742);
 var JLa = new Bc(null, "nil?", "nil?", 1612038930, null);
 var lR = new C("paradise.engine.spec", "presence-status", "paradise.engine.spec/presence-status", -1961891927);
-var LNa = new C(null, "no-room", "no-room", -1033884402);
+var RNa = new C(null, "no-room", "no-room", -1033884402);
 var KN = new C(null, "state_key", "state_key", -1085389002);
 var $r = new C(null, "alt", "alt", -3214426);
 var tva = new C(null, "knocked", "knocked", -418361105);
@@ -56430,18 +56398,18 @@ var QLa = new C(
 var RLa = new C(null, "search-index-status", "search-index-status", -1021742002);
 var nR = new C(null, "typing", "typing", 1090632888);
 var yN = new C(null, "timeline", "timeline", 192903161);
-var MNa = new C(null, "recovery-state", "recovery-state", -1725850987);
+var TNa = new C(null, "recovery-state", "recovery-state", -1725850987);
 var ULa = new C("arg", "thread-id", "arg/thread-id", 895772052);
 var Gka = new C(null, "my-id", "my-id", 1668580742);
 var Uy = new C(null, "event-or-transaction-id", "event-or-transaction-id", -2784515);
 var SN = new C(null, "read-by", "read-by", 2097299479);
-var NNa = new C(null, "ensure!", "ensure!", -761174137);
+var UNa = new C(null, "ensure!", "ensure!", -761174137);
 var Vy = new C(null, "lazy-provider", "lazy-provider", 642325919);
-var FGa = new C(null, "showNotificationDecoration", "showNotificationDecoration", -1062642604);
+var IGa = new C(null, "showNotificationDecoration", "showNotificationDecoration", -1062642604);
 var oR = new C("paradise.shared.utils.helpers", "normalize-ts-ms", "paradise.shared.utils.helpers/normalize-ts-ms", 217216542);
 var XLa = new C("paradise.shared.client.session-store", "save-nav-state!", "paradise.shared.client.session-store/save-nav-state!", 1702779910);
 var YLa = new C(null, "leave-room", "leave-room", -640851849);
-var QNa = new C(
+var VNa = new C(
   null,
   "jr-invite",
   "jr-invite",
@@ -56453,21 +56421,21 @@ var pR = new C("login-field", "hidden?", "login-field/hidden?", 548657854);
 var iw = new C(null, "key-verification-cancel", "key-verification-cancel", 93748332);
 var aMa = new C(null, "overwrites", "overwrites", 86097010);
 var uMa = new C("paradise.shared.utils.helpers", "set-format-locale!", "paradise.shared.utils.helpers/set-format-locale!", 1280393116);
-var qGa = new C(null, "heartbeat-ms", "heartbeat-ms", -1083597683);
-var RNa = new C("container", "set-main-focus", "container/set-main-focus", -1642367852);
+var uGa = new C(null, "heartbeat-ms", "heartbeat-ms", -1083597683);
+var WNa = new C("container", "set-main-focus", "container/set-main-focus", -1642367852);
 var hza = new C(null, "incorrect-room-membership", "incorrect-room-membership", -2032252835);
 var qR = new C("shadow-module", "depends-on", "shadow-module/depends-on", -416574559);
 var aka = new C("dom", "storage-estimate", "dom/storage-estimate", 1714979904);
 var xBa = new C(null, "on-change", "on-change", -732046149);
 var Mma = new C(null, "m-missing-token", "m-missing-token", -321159285);
-var TNa = new C(null, "roles-desc", "roles-desc", 1246254775);
+var XNa = new C(null, "roles-desc", "roles-desc", 1246254775);
 var xq = new C(
   null,
   "msg_",
   "msg_",
   -1925147e3
 );
-var zIa = new C(null, "ended?", "ended?", -2117286250);
+var CIa = new C(null, "ended?", "ended?", -2117286250);
 var rR = new C("home-filter", "label-key", "home-filter/label-key", 161028252);
 var gMa = new C("paradise.engine.spec", "ban-entry", "paradise.engine.spec/ban-entry", -484256153);
 var fpa = new C(null, "internal-id-prefix", "internal-id-prefix", 2074088444);
@@ -56482,13 +56450,13 @@ var hla = new C(null, "rid", "rid", 801761275);
 var gu = new C(null, "query", "query", -1288509510);
 var AMa = new C(null, "is-direct?", "is-direct?", -911163751);
 var ixa = new C(null, "unable-to-update-push-rule", "unable-to-update-push-rule", 1346028143);
-var UNa = new C(
+var ZNa = new C(
   null,
   "avatar-url-changed?",
   "avatar-url-changed?",
   168534767
 );
-var VNa = new C(null, "delete-pack?", "delete-pack?", 1297199347);
+var cOa = new C(null, "delete-pack?", "delete-pack?", 1297199347);
 var xqa = new C(null, "threepid-auth-failed", "threepid-auth-failed", 693619412);
 var ZF = new C("cljs.spec.alpha", "name", "cljs.spec.alpha/name", 205233570);
 var Dca = new C(null, "byte-length", "byte-length", -721827407);
@@ -56500,7 +56468,7 @@ var tR = new C("room", "isGroupDm", "room/isGroupDm", 1161326460);
 var lMa = new C(null, "matrix-rtc", "matrix-rtc", 1770405240);
 var uR = new C("paradise.shared.utils.helpers", "join-names", "paradise.shared.utils.helpers/join-names", -410235057);
 var vR = new C(null, "url-previews", "url-previews", -872278200);
-var WNa = new C(null, "id-server-unbind-result", "id-server-unbind-result", -1782992418);
+var fOa = new C(null, "id-server-unbind-result", "id-server-unbind-result", -1782992418);
 var wR = new C("notif", "toggles", "notif/toggles", 1182648471);
 var xR = new Bc(null, "config", "config", -1659574354, null);
 var fha = new C(
@@ -56511,7 +56479,7 @@ var fha = new C(
 );
 var FMa = new C(null, "last-message-ts", "last-message-ts", -387776338);
 var pMa = new C("paradise.engine.spec", "args-paginate-timeline", "paradise.engine.spec/args-paginate-timeline", -1420104857);
-var GKa = new C(null, "multi-role-assignment?", "multi-role-assignment?", 949188176);
+var MKa = new C(null, "multi-role-assignment?", "multi-role-assignment?", 949188176);
 var yR = new C("room-config", "tabs", "room-config/tabs", -1819276814);
 var zR = new C("room-config", "can-edit-topic?", "room-config/can-edit-topic?", 1000351950);
 var wda = new C(null, "need", "need", -164890326);
@@ -56522,9 +56490,9 @@ var fea = new C(
   -1993397953
 );
 var qMa = new C(null, "vote-poll", "vote-poll", -459573893);
-var XNa = new C(null, "target-user-id", "target-user-id", 1914852585);
-var ZNa = new C("rooms", "toggle-forum-mode", "rooms/toggle-forum-mode", 258508204);
-var cOa = new C(null, "hv-world", "hv-world", 1054869475);
+var gOa = new C(null, "target-user-id", "target-user-id", 1914852585);
+var hOa = new C("rooms", "toggle-forum-mode", "rooms/toggle-forum-mode", 258508204);
+var iOa = new C(null, "hv-world", "hv-world", 1054869475);
 var qs = new C(null, "rel", "rel", 1378823488);
 var QGa = new C(null, "can-edit-topic?", "can-edit-topic?", -107220318);
 var mQ = new C(null, "hmac-key", "hmac-key", 1593678662);
@@ -56541,7 +56509,7 @@ var rG = new C(null, "req", "req", -326448303);
 var wMa = new C("notif-ev", "room-name", "notif-ev/room-name", 441769097);
 var xMa = new C(null, "livekit", "livekit", -118132630);
 var mu = new C(null, "running?", "running?", -257884763);
-var $Ha = new C("room-settings.tabs", "emotes", "room-settings.tabs/emotes", -568549440);
+var dIa = new C("room-settings.tabs", "emotes", "room-settings.tabs/emotes", -568549440);
 var Gea = new Bc(null, "NaN", "NaN", 666918153, null);
 var zMa = new C("stream", "layout", "stream/layout", -1212493561);
 var PMa = new C(
@@ -56554,9 +56522,9 @@ var Sna = new C(null, "forwarder-profile", "forwarder-profile", -1811166236);
 var AR = new C(null, "config-key", "config-key", 1125141517);
 var BMa = new C(null, "create-dm", "create-dm", -1605700375);
 var BR = new C("paradise.shared.utils.helpers", "truncate-name", "paradise.shared.utils.helpers/truncate-name", -1148192262);
-var oLa = new C(null, "section-group", "section-group", 676831488);
+var yLa = new C(null, "section-group", "section-group", 676831488);
 var CMa = new C(null, "cancel-login", "cancel-login", -925541074);
-var HKa = new C(null, "can-reorder?", "can-reorder?", 2063991860);
+var NKa = new C(null, "can-reorder?", "can-reorder?", 2063991860);
 var yH = new C(
   null,
   "capability",
@@ -56566,17 +56534,17 @@ var yH = new C(
 var Bia = new C(null, "content-fn", "content-fn", -1280686114);
 var fIa = new C(null, "send-error", "send-error", -1127508146);
 var CR = new C("emote-caps", "supports-usage?", "emote-caps/supports-usage?", -2112779006);
-var fOa = new C(null, "m.change_password", "m.change_password", 1167592492);
+var jOa = new C(null, "m.change_password", "m.change_password", 1167592492);
 var DR = new C(null, "e2ee-recovery", "e2ee-recovery", 1330958448);
-var gOa = new C(null, "homeserver_url", "homeserver_url", -2031618384);
+var kOa = new C(null, "homeserver_url", "homeserver_url", -2031618384);
 var UMa = new C(null, "http-error", "http-error", -1040049553);
-var hOa = new C(
+var lOa = new C(
   null,
   "auth_data",
   "auth_data",
   -2020029683
 );
-var iOa = new C(null, "room-notify-desc", "room-notify-desc", -930338959);
+var mOa = new C(null, "room-notify-desc", "room-notify-desc", -930338959);
 var Dz = new C(null, "ready", "ready", 1086465795);
 var wia = new C(null, "format-error-fn", "format-error-fn", -560488578);
 var IMa = new C(null, "offline", "offline", -107631935);
@@ -56605,11 +56573,11 @@ var aI = new C(
 );
 var aNa = new C(null, "end-column", "end-column", 1425389514);
 var mw = new C(null, "key-verification-done", "key-verification-done", 869966448);
-var jOa = new C(null, "create-space", "create-space", 1170007165);
-var sIa = new C("room-settings.notifications", "matrix-space-note", "room-settings.notifications/matrix-space-note", 152167475);
-var CGa = new C(null, "hasAnyNotificationOrActivity", "hasAnyNotificationOrActivity", 1124462811);
+var pOa = new C(null, "create-space", "create-space", 1170007165);
+var vIa = new C("room-settings.notifications", "matrix-space-note", "room-settings.notifications/matrix-space-note", 152167475);
+var FGa = new C(null, "hasAnyNotificationOrActivity", "hasAnyNotificationOrActivity", 1124462811);
 var vja = new C(null, "raw", "raw", 1604651272);
-var kOa = new C("rooms", "leave", "rooms/leave", 845673963);
+var qOa = new C("rooms", "leave", "rooms/leave", 845673963);
 var Fz = new C(
   null,
   "max-selections",
@@ -56617,12 +56585,12 @@ var Fz = new C(
   847866627
 );
 var Fya = new C(null, "backup-exists-on-server", "backup-exists-on-server", 1399193493);
-var HMa = new C(null, "sas-starting", "sas-starting", -1507787e3);
+var QMa = new C(null, "sas-starting", "sas-starting", -1507787e3);
 var dfa = new C(null, "int", "int", -1741416922);
-var lOa = new C("settings.profile", "bio-label", "settings.profile/bio-label", -1724629278);
+var uOa = new C("settings.profile", "bio-label", "settings.profile/bio-label", -1724629278);
 var ala = new C(null, "!write-mutex", "!write-mutex", -541147400);
-var mOa = new C(null, "no-emotes", "no-emotes", -1943819888);
-var qJa = new C(null, "before_limit", "before_limit", -310130356);
+var zOa = new C(null, "no-emotes", "no-emotes", -1943819888);
+var tJa = new C(null, "before_limit", "before_limit", -310130356);
 var RMa = new C(
   null,
   "search-index-clear",
@@ -56645,7 +56613,7 @@ var KR = new C(
 );
 var hNa = new C(null, "neon", "neon", 1981679735);
 var LR = new C(null, "fetch-role-tags", "fetch-role-tags", -1694859768);
-var pOa = new C(null, "invite-here", "invite-here", 1057435805);
+var AOa = new C(null, "invite-here", "invite-here", 1057435805);
 var nu = new C(null, "indexed-events", "indexed-events", -577370298);
 var Iu = new C(null, "room-activity", "room-activity", -503884231);
 var Lna = new C(null, "exclude", "exclude", -1230250334);
@@ -56670,7 +56638,7 @@ var VK = new C(null, "homeserver", "homeserver", -640429941);
 var Ppa = new C(null, "room-key-upload-error", "room-key-upload-error", 550783333);
 var NR = new C("paradise.engine.spec", "session-data", "paradise.engine.spec/session-data", -1227268792);
 var rA = new C(null, "filter", "filter", -948537934);
-var qOa = new C(null, "empty-rooms", "empty-rooms", 36564170);
+var COa = new C(null, "empty-rooms", "empty-rooms", 36564170);
 var gN = new C(null, "emotes", "emotes", -1112670921);
 var WMa = new Bc(
   "paradise.engine.spec",
@@ -56684,12 +56652,12 @@ var OR = new C("room", "is-marked-unread?", "room/is-marked-unread?", -699652094
 var ys = new C(null, "img", "img", 1442687358);
 var PR = new C("paradise.shared.utils.helpers", "sanitize-nodes", "paradise.shared.utils.helpers/sanitize-nodes", -326344006);
 var fqa = new C(null, "bad-json", "bad-json", -1426379339);
-var gGa = new C(null, "msc3401", "msc3401", -1843045649);
+var sGa = new C(null, "msc3401", "msc3401", -1843045649);
 var uQ = new C(null, "client_secret", "client_secret", -1199052995);
 var Fea = new C(null, "param-tags", "param-tags", 250134169);
 var Fja = new C("clipboard", "write!", "clipboard/write!", 1660826397);
 var XMa = new C(null, "get-room-preview", "get-room-preview", 1674608450);
-var dJa = new C(null, "max-rounds", "max-rounds", -1251109011);
+var iJa = new C(null, "max-rounds", "max-rounds", -1251109011);
 var Ara = new C(null, "linking-not-supported", "linking-not-supported", -1839148589);
 var YMa = new C("stream", "event", "stream/event", -1557775438);
 var kl = new C(null, "search", "search", 1564939822);
@@ -56715,7 +56683,7 @@ var sNa = new C(
   652985101
 );
 var bNa = new Bc("cljs.core", "sequential?", "cljs.core/sequential?", 1777854658, null);
-var wLa = new C("room-settings.perms", "join-rule-label", "room-settings.perms/join-rule-label", -1396935719);
+var GLa = new C("room-settings.perms", "join-rule-label", "room-settings.perms/join-rule-label", -1396935719);
 var Dja = new C("dom", "focus-element!", "dom/focus-element!", -65565749);
 var Jna = new C(null, "any-custom-state-event", "any-custom-state-event", 184138140);
 var SR = new C("room-option", "command", "room-option/command", 19872005);
@@ -56726,17 +56694,17 @@ var uNa = new C(
   "high+",
   1276710996
 );
-var uOa = new C(null, "plus-circle", "plus-circle", 383515542);
+var DOa = new C(null, "plus-circle", "plus-circle", 383515542);
 var nt = new C(null, "label-key", "label-key", 1868394642);
 var vu = new C(null, "min-ts", "min-ts", -611676303);
-var zOa = new C(null, "backdrop-props", "backdrop-props", 1695558947);
+var FOa = new C(null, "backdrop-props", "backdrop-props", 1695558947);
 var TEa = new C(null, "sort-name", "sort-name", 1156393255);
-var yLa = new C("room-settings.matrix", "history-label", "room-settings.matrix/history-label", -809718887);
+var ILa = new C("room-settings.matrix", "history-label", "room-settings.matrix/history-label", -809718887);
 var sra = new C(null, "device-id-already-in-use", "device-id-already-in-use", 1557626414);
 var Qq = new C(null, "param", "param", 2013631823);
 var UR = new C("login-register", "prompt", "login-register/prompt", -1237444006);
 var VR = new C("paradise.engine.spec", "auth-challenge", "paradise.engine.spec/auth-challenge", -2006101171);
-var AOa = new C("room-settings.matrix", "preset-admin", "room-settings.matrix/preset-admin", 1871063566);
+var IOa = new C("room-settings.matrix", "preset-admin", "room-settings.matrix/preset-admin", 1871063566);
 var eJa = new C(null, "has-workers?", "has-workers?", 147574985);
 var Rwa = new C(null, "live-location", "live-location", -474254251);
 var WR = new Bc("cljs.spec.alpha", "or", "cljs.spec.alpha/or", -831679639, null);
@@ -56748,12 +56716,12 @@ var Xv = new C(
   664205658
 );
 var YR = new C("emote-caps", "requires-server?", "emote-caps/requires-server?", -518743051);
-var COa = new C(null, "jr-restricted-desc", "jr-restricted-desc", -955481715);
-var NKa = new C(null, "presets", "presets", -345857391);
+var OOa = new C(null, "jr-restricted-desc", "jr-restricted-desc", -955481715);
+var TKa = new C(null, "presets", "presets", -345857391);
 var Kaa = new C(null, "descendants", "descendants", 1824886031);
-var DOa = new C(null, "last_seen_ts", "last_seen_ts", 746147622);
+var POa = new C(null, "last_seen_ts", "last_seen_ts", 746147622);
 var BNa = new C(null, "sender_avatar_url", "sender_avatar_url", -604692872);
-var FOa = new C(null, "placeholder-rooms", "placeholder-rooms", 2132510460);
+var UOa = new C(null, "placeholder-rooms", "placeholder-rooms", 2132510460);
 var DNa = new C(
   "hex",
   "secure",
@@ -56764,8 +56732,8 @@ var ZR = new C("profile", "theme-colors", "profile/theme-colors", 287005370);
 var ona = new C(null, "beacon-info", "beacon-info", -1908209790);
 var WCa = new Bc("cljs.spec.alpha", "alt", "cljs.spec.alpha/alt", -2130750332, null);
 var jJa = new C(null, "ios-runtime?", "ios-runtime?", -63478332);
-var zJa = new C(null, "content_uri", "content_uri", -1118514366);
-var JEa = new C(null, "bottom-gap", "bottom-gap", -74171929);
+var EJa = new C(null, "content_uri", "content_uri", -1118514366);
+var MEa = new C(null, "bottom-gap", "bottom-gap", -74171929);
 var $R = new C("room", "pinnedEventIds", "room/pinnedEventIds", -2145848379);
 var ENa = new C(
   "paradise.shared.utils.helpers",
@@ -56778,7 +56746,7 @@ var nw = new C(null, "location", "location", 1815599388);
 var lNa = new C(null, "fuzzy-match-room-name", "fuzzy-match-room-name", -1160961366);
 var nA = new C(null, "flow-id", "flow-id", 877639368);
 var aS = new C("room", "is-forum?", "room/is-forum?", 1104686438);
-var AHa = new C("room-settings.tabs", "roles", "room-settings.tabs/roles", -413372095);
+var LHa = new C("room-settings.tabs", "roles", "room-settings.tabs/roles", -413372095);
 var bS = new C("login-field", "label", "login-field/label", -1684000826);
 var cS = new C(
   "timeline",
@@ -56798,13 +56766,13 @@ var eS = new C(
   "member/power-level",
   -1784046155
 );
-var IOa = new C(null, "placeholder-key", "placeholder-key", 968681483);
+var WOa = new C(null, "placeholder-key", "placeholder-key", 968681483);
 var fS = new C("emote-caps", "supports-packs?", "emote-caps/supports-packs?", -36622889);
 var GH = new C(null, "handlers", "handlers", 79528781);
-var OOa = new C(null, "kick-desc", "kick-desc", -25302712);
+var $Oa = new C(null, "kick-desc", "kick-desc", -25302712);
 var qNa = new C("paradise.engine.spec", "args-search-room", "paradise.engine.spec/args-search-room", 702323046);
 var eqa = new C(null, "duplicate-annotation", "duplicate-annotation", -1779884116);
-var POa = new C(null, "client-secret", "client-secret", 477227642);
+var gPa = new C(null, "client-secret", "client-secret", 477227642);
 var gS = new Bc(
   "cljs.spec.alpha",
   "and",
@@ -56813,13 +56781,13 @@ var gS = new Bc(
   null
 );
 var Ina = new C(null, "any-custom-message-like-event", "any-custom-message-like-event", 1228301083);
-var UOa = new C(null, "room-title", "room-title", -622454285);
+var hPa = new C(null, "room-title", "room-title", -622454285);
 var Hya = new C(null, "error-message", "error-message", 1756021561);
 var RN = new C(null, "event_id", "event_id", -767275570);
 var pJa = new C(null, "native-platform?", "native-platform?", -905263615);
 var hS = new C("timeline", "sender-avatar", "timeline/sender-avatar", 1772658903);
 var $ma = new C(null, "verification-violation", "verification-violation", 1730336544);
-var PEa = new C(null, "closed-drawers", "closed-drawers", -1459203731);
+var YEa = new C(null, "closed-drawers", "closed-drawers", -1459203731);
 var bfa = new C(null, "pred-kind", "pred-kind", 138885083);
 var pz = new C(null, "height", "height", 1025178622);
 var Ooa = new C(null, "num-unread-notifications", "num-unread-notifications", 1077963407);
@@ -56833,7 +56801,7 @@ var wNa = new C(null, "commit", "commit", 113374389);
 var Zia = new C(null, "data-mx-emoticon", "data-mx-emoticon", -1811660632);
 var jS = new C("paradise.engine.spec", "profile-schema", "paradise.engine.spec/profile-schema", -2039926045);
 var yNa = new C(null, "login-action", "login-action", -685503323);
-var HIa = new C(null, "idx", "idx", 1053688473);
+var KIa = new C(null, "idx", "idx", 1053688473);
 var kS = new C("engine-def", "strict?", "engine-def/strict?", 672206371);
 var JA = new C(
   null,
@@ -56841,14 +56809,14 @@ var JA = new C(
   "image-info",
   -122073623
 );
-var wGa = new C(null, "everyone", "everyone", 1603590450);
+var zGa = new C(null, "everyone", "everyone", 1603590450);
 var gp = new C(null, "chars", "chars", -1094630317);
 var sea = new C(null, "reader-error", "reader-error", 1610253121);
 var PN = new C(null, "content-tag", "content-tag", -862598650);
 var lS = new Bc(null, "config-edn", "config-edn", 1727300635, null);
 var zNa = new C(null, "fetch-bans", "fetch-bans", -272997322);
 var mS = new C("paradise.engine.spec", "login-field", "paradise.engine.spec/login-field", 891669102);
-var WOa = new C(null, "app-name", "app-name", -268811251);
+var iPa = new C(null, "app-name", "app-name", -268811251);
 var nS = new C(
   null,
   "supports-e2ee?",
@@ -56857,31 +56825,31 @@ var nS = new C(
 );
 var cIa = new C(null, "unsupported", "unsupported", -1045607016);
 var ria = new C(null, "format-nsecs-fn", "format-nsecs-fn", -1487810716);
-var rGa = new C(null, "skipped", "skipped", -1144887090);
+var vGa = new C(null, "skipped", "skipped", -1144887090);
 var CL = new C(null, "participant-id", "participant-id", -694440875);
 var Gv = new C(null, "max-pages-per-room", "max-pages-per-room", 839425542);
-var $Oa = new C("navigation.actions", "join-space", "navigation.actions/join-space", 560568562);
+var jPa = new C("navigation.actions", "join-space", "navigation.actions/join-space", 560568562);
 var GNa = new C(null, "scan-qr-code", "scan-qr-code", -1830838245);
 var Zya = new C(null, "input", "input", 556931961);
-var JGa = new C(
+var MGa = new C(
   null,
   "initial_state",
   "initial_state",
   1473498580
 );
 var HNa = new C("paradise.engine.spec", "args-set-presence-map", "paradise.engine.spec/args-set-presence-map", -845850719);
-var gPa = new C(null, "configure-thresholds", "configure-thresholds", 758107512);
-var KK = new C(null, "active-space-id", "active-space-id", 1786201962);
-var hPa = new C("room-settings.matrix", "room-notify-desc", "room-settings.matrix/room-notify-desc", -72230805);
+var kPa = new C(null, "configure-thresholds", "configure-thresholds", 758107512);
+var BK = new C(null, "active-space-id", "active-space-id", 1786201962);
+var lPa = new C("room-settings.matrix", "room-notify-desc", "room-settings.matrix/room-notify-desc", -72230805);
 var pu = new C(null, "rooms-total", "rooms-total", -47208113);
 var mv = new C(null, "final-new-ts", "final-new-ts", 407583687);
-var iPa = new C("room-settings.matrix", "kick-members", "room-settings.matrix/kick-members", 1835305285);
-var jPa = new C("settings.profile", "display-name-label", "settings.profile/display-name-label", -1956189695);
+var rPa = new C("room-settings.matrix", "kick-members", "room-settings.matrix/kick-members", 1835305285);
+var wPa = new C("settings.profile", "display-name-label", "settings.profile/display-name-label", -1956189695);
 var qBa = new C(null, "state-with-type", "state-with-type", 588589381);
 var oS = new C("profile-schema", "display-name-key", "profile-schema/display-name-key", 1289273539);
-var kPa = new C(null, "default_payload", "default_payload", -659852869);
+var zPa = new C(null, "default_payload", "default_payload", -659852869);
 var rK = new C(null, "confirm", "confirm", -2004000608);
-var lPa = new C(
+var BPa = new C(
   null,
   "topic-label",
   "topic-label",
@@ -56890,8 +56858,8 @@ var lPa = new C(
 var $G = new C(null, "splice", "splice", 449588165);
 var YE = new C(null, "length", "length", 588987862);
 var pS = new C("auth-challenge-input", "max-length", "auth-challenge-input/max-length", 893847878);
-var rPa = new C(null, "is_direct", "is_direct", 530291071);
-var wPa = new C(null, "thresholds-heading", "thresholds-heading", -2131522411);
+var CPa = new C(null, "is_direct", "is_direct", 530291071);
+var DPa = new C(null, "thresholds-heading", "thresholds-heading", -2131522411);
 var eOa = new C(null, "dm-room-id", "dm-room-id", 178344922);
 var kqa = new C(null, "incompatible-room-version", "incompatible-room-version", 1108640893);
 var SNa = new C(
@@ -56904,24 +56872,24 @@ var al = new C(null, "keywordize?", "keywordize?", -234306912);
 var qS = new C("notif", "is-space?", "notif/is-space?", 1260547321);
 var Yja = new C("dom", "set-root-attr!", "dom/set-root-attr!", 2029421504);
 var Ana = new C(null, "cannot-be-sent", "cannot-be-sent", -774905628);
-var uKa = new C("room-settings.matrix", "hv-shared", "room-settings.matrix/hv-shared", 471853057);
+var zKa = new C("room-settings.matrix", "hv-shared", "room-settings.matrix/hv-shared", 471853057);
 var rS = new C("timeline", "internal-id", "timeline/internal-id", 1912558271);
 var Ff = new C(null, "emit-timer", "emit-timer", 1537848370);
-var zPa = new C(
+var FPa = new C(
   null,
   "creatorUserId",
   "creatorUserId",
   1006535078
 );
-var BPa = new C(null, "100", "100", 943295053);
-var CPa = new C(null, "moderate-member", "moderate-member", -1427537493);
-var DPa = new C("room-settings.matrix", "manage-roles", "room-settings.matrix/manage-roles", 972642002);
-var FPa = new C(null, "join_rule", "join_rule", -2133895137);
+var IPa = new C(null, "100", "100", 943295053);
+var JPa = new C(null, "moderate-member", "moderate-member", -1427537493);
+var LPa = new C("room-settings.matrix", "manage-roles", "room-settings.matrix/manage-roles", 972642002);
+var NPa = new C(null, "join_rule", "join_rule", -2133895137);
 var QQ = new Bc(null, "fn*", "fn*", -752876845, null);
 var sS = new C("session", "server-url", "session/server-url", -74014844);
 var tS = new Bc(null, "user-id", "user-id", 1433709236, null);
 var YNa = new C(null, "send-friend-request", "send-friend-request", 1483479265);
-var IPa = new C(
+var OPa = new C(
   "room-settings.matrix",
   "preset-coadmin",
   "room-settings.matrix/preset-coadmin",
@@ -56961,7 +56929,7 @@ var Fl = new C(null, "message", "message", -406056002);
 var wS = new C("search-doc", "room-id", "search-doc/room-id", 360282460);
 var jfa = new Bc(null, "kind", "kind", 923265724, null);
 var $z = new C(null, "membership", "membership", 254556333);
-var JPa = new C(
+var PPa = new C(
   "navigation.room-list.social",
   "unblock",
   "navigation.room-list.social/unblock",
@@ -56970,8 +56938,8 @@ var JPa = new C(
 var rOa = new C("paradise.shared.utils.helpers", "set-time-format!", "paradise.shared.utils.helpers/set-time-format!", -1117276190);
 var dOa = new C("paradise.engine.spec", "manifest", "paradise.engine.spec/manifest", 1085295068);
 var xS = new C("paradise.engine.spec", "ret-profile", "paradise.engine.spec/ret-profile", -1932496791);
-var rIa = new C("creation.room", "topic-label", "creation.room/topic-label", -512047753);
-var LPa = new C(null, "events_only", "events_only", -2006408345);
+var uIa = new C("creation.room", "topic-label", "creation.room/topic-label", -512047753);
+var QPa = new C(null, "events_only", "events_only", -2006408345);
 var jla = new C(
   null,
   "format-fn",
@@ -56979,19 +56947,19 @@ var jla = new C(
   -45647347
 );
 var Cy = new C(null, "preset", "preset", 777387345);
-var dKa = new C(null, "transfer", "transfer", 327423400);
+var hKa = new C(null, "transfer", "transfer", 327423400);
 var Uwa = new C(null, "rule-not-found", "rule-not-found", -1547542918);
 var yS = new C("paradise.shared.utils.helpers", "format-call-participants", "paradise.shared.utils.helpers/format-call-participants", 822701813);
 var aBa = new C(null, "declined-by", "declined-by", -1104436204);
-var fNa = new C(null, "nick?", "nick?", -1618597660);
-var gIa = new C("room-settings", "members-desc", "room-settings/members-desc", -1510088513);
+var pNa = new C(null, "nick?", "nick?", -1618597660);
+var jIa = new C("room-settings", "members-desc", "room-settings/members-desc", -1510088513);
 var vOa = new C(null, "room_name", "room_name", 1939811039);
-var NPa = new C(null, "visibility-label", "visibility-label", -1852380325);
-var TFa = new C(null, "old-recovery-key", "old-recovery-key", -831279708);
+var RPa = new C(null, "visibility-label", "visibility-label", -1852380325);
+var $Fa = new C(null, "old-recovery-key", "old-recovery-key", -831279708);
 var Xx = new C(null, "invite", "invite", 126355381);
 var zwa = new C(null, "invitation-revoked", "invitation-revoked", 1085403059);
 var y0 = new C("directory", "avatar", "directory/avatar", -699423942);
-var MIa = new C(null, "display-mime", "display-mime", -1838656095);
+var PIa = new C(null, "display-mime", "display-mime", -1838656095);
 var z0 = new C("room", "unreadMentionsCount", "room/unreadMentionsCount", -312824967);
 var lQ = new C(
   null,
@@ -57001,7 +56969,7 @@ var lQ = new C(
 );
 var ira = new C(null, "qr-code", "qr-code", -389575859);
 var LI = new C(null, "is-local?", "is-local?", 547656463);
-var OPa = new C("room-settings.matrix", "room-meta", "room-settings.matrix/room-meta", -284849174);
+var VPa = new C("room-settings.matrix", "room-meta", "room-settings.matrix/room-meta", -284849174);
 var A0 = new C("timeline", "room-id", "timeline/room-id", 1675354666);
 var yOa = new C(null, "clan-tag", "clan-tag", -297398478);
 var epa = new C(null, "focus", "focus", 234677911);
@@ -57013,26 +56981,26 @@ var RBa = new C(
   "consent",
   553073070
 );
-var PPa = new C("matrix-settings", "delete-device", "matrix-settings/delete-device", 1289986601);
-var QPa = new C(null, "is-native", "is-native", -1797717934);
+var YPa = new C("matrix-settings", "delete-device", "matrix-settings/delete-device", 1289986601);
+var dQa = new C(null, "is-native", "is-native", -1797717934);
 var xha = new C(null, "errors", "errors", -908790718);
 var C0 = new C("paradise.engine.spec", "timestamp-ms", "paradise.engine.spec/timestamp-ms", -1883942233);
-var dGa = new C(null, "generation", "generation", -2132542044);
-var RPa = new C("matrix-settings", "put-account-data", "matrix-settings/put-account-data", -2057596818);
+var gGa = new C(null, "generation", "generation", -2132542044);
+var gQa = new C("matrix-settings", "put-account-data", "matrix-settings/put-account-data", -2057596818);
 var TA = new C(
   null,
   "transaction-id",
   "transaction-id",
   780730677
 );
-var yIa = new C(null, "total-votes", "total-votes", -957110252);
+var BIa = new C(null, "total-votes", "total-votes", -957110252);
 var xDa = new C(null, "when-any", "when-any", 108322980);
-var iKa = new C(null, "default?", "default?", -1410951180);
+var mKa = new C(null, "default?", "default?", -1410951180);
 var nv = new C(null, "final-new-id", "final-new-id", 384550302);
 var Vv = new C(null, "font", "font", -1506159249);
-var $Ia = new C(null, "root-avatar", "root-avatar", -1326406134);
-var VPa = new C("settings.profile", "pronouns-placeholder", "settings.profile/pronouns-placeholder", 465569964);
-var YPa = new C(
+var dJa = new C(null, "root-avatar", "root-avatar", -1326406134);
+var kQa = new C("settings.profile", "pronouns-placeholder", "settings.profile/pronouns-placeholder", 465569964);
+var nQa = new C(
   "navigation.room-list.filters",
   "unread",
   "navigation.room-list.filters/unread",
@@ -57043,7 +57011,7 @@ var Pfa = new C(null, "whitelist", "whitelist", -979294437);
 var EOa = new C(null, "fatal", "fatal", 1874419888);
 var nOa = new C(null, "profile-schema-edn", "profile-schema-edn", -20840203);
 var D0 = new C("paradise.shared.utils.helpers", "format-duration-seconds", "paradise.shared.utils.helpers/format-duration-seconds", 949079438);
-var PKa = new C(null, "rank", "rank", -1706728502);
+var VKa = new C(null, "rank", "rank", -1706728502);
 var Mqa = new C(null, "unsupported-room-version", "unsupported-room-version", -899320820);
 var E0 = new Bc(
   "cljs.core",
@@ -57053,10 +57021,10 @@ var E0 = new Bc(
   null
 );
 var GOa = new C("paradise.shared.utils.helpers", "format-readers", "paradise.shared.utils.helpers/format-readers", 197323451);
-var vKa = new C("room-settings.matrix", "hv-shared-desc", "room-settings.matrix/hv-shared-desc", -885666296);
+var AKa = new C("room-settings.matrix", "hv-shared-desc", "room-settings.matrix/hv-shared-desc", -885666296);
 var DBa = new C(null, "transmission-progress", "transmission-progress", 2090138646);
-var aIa = new C("room-settings", "emotes-desc", "room-settings/emotes-desc", 860725441);
-var VGa = new C("room-settings", "overview-room-desc", "room-settings/overview-room-desc", 311859344);
+var gIa = new C("room-settings", "emotes-desc", "room-settings/emotes-desc", 860725441);
+var gHa = new C("room-settings", "overview-room-desc", "room-settings/overview-room-desc", 311859344);
 var oOa = new C(
   "paradise.engine.spec",
   "args-space-child",
@@ -57065,11 +57033,11 @@ var oOa = new C(
 );
 var QP = new C(null, "custom-fields", "custom-fields", -441202779);
 var CCa = new C(null, "gen-max", "gen-max", -793680445);
-var wJa = new C(null, "origin_server_ts", "origin_server_ts", 1925264156);
-var dQa = new C(null, "device_display_name", "device_display_name", -713063001);
-var oIa = new C("room-settings", "space-title", "room-settings/space-title", -113415738);
+var AJa = new C(null, "origin_server_ts", "origin_server_ts", 1925264156);
+var oQa = new C(null, "device_display_name", "device_display_name", -713063001);
+var rIa = new C("room-settings", "space-title", "room-settings/space-title", -113415738);
 var twa = new C(null, "kicked-and-banned", "kicked-and-banned", -1135501506);
-var PGa = new C(
+var UGa = new C(
   "creation.space",
   "name-label",
   "creation.space/name-label",
@@ -57079,9 +57047,9 @@ var Sx = new C(null, "event-type", "event-type", 319722813);
 var $l = new C("uniffi", "error", "uniffi/error", 1937686893);
 var Mfa = new Bc(null, "<spec>", "<spec>", 1165019597, null);
 var F0 = new C("room", "can-send-messages?", "room/can-send-messages?", 421097355);
-var qIa = new C("creation.space", "topic-label", "creation.space/topic-label", 992311238);
-var OGa = new C("invites", "room", "invites/room", -1284575020);
-var UEa = new C("rooms", "security", "rooms/security", 106521743);
+var tIa = new C("creation.space", "topic-label", "creation.space/topic-label", 992311238);
+var TGa = new C("invites", "room", "invites/room", -1284575020);
+var ZEa = new C("rooms", "security", "rooms/security", 106521743);
 var tya = new C(null, "overflow", "overflow", 2058931880);
 var hBa = new C(
   null,
@@ -57096,11 +57064,11 @@ var Qx = new C(null, "notifications", "notifications", 1685638001);
 var ME = new C(null, "pop-front", "pop-front", -147746120);
 var Fxa = new C(null, "invalid-ipv4-address", "invalid-ipv4-address", -1185591188);
 var Tia = new C(null, "background-color", "background-color", 570434026);
-var gQa = new C(null, "devices", "devices", 1929380599);
+var pQa = new C(null, "devices", "devices", 1929380599);
 var sOa = new Bc("s", "nilable", "s/nilable", -812128520, null);
-var GDa = new C(null, "own-status", "own-status", 331285217);
+var QDa = new C(null, "own-status", "own-status", 331285217);
 var vQ = new C(null, "bio", "bio", -331851886);
-var kQa = new C("navigation.room-list.filters", "people", "navigation.room-list.filters/people", -814909697);
+var sQa = new C("navigation.room-list.filters", "people", "navigation.room-list.filters/people", -814909697);
 var wOa = new C("paradise.engine.spec", "ret-join-room", "paradise.engine.spec/ret-join-room", 768880997);
 var Ay = new C(null, "is-encrypted", "is-encrypted", 2077697550);
 var SCa = new Bc(
@@ -57114,10 +57082,10 @@ var GQ = new C("paradise.shared.client.session-store", "slim-profile", "paradise
 var HQ = new C(null, "sid", "sid", 1815016414);
 var Io = new C(null, "form", "form", -1624062471);
 var Tx = new C(null, "group", "group", 582596132);
-var KEa = new C(null, "abi-version", "abi-version", -794254299);
+var OEa = new C(null, "abi-version", "abi-version", -794254299);
 var sha = new C(null, "stats-fn", "stats-fn", 745608177);
 var $la = new C(null, "posthog-user-id", "posthog-user-id", -1880702637);
-var MKa = new C(null, "locked-ranks", "locked-ranks", 1191127532);
+var QKa = new C(null, "locked-ranks", "locked-ranks", 1191127532);
 var J0 = new C(
   "notif",
   "note",
@@ -57129,30 +57097,30 @@ var bFa = new C(null, "notif-count", "notif-count", 990504966);
 var lqa = new C(null, "invalid-param", "invalid-param", 1202732345);
 var K0 = new Bc("cljs.core", "any?", "cljs.core/any?", -2068111842, null);
 var xOa = new C(null, "submit-login-challenge", "submit-login-challenge", -830742546);
-var nQa = new C(null, "edit-group", "edit-group", 1225048679);
+var tQa = new C(null, "edit-group", "edit-group", 1225048679);
 var hAa = new C(null, "server-notice", "server-notice", -2088801016);
-var LIa = new C(null, "display-map", "display-map", 1730648041);
+var OIa = new C(null, "display-map", "display-map", 1730648041);
 var wu = new C(null, "min-id", "min-id", 403099764);
-var oQa = new C(null, "armored", "armored", -1517461599);
+var vQa = new C(null, "armored", "armored", -1517461599);
 var KQ = new C(null, "password", "password", 417022471);
 var L0 = new C("paradise.engine.spec", "directory-item", "paradise.engine.spec/directory-item", 980924622);
 var pO = new C(null, "!items", "!items", 1965469221);
 var Lpa = new C(null, "creating-backup", "creating-backup", 807456018);
 var M0 = new C("dm-pop", "recipient-avatars", "dm-pop/recipient-avatars", 1126543698);
-var BK = new C(null, "active-room-id", "active-room-id", -1478494323);
-var KIa = new C(
+var AK = new C(null, "active-room-id", "active-room-id", -1478494323);
+var NIa = new C(
   null,
   "display-uri",
   "display-uri",
   -1376540626
 );
 var N0 = new C(null, "config", "config", 994861415);
-var QDa = new C(null, "current-user", "current-user", -868792091);
+var JEa = new C(null, "current-user", "current-user", -868792091);
 var BOa = new C("stream", "relationships", "stream/relationships", 600108059);
 var Ipa = new C(null, "monthly", "monthly", 1596693261);
 var O0 = new C("directory", "joined?", "directory/joined?", 1190464922);
 var Aqa = new C(null, "threepid-in-use", "threepid-in-use", -1500904943);
-var pQa = new C("room-settings.matrix", "manage-emotes-desc", "room-settings.matrix/manage-emotes-desc", -1434856354);
+var xQa = new C("room-settings.matrix", "manage-emotes-desc", "room-settings.matrix/manage-emotes-desc", -1434856354);
 var vw = new C(
   null,
   "source",
@@ -57161,8 +57129,8 @@ var vw = new C(
 );
 var P0 = new C(null, "end-inst", "end-inst", 496357156);
 var wz = new C(null, "thread-root", "thread-root", -403432633);
-var sQa = new C(null, "logout-devices?", "logout-devices?", -1338001410);
-var tQa = new C(null, "has-remote?", "has-remote?", -727150233);
+var yQa = new C(null, "logout-devices?", "logout-devices?", -1338001410);
+var CQa = new C(null, "has-remote?", "has-remote?", -727150233);
 var Nn = new C(null, "doc-key", "doc-key", 1392092592);
 var gqa = new C(null, "exclusive", "exclusive", -1507998718);
 var Q0 = new C("paradise.engine.spec", "notification-mode", "paradise.engine.spec/notification-mode", -77707734);
@@ -57174,7 +57142,7 @@ var Loa = new C(
   -1270215395
 );
 var to = new C(null, "keyword", "keyword", 811389747);
-var vQa = new C("container", "set-side-panel", "container/set-side-panel", 1057079242);
+var EQa = new C("container", "set-side-panel", "container/set-side-panel", 1057079242);
 var oDa = new C("paradise.engine.spec", "stream-event", "paradise.engine.spec/stream-event", -1851649060);
 var R0 = new C(null, "driver-script", "driver-script", -1584398457);
 var S0 = new Bc("paradise.engine.spec", "normalize-status", "paradise.engine.spec/normalize-status", 1242074642, null);
@@ -57192,7 +57160,7 @@ var T0 = new C(null, "presence-status-arg", "presence-status-arg", 756934461);
 var Hv = new C(null, "debug", "debug", -1608172596);
 var U0 = new C("paradise.engine.spec", "room-option", "paradise.engine.spec/room-option", -1110680062);
 var JE = new C(null, "clear", "clear", 1877104959);
-var kMa = new C(
+var tMa = new C(
   null,
   "remove-banner?",
   "remove-banner?",
@@ -57216,7 +57184,7 @@ var W0 = new C(
 var MOa = new C(null, "kick-member", "kick-member", 1377550414);
 var NOa = new C(null, "username-hint", "username-hint", -1598507810);
 var cba = new C(null, "protocol", "protocol", 652470118);
-var ZJa = new C(null, "fallback-direct?", "fallback-direct?", 1720978041);
+var cKa = new C(null, "fallback-direct?", "fallback-direct?", 1720978041);
 var Bpa = new C(null, "sdk", "sdk", 539139393);
 var QN = new C(null, "is-own?", "is-own?", 2101395239);
 var gma = new C(null, "unencrypted", "unencrypted", -353399577);
@@ -57230,10 +57198,10 @@ var X0 = new C(
 var cPa = new C(null, "_otel-context", "_otel-context", -1187753645);
 var Zx = new C(null, "ban", "ban", -352358297);
 var Y0 = new C("room", "hasRoomCall", "room/hasRoomCall", -1232316603);
-var pIa = new C("room-settings", "room-title", "room-settings/room-title", 1056823040);
+var sIa = new C("room-settings", "room-title", "room-settings/room-title", 1056823040);
 var Z0 = new Bc(null, "options", "options", 1740170016, null);
-var xQa = new C(null, "bar", "bar", -1386246584);
-var yQa = new C(null, "undisclosed?", "undisclosed?", -899136791);
+var GQa = new C(null, "bar", "bar", -1386246584);
+var HQa = new C(null, "undisclosed?", "undisclosed?", -899136791);
 var aR = new C(null, "avatar_url", "avatar_url", 1520721439);
 var fPa = new C(
   "nano",
@@ -57256,7 +57224,7 @@ var dm = new C(
   "handle",
   1538948854
 );
-var EFa = new C(null, "grant-id", "grant-id", -671196404);
+var HFa = new C(null, "grant-id", "grant-id", -671196404);
 var TOa = new C("paradise.engine.spec", "pagination-direction", "paradise.engine.spec/pagination-direction", 248913230);
 var a1 = new C("paradise.engine.spec", "plugin-ref", "paradise.engine.spec/plugin-ref", 682272103);
 var IA = new C(null, "code", "code", 1586293142);
@@ -57266,10 +57234,10 @@ var gx = new C(null, "policy-rule-user", "policy-rule-user", 972642895);
 var tra = new C(null, "invalid-check-code", "invalid-check-code", 2016805707);
 var TDa = new C(null, "unread-count", "unread-count", 1531862965);
 var VCa = new Bc("cljs.spec.alpha", "?", "cljs.spec.alpha/?", 1605136319, null);
-var CQa = new C(null, "id_server_unbind_result", "id_server_unbind_result", -309187869);
+var IQa = new C(null, "id_server_unbind_result", "id_server_unbind_result", -309187869);
 var KCa = new Bc("cljs.spec.alpha", "&", "cljs.spec.alpha/&", 1635809823, null);
 var VOa = new C(null, "search-crawler-set-enabled", "search-crawler-set-enabled", -310409808);
-var EQa = new C(
+var KQa = new C(
   "settings.profile",
   "pronouns-label",
   "settings.profile/pronouns-label",
@@ -57289,13 +57257,13 @@ var hI = new C(
   "get-capabilities",
   -591526e3
 );
-var qKa = new C("room-settings.matrix", "jr-knock", "room-settings.matrix/jr-knock", 125923763);
+var uKa = new C("room-settings.matrix", "jr-knock", "room-settings.matrix/jr-knock", 125923763);
 var Mt = new C(null, "engine-id", "engine-id", 1084988776);
 var XOa = new C(null, "prepare-push-verification", "prepare-push-verification", 1781809061);
 var iI = new C(null, "list-handlers", "list-handlers", 1130999815);
 var LK = new C(null, "isDirect", "isDirect", -5543478);
-var gJa = new C(null, "!waiters", "!waiters", 273735581);
-var GQa = new C(null, "apply!", "apply!", -499657945);
+var lJa = new C(null, "!waiters", "!waiters", 273735581);
+var LQa = new C(null, "apply!", "apply!", -499657945);
 var jDa = new C(
   "paradise.engine.spec",
   "engine-definition",
@@ -57321,23 +57289,23 @@ var am = new C(null, "secs", "secs", 1532330091);
 var bPa = new C(null, "save-emote-pack-meta", "save-emote-pack-meta", 684479711);
 var EJ = new C(null, "action-id", "action-id", -1727958578);
 var dPa = new C(null, "get-available-accounts", "get-available-accounts", 2140578632);
-var IJa = new C(null, "size-int", "size-int", 1900950603);
+var NJa = new C(null, "size-int", "size-int", 1900950603);
 var ePa = new C(null, "fetch-emotes", "fetch-emotes", 640975146);
 var Fpa = new C(null, "matrix-api", "matrix-api", -1124547497);
-var HQa = new C(null, "room-list", "room-list", 1324648293);
+var OQa = new C(null, "room-list", "room-list", 1324648293);
 var IQ = new C(null, "class-name", "class-name", 945142584);
 var OG = new C(null, "min-count", "min-count", 1594709013);
 var vPa = new C(null, "thead", "thead", -291875296);
 var Kya = new C(null, "invalid-attachment-mime-type", "invalid-attachment-mime-type", -1912613062);
 var Ny = new C(null, "is-own", "is-own", 437882470);
-var GHa = new C("room-settings", "roles-desc", "room-settings/roles-desc", -1095773340);
+var NHa = new C("room-settings", "roles-desc", "room-settings/roles-desc", -1095773340);
 var g1 = new C(
   "room",
   "recipientAvatars",
   "room/recipientAvatars",
   364647779
 );
-var IQa = new C(null, "backup-version", "backup-version", 744054158);
+var PQa = new C(null, "backup-version", "backup-version", 744054158);
 var pQ = new C(null, "displayname", "displayname", -873819457);
 var h1 = new C("room", "isSpace", "room/isSpace", -579326832);
 var BP = new C(null, "retries", "retries", 1888092808);
@@ -57345,26 +57313,26 @@ var Bv = new C(null, "retry-after-ms", "retry-after-ms", -1509830297);
 var nAa = new C(null, "num-context-events", "num-context-events", -419591206);
 var xPa = new Bc("taoensso.encore", "substr", "taoensso.encore/substr", 852382831, null);
 var i1 = new C(null, "notification-script", "notification-script", 670616190);
-var VLa = new C(null, "can-act-on-equal-rank?", "can-act-on-equal-rank?", 707216669);
+var jMa = new C(null, "can-act-on-equal-rank?", "can-act-on-equal-rank?", 707216669);
 var uma = new C(null, "start-call-dm", "start-call-dm", -1999082536);
 var j1 = new C("paradise.engine.spec", "room-summary", "paradise.engine.spec/room-summary", 1631142174);
-var BIa = new C(null, "m.relates_to", "m.relates_to", -1569672125);
+var FIa = new C(null, "m.relates_to", "m.relates_to", -1569672125);
 var EA = new C(null, "reply", "reply", 1144328671);
-var KQa = new C(null, "role-id", "role-id", 1939795e3);
-var LQa = new C(null, "room-meta-desc", "room-meta-desc", -1841027233);
+var QQa = new C(null, "role-id", "role-id", 1939795e3);
+var RQa = new C(null, "room-meta-desc", "room-meta-desc", -1841027233);
 var mK = new C(null, "placeholder", "placeholder", -104873083);
-var OQa = new C(
+var SQa = new C(
   null,
   "duplicate-room",
   "duplicate-room",
   -540344057
 );
 var k1 = new C("login-field", "id", "login-field/id", -1334155106);
-var PQa = new C(null, "space-title", "space-title", 2106912499);
+var UQa = new C(null, "space-title", "space-title", 2106912499);
 var ww = new C(null, "unstable-poll-end", "unstable-poll-end", 880186190);
 var l1 = new C("paradise.engine.spec", "media-preview-policy", "paradise.engine.spec/media-preview-policy", -208519482);
 var mPa = new C(null, "get-creation-options", "get-creation-options", -860375621);
-var PIa = new C(null, "cell-style", "cell-style", 1087536089);
+var SIa = new C(null, "cell-style", "cell-style", 1087536089);
 var tqa = new C(
   null,
   "resource-limit-exceeded",
@@ -57384,12 +57352,12 @@ var dI = new C(
   "session-key",
   -1950745226
 );
-var xGa = new C(null, "listener", "listener", 882147248);
-var NJa = new C(null, "rel_type", "rel_type", -1253982827);
+var AGa = new C(null, "listener", "listener", 882147248);
+var RJa = new C(null, "rel_type", "rel_type", -1253982827);
 var vL = new C(null, "parent-id", "parent-id", -1400729131);
-var $Ea = new C(null, "callback-prefix", "callback-prefix", -2093268568);
+var kFa = new C(null, "callback-prefix", "callback-prefix", -2093268568);
 var o1 = new C("room", "has-unread?", "room/has-unread?", 764758605);
-var HHa = new C(null, "roles-count", "roles-count", 1599024250);
+var PHa = new C(null, "roles-count", "roles-count", 1599024250);
 var sv = new C(null, "oldest-event-id", "oldest-event-id", 2093270710);
 var iza = new C(null, "actual", "actual", 107306363);
 var aw = new C(null, "call-negotiate", "call-negotiate", -921007578);
@@ -57399,9 +57367,9 @@ var oba = new C("paradise.engine.runtime", "shared-sync", "paradise.engine.runti
 var Oxa = new C(null, "invalid-domain-character", "invalid-domain-character", -1374872538);
 var ay = new C(null, "profile-change", "profile-change", -651709160);
 var qPa = new C(null, "cancel-upload", "cancel-upload", 1864063045);
-var QQa = new C("navigation.room-list.filters", "blocked", "navigation.room-list.filters/blocked", -2140275620);
+var $Qa = new C("navigation.room-list.filters", "blocked", "navigation.room-list.filters/blocked", -2140275620);
 var p1 = new C("paradise.shared.client.session-store", "generate-passphrase", "paradise.shared.client.session-store/generate-passphrase", 627776674);
-var YJa = new C(null, "retry-base-ms", "retry-base-ms", 1081762565);
+var bKa = new C(null, "retry-base-ms", "retry-base-ms", 1081762565);
 var Zma = new C(null, "sent-before-we-joined", "sent-before-we-joined", -1229271332);
 var cga = new C(null, "allow-spec", "allow-spec", 448749872);
 var sPa = new Bc(null, "p1__28829#", "p1__28829#", -2117355947, null);
@@ -57419,7 +57387,7 @@ var Qu = new C(null, "utd-attempts", "utd-attempts", 1072477926);
 var uPa = new C("call", "driver-signal", "call/driver-signal", -2040514264);
 var gea = new C(null, "unquoted", "unquoted", -1430365772);
 var dP = new C(null, "raw-html", "raw-html", -1046473878);
-var RQa = new C(null, "engine-kw", "engine-kw", -128497904);
+var cRa = new C(null, "engine-kw", "engine-kw", -128497904);
 var npa = new C(
   null,
   "send",
@@ -57433,18 +57401,18 @@ var lpa = new C(null, "extra-content-json", "extra-content-json", -1836665351);
 var yPa = new C(null, "set-room-filter", "set-room-filter", -1558191245);
 var fI = new C(null, "set-session-context", "set-session-context", 1568250969);
 var lx = new C(null, "room-encryption", "room-encryption", -1308266793);
-var SQa = new C(
+var fRa = new C(
   null,
   "copy",
   "copy",
   -1077617309
 );
 var APa = new Bc(null, "paradise.engine.spec", "paradise.engine.spec", -691202487, null);
-var UQa = new C(null, "handle-clear-media-session", "handle-clear-media-session", 1905475863);
-var tNa = new C(null, "remove-avatar?", "remove-avatar?", -28528393);
+var hRa = new C(null, "handle-clear-media-session", "handle-clear-media-session", 1905475863);
+var JNa = new C(null, "remove-avatar?", "remove-avatar?", -28528393);
 var pE = new C(null, "enabled", "enabled", 1195909756);
-var $Qa = new C(null, "endpoint", "endpoint", 447890044);
-var cRa = new C(null, "invite-users", "invite-users", 107417337);
+var nRa = new C(null, "endpoint", "endpoint", 447890044);
+var tRa = new C(null, "invite-users", "invite-users", 107417337);
 var EPa = new C(null, "noop", "noop", -673731258);
 var NQ = new C(
   "paradise.shared.client.session-store",
@@ -57452,21 +57420,21 @@ var NQ = new C(
   "paradise.shared.client.session-store/normalize-shell-cache-snapshot",
   1952054730
 );
-var fRa = new C(null, "since", "since", 315379842);
+var vRa = new C(null, "since", "since", 315379842);
+var ARa = new C(null, "og:image", "og:image", -2100950245);
 var Jk = new C("clank.platform.promise", "recur", "clank.platform.promise/recur", 1642379285);
 var Gga = new Bc(null, "rate-limiter-command", "rate-limiter-command", 1767414198, null);
 var em = new C(null, "key-path", "key-path", 878473308);
 var t1 = new C("notif-toggle", "id", "notif-toggle/id", -1089398365);
 var dL = new C(null, "eventId", "eventId", 378389360);
-var u1 = new C("poll", "answers", "poll/answers", -2066083243);
-var HPa = new Bc(
-  "cljs.core",
-  "pos-int?",
-  "cljs.core/pos-int?",
-  -2115888030,
-  null
+var u1 = new C(
+  "poll",
+  "answers",
+  "poll/answers",
+  -2066083243
 );
-var hRa = new C(null, "trash", "trash", -1136970594);
+var HPa = new Bc("cljs.core", "pos-int?", "cljs.core/pos-int?", -2115888030, null);
+var DRa = new C(null, "trash", "trash", -1136970594);
 var $da = new C(null, "key-range", "key-range", -1800143742);
 var v1 = new C("session", "media-paths", "session/media-paths", 464269013);
 var Eo = new C(null, "arg", "arg", -1747261837);
@@ -57475,73 +57443,74 @@ var kza = new C(null, "initial", "initial", 1854648214);
 var WD = new C(null, "gallery", "gallery", 1782868083);
 var w1 = new C("dm-pop", "highlight?", "dm-pop/highlight?", -1261692468);
 var Hp = new C(null, "type", "type", 1174270348);
-var x1 = new C(
-  "notif-toggle",
-  "desc-key",
-  "notif-toggle/desc-key",
-  -467293229
-);
-var nRa = new C("matrix-settings", "export-room-keys", "matrix-settings/export-room-keys", 1698765774);
+var x1 = new C("notif-toggle", "desc-key", "notif-toggle/desc-key", -467293229);
+var GRa = new C("matrix-settings", "export-room-keys", "matrix-settings/export-room-keys", 1698765774);
 var iy = new C(null, "html-text", "html-text", 2147046975);
 var y1 = new C("profile", "room-profile-schema-edn", "profile/room-profile-schema-edn", 1806144524);
 var bp = new C(null, "none", "none", 1333468478);
 var KPa = new Bc(null, "vector?", "vector?", -61367869, null);
 var Goa = new C(null, "room-version", "room-version", 566631316);
-var z1 = new Bc(null, "item", "item", 1889905329, null);
-var tRa = new C(
+var z1 = new Bc(
   null,
-  "jr-invite-desc",
-  "jr-invite-desc",
-  -759947498
+  "item",
+  "item",
+  1889905329,
+  null
 );
+var HRa = new C(null, "jr-invite-desc", "jr-invite-desc", -759947498);
 var cCa = new C("cljs.spec.alpha", "gfn", "cljs.spec.alpha/gfn", -593120375);
 var MPa = new C("notif-ev", "body", "notif-ev/body", 610157005);
-var vRa = new C(null, "placeholder-all", "placeholder-all", -2084810290);
+var JRa = new C(null, "placeholder-all", "placeholder-all", -2084810290);
 var DJa = new C(null, "position", "position", -2011731912);
 var yna = new C(null, "cause", "cause", 231901252);
 var zA = new C(null, "event-id", "event-id", 2130210178);
-var AK = new C(null, "active-filter-id", "active-filter-id", -1190515453);
-var KH = new C(null, "push", "push", 799791267);
-var A1 = new C(
-  "paradise.engine.spec",
-  "room-type",
-  "paradise.engine.spec/room-type",
-  1998714755
+var zK = new C(null, "active-filter-id", "active-filter-id", -1190515453);
+var KH = new C(
+  null,
+  "push",
+  "push",
+  799791267
 );
+var A1 = new C("paradise.engine.spec", "room-type", "paradise.engine.spec/room-type", 1998714755);
 var B1 = new C("login-field", "mode", "login-field/mode", 1531360785);
-var ARa = new C(null, "unlocked-heading", "unlocked-heading", -42048906);
-var DRa = new C("matrix-settings", "change-password", "matrix-settings/change-password", -1844591183);
+var LRa = new C(null, "unlocked-heading", "unlocked-heading", -42048906);
+var MRa = new C("matrix-settings", "change-password", "matrix-settings/change-password", -1844591183);
 var cm = new C(null, "len", "len", 1423657078);
 var C1 = new C("room", "can-send-reason", "room/can-send-reason", -852890731);
-var XGa = new C("room-settings.tabs", "notifications", "room-settings.tabs/notifications", -989351828);
+var kHa = new C(
+  "room-settings.tabs",
+  "notifications",
+  "room-settings.tabs/notifications",
+  -989351828
+);
 var zma = new C(null, "creator", "creator", -1069241724);
 var Dwa = new C(null, "left", "left", -399115937);
-var GRa = new C(null, "door-open", "door-open", 2143389771);
+var NRa = new C(null, "door-open", "door-open", 2143389771);
 var ky = new C(null, "size", "size", 1098693007);
 var D1 = new C("login-field", "default", "login-field/default", -1664734354);
 var eQa = new C("paradise.shared.utils.helpers", "resolve-item-label", "paradise.shared.utils.helpers/resolve-item-label", 36095162);
 var E1 = new C(null, "requires-server?", "requires-server?", 1025074655);
 var Pq = new C(null, "ctx", "ctx", -493610118);
-var HRa = new C(null, "power-level-label", "power-level-label", -451774936);
-var F1 = new C(
+var ORa = new C(
   null,
-  "deps-sym",
-  "deps-sym",
-  -1768077006
+  "power-level-label",
+  "power-level-label",
+  -451774936
 );
+var F1 = new C(null, "deps-sym", "deps-sym", -1768077006);
 var Sqa = new C(null, "user-suspended", "user-suspended", -1157571100);
 var uxa = new C(null, "previous-events", "previous-events", 937543177);
 var hQa = new Bc(null, "js", "js", -886355190, null);
 var YA = new C(null, "check-code-sender", "check-code-sender", 1233685496);
 var iga = new Bc("taoensso.encore", "rate-limiter", "taoensso.encore/rate-limiter", 1705152470, null);
-var NIa = new C(null, "crop-size", "crop-size", 1314990028);
-var hna = new C(null, "room-image-pack", "room-image-pack", 827270346);
-var cMa = new C(
+var QIa = new C(null, "crop-size", "crop-size", 1314990028);
+var hna = new C(
   null,
-  "pronouns-changed?",
-  "pronouns-changed?",
-  -1297836360
+  "room-image-pack",
+  "room-image-pack",
+  827270346
 );
+var rMa = new C(null, "pronouns-changed?", "pronouns-changed?", -1297836360);
 var G1 = new C("login-mode", "id", "login-mode/id", 944657613);
 var SPa = new Bc("clojure.string", "lower-case", "clojure.string/lower-case", 1816618551, null);
 var H1 = new C("search-idx", "indexed-events", "search-idx/indexed-events", -2011391394);
@@ -57549,266 +57518,267 @@ var Rx = new C(null, "idle", "idle", -2007156861);
 var gia = new C(null, "format-id-fn", "format-id-fn", 513589829);
 var RO = new C(null, "file-index", "file-index", 272529191);
 var DH = new C(null, "valid?", "valid?", -212412379);
-var Nra = new C(
-  null,
-  "o-auth-metadata-invalid",
-  "o-auth-metadata-invalid",
-  -962040344
-);
+var Nra = new C(null, "o-auth-metadata-invalid", "o-auth-metadata-invalid", -962040344);
 var Xya = new C(null, "invalid-replied-to-event-id", "invalid-replied-to-event-id", 1863951270);
 var TPa = new C(null, "send-receipt", "send-receipt", -1375322712);
 var UPa = new C("paradise.engine.spec", "permission-model", "paradise.engine.spec/permission-model", -1019973526);
 var lQa = new C(null, "sender_display_name", "sender_display_name", -237915211);
-var mQa = new C("paradise.shared.utils.helpers", "normalize-id", "paradise.shared.utils.helpers/normalize-id", -2038190321);
-var JRa = new C(
-  "matrix-settings",
-  "import-room-keys",
-  "matrix-settings/import-room-keys",
-  513877804
+var mQa = new C(
+  "paradise.shared.utils.helpers",
+  "normalize-id",
+  "paradise.shared.utils.helpers/normalize-id",
+  -2038190321
 );
+var SRa = new C("matrix-settings", "import-room-keys", "matrix-settings/import-room-keys", 513877804);
 var ou = new C(null, "rooms-done", "rooms-done", 989008816);
 var XPa = new C(null, "requests", "requests", -733055638);
 var I1 = new Bc(null, "res", "res", 245523648, null);
-var LRa = new C(null, "redact-desc", "redact-desc", 1460497247);
+var URa = new C(null, "redact-desc", "redact-desc", 1460497247);
 var rQa = new C(null, "data-spoiler", "data-spoiler", 1139417368);
 var JM = new C(null, "is-forum?", "is-forum?", 1108191817);
 var Cna = new C(null, "added", "added", 2057651688);
 var Tka = new C(null, "roomTag", "roomTag", -293866554);
 var Spa = new C(null, "megolm-v1-aes-sha2", "megolm-v1-aes-sha2", -1500866277);
-var ZPa = new C(
-  null,
-  "dl-node",
-  "dl-node",
-  1310667465
-);
-var TMa = new C(null, "slidingSyncVersion", "slidingSyncVersion", 520949753);
+var ZPa = new C(null, "dl-node", "dl-node", 1310667465);
+var eNa = new C(null, "slidingSyncVersion", "slidingSyncVersion", 520949753);
 var voa = new C(null, "invited-members-count", "invited-members-count", -1559477433);
 var J1 = new Bc("cljs.core", "boolean?", "cljs.core/boolean?", 1400713761, null);
 var $Pa = new C(null, "identifiers", "identifiers", -2057597722);
 var xEa = new C(null, "submit-label", "submit-label", -592743152);
-var oJa = new C(null, "event_context", "event_context", 1757924994);
-var fKa = new C(null, "plan-only?", "plan-only?", 909586359);
+var sJa = new C(null, "event_context", "event_context", 1757924994);
+var jKa = new C(null, "plan-only?", "plan-only?", 909586359);
 var aQa = new C(null, "electron", "electron", 1312019442);
 var K1 = new C("creation-options", "show-history?", "creation-options/show-history?", -1298023625);
 var bQa = new C("paradise.shared.client.session-store", "get-all-settings", "paradise.shared.client.session-store/get-all-settings", 1954637042);
 var L1 = new Bc(null, "native-driver", "native-driver", -917343149, null);
 var SM = new C(null, "algorithm", "algorithm", 739262820);
-var cQa = new C("paradise.engine.spec", "ret-members", "paradise.engine.spec/ret-members", -1597478046);
-var sQ = new C(null, "avatar-border", "avatar-border", 310516555);
-var X = new C(
-  null,
-  "variant",
-  "variant",
-  -424354234
+var cQa = new C(
+  "paradise.engine.spec",
+  "ret-members",
+  "paradise.engine.spec/ret-members",
+  -1597478046
 );
-var MRa = new C(null, "role", "role", -736691072);
-var NRa = new C(null, "loc-key", "loc-key", 1198570848);
+var sQ = new C(null, "avatar-border", "avatar-border", 310516555);
+var X = new C(null, "variant", "variant", -424354234);
+var VRa = new C(null, "role", "role", -736691072);
+var WRa = new C(null, "loc-key", "loc-key", 1198570848);
 var Cz = new C(null, "pending", "pending", -220036727);
 var M1 = new C(null, "strable", "strable", 1877668047);
 var N1 = new Bc(null, "dictionary-edn", "dictionary-edn", -80428691, null);
-var GIa = new C(null, "grid-column", "grid-column", -1086912770);
+var JIa = new C(null, "grid-column", "grid-column", -1086912770);
 var vda = new C(null, "col", "col", -1959363084);
 var ew = new C(null, "emote", "emote", 658554929);
 var Jpa = new C(null, "media-caption", "media-caption", 817094849);
-var zQa = new C(
-  "paradise.shared.utils.helpers",
-  "ok-status?",
-  "paradise.shared.utils.helpers/ok-status?",
-  -181558713
-);
-var ZFa = new C(null, "verification-data", "verification-data", -826064215);
+var zQa = new C("paradise.shared.utils.helpers", "ok-status?", "paradise.shared.utils.helpers/ok-status?", -181558713);
+var dGa = new C(null, "verification-data", "verification-data", -826064215);
 var er = new C(null, "!entries", "!entries", 224835913);
 var Kka = new C(null, "only-replace-loading?", "only-replace-loading?", -489732661);
 var wqa = new C(null, "server-not-trusted", "server-not-trusted", -1090759173);
 var Wz = new C(null, "join-rule", "join-rule", -1178073707);
-var bqa = new C(null, "captcha-needed", "captcha-needed", -759335871);
-var Eca = new C(
-  "net",
-  "set-auth-challenge!",
-  "net/set-auth-challenge!",
-  -569189845
+var bqa = new C(
+  null,
+  "captcha-needed",
+  "captcha-needed",
+  -759335871
 );
+var Eca = new C("net", "set-auth-challenge!", "net/set-auth-challenge!", -569189845);
 var O1 = new C("paradise.shared.utils.helpers", "decode-edn-field", "paradise.shared.utils.helpers/decode-edn-field", 1930079511);
 var jQa = new C(null, "cmd-offset", "cmd-offset", -1811647459);
 var iQa = new C(null, "persist-draft", "persist-draft", 327165507);
 var kv = new C(null, "stop-at-cap?", "stop-at-cap?", -839630783);
 var P1 = new C("search-doc", "sender-avatar", "search-doc/sender-avatar", 470628009);
-var hxa = new C(null, "unable-to-save-push-rules", "unable-to-save-push-rules", -1615959924);
-var ORa = new C(null, "relay", "relay", 257706994);
-var SRa = new C("matrix-settings", "check-account-mgmt", "matrix-settings/check-account-mgmt", -78668270);
+var hxa = new C(
+  null,
+  "unable-to-save-push-rules",
+  "unable-to-save-push-rules",
+  -1615959924
+);
+var XRa = new C(null, "relay", "relay", 257706994);
+var $Ra = new C("matrix-settings", "check-account-mgmt", "matrix-settings/check-account-mgmt", -78668270);
 var DQa = new C(null, "blockquote", "blockquote", 372264190);
 var VBa = new C(null, "crypto", "crypto", 1772582615);
 var Q1 = new C("paradise.engine.spec", "event-timeline-item", "paradise.engine.spec/event-timeline-item", 1959691252);
-var URa = new C(null, "retry", "retry", -614012896);
+var aSa = new C(null, "retry", "retry", -614012896);
 var AM = new C(null, "isFavourite", "isFavourite", -1410320765);
-var kt = new C(null, "title", "title", 636505583);
-var R1 = new C(
-  "paradise.shared.client.session-store",
-  "shell-cache-key",
-  "paradise.shared.client.session-store/shell-cache-key",
-  371553569
+var kt = new C(
+  null,
+  "title",
+  "title",
+  636505583
 );
-var VRa = new C(null, "cdn-base", "cdn-base", -297343111);
+var R1 = new C("paradise.shared.client.session-store", "shell-cache-key", "paradise.shared.client.session-store/shell-cache-key", 371553569);
+var bSa = new C(null, "cdn-base", "cdn-base", -297343111);
 var LP = new C(null, "blocked", "blocked", 181326681);
-var WRa = new C(null, "ssss-key-id", "ssss-key-id", -433457091);
+var eSa = new C(null, "ssss-key-id", "ssss-key-id", -433457091);
 var $x = new C(null, "knock", "knock", -1773235587);
 var S1 = new C("login-field", "platform", "login-field/platform", -796822216);
 var TN = new C(null, "is-editable?", "is-editable?", -1546018);
-var XRa = new C(null, "group-spaces-label", "group-spaces-label", -1592311409);
-var $Ra = new C(null, "jr-knock", "jr-knock", -91234183);
+var gSa = new C(
+  null,
+  "group-spaces-label",
+  "group-spaces-label",
+  -1592311409
+);
+var hSa = new C(null, "jr-knock", "jr-knock", -91234183);
 var T1 = new C("room", "isFavourite", "room/isFavourite", -1409697456);
 var uQa = new C(null, "set-member-roles", "set-member-roles", 1109517283);
 var iia = new C(null, "format-msg-fn", "format-msg-fn", -1387049398);
 var il = new C(null, "hash", "hash", -13781596);
 var U1 = new C("update-notif", "toggles", "update-notif/toggles", -956786037);
 var exa = new C(null, "unable-to-remove-push-rule", "unable-to-remove-push-rule", -1302390663);
-var V1 = new C("login", "fields", "login/fields", -1897326399);
-var xz = new C(null, "thread-summary", "thread-summary", -316375186);
-var wQa = new C(
-  null,
-  "hiccup",
-  "hiccup",
-  1218876238
+var V1 = new C(
+  "login",
+  "fields",
+  "login/fields",
+  -1897326399
 );
+var xz = new C(null, "thread-summary", "thread-summary", -316375186);
+var wQa = new C(null, "hiccup", "hiccup", 1218876238);
 var gt = new C(null, "loading?", "loading?", 1905707049);
 var Rn = new C(null, "empty?", "empty?", -1564122972);
-var fGa = new C(null, "delay-ids", "delay-ids", 1812466683);
+var rGa = new C(null, "delay-ids", "delay-ids", 1812466683);
 var yy = new C(null, "attachments", "attachments", -1535547830);
-var aSa = new C("matrix-settings", "verification-poll", "matrix-settings/verification-poll", 847128543);
-var mKa = new C("room-settings.matrix", "jr-invite", "room-settings.matrix/jr-invite", -615877282);
+var jSa = new C("matrix-settings", "verification-poll", "matrix-settings/verification-poll", 847128543);
+var qKa = new C("room-settings.matrix", "jr-invite", "room-settings.matrix/jr-invite", -615877282);
 var W1 = new C("space-unread", "unread?", "space-unread/unread?", -1684383283);
-var bSa = new C(
-  null,
-  "room-chat",
-  "room-chat",
-  -1157822623
-);
+var kSa = new C(null, "room-chat", "room-chat", -1157822623);
 var efa = new C(null, "float", "float", -1732389368);
 var Fq = new C(null, "root", "root", -448657453);
 var X1 = new C("timeline", "ts", "timeline/ts", -330570129);
-var eSa = new C("matrix-settings", "verification-start-sas", "matrix-settings/verification-start-sas", -966770126);
+var nSa = new C("matrix-settings", "verification-start-sas", "matrix-settings/verification-start-sas", -966770126);
 var AQa = new C(null, "search-users", "search-users", 1847919523);
 var Y1 = new C("stream", "users", "stream/users", 197958975);
 var iu = new C(null, "room", "room", 536484922);
 var BQa = new Bc("cljs.spec.alpha", "multi-spec", "cljs.spec.alpha/multi-spec", 175821274, null);
-var gSa = new C("navigation.actions", "create-room", "navigation.actions/create-room", -449295403);
-var iIa = new C(null, "badge-key", "badge-key", -845275135);
+var oSa = new C("navigation.actions", "create-room", "navigation.actions/create-room", -449295403);
+var lIa = new C(null, "badge-key", "badge-key", -845275135);
 var Hna = new C(null, "membership-change", "membership-change", -1500726279);
-var hSa = new C(null, "next_batch", "next_batch", 42217386);
+var sSa = new C(null, "next_batch", "next_batch", 42217386);
 var Z1 = new Bc(null, "notifications", "notifications", -968797768, null);
 var qca = new C("ex", "message", "ex/message", -406060159);
-var FQa = new C("stream", "threads", "stream/threads", -998070222);
+var FQa = new C(
+  "stream",
+  "threads",
+  "stream/threads",
+  -998070222
+);
 var yra = new C(null, "connection-insecure", "connection-insecure", 162982574);
 var $1 = new C("space-layout", "order", "space-layout/order", 728186567);
-var jSa = new C(null, "jr-public", "jr-public", -656063832);
+var uSa = new C(null, "jr-public", "jr-public", -656063832);
 var HH = new C(null, "missing", "missing", 362507769);
-var kSa = new C("matrix-settings", "reset-key-backup", "matrix-settings/reset-key-backup", 769355783);
+var xSa = new C("matrix-settings", "reset-key-backup", "matrix-settings/reset-key-backup", 769355783);
 var Cpa = new C(null, "event-cache", "event-cache", 1327077194);
 var Wla = new C(null, "parent-url", "parent-url", -2101366270);
 var LB = new C(null, "shared", "shared", -384145993);
-var a2 = new C("plugin-ref", "manifest", "plugin-ref/manifest", -26048799);
-var xma = new C(
-  null,
-  "notification",
-  "notification",
-  -222338233
+var a2 = new C(
+  "plugin-ref",
+  "manifest",
+  "plugin-ref/manifest",
+  -26048799
 );
+var xma = new C(null, "notification", "notification", -222338233);
 var dma = new C(null, "sentry-dsn", "sentry-dsn", -1596451548);
 var lBa = new C(null, "prev-display-name", "prev-display-name", -779836673);
 var c2 = new C("session", "homeserverUrl", "session/homeserverUrl", -886352490);
-var gHa = new C(null, "badge-source", "badge-source", -113193352);
+var AHa = new C(null, "badge-source", "badge-source", -113193352);
 var d2 = new C("timeline", "content-tag", "timeline/content-tag", 1883829701);
-var gna = new C(null, "historical-message-and-device-is-unverified", "historical-message-and-device-is-unverified", -1274375667);
-var OQ = new C(
+var gna = new C(
   null,
-  "attempts",
-  "attempts",
-  1024246729
+  "historical-message-and-device-is-unverified",
+  "historical-message-and-device-is-unverified",
+  -1274375667
 );
+var OQ = new C(null, "attempts", "attempts", 1024246729);
 var YQ = new C(null, "deviceId", "deviceId", 1909987208);
 var f2 = new Bc(null, "members", "members", 1799532545, null);
 var VQa = new C(null, "async", "async", 1050769601);
-var nSa = new C(null, "submit-url", "submit-url", 716123286);
+var ySa = new C(null, "submit-url", "submit-url", 716123286);
 var mO = new C(null, "pins", "pins", 1725193285);
 var nqa = new C(null, "invalid-username", "invalid-username", 1497578);
 var JQa = new C("paradise.engine.spec", "args-user-id", "paradise.engine.spec/args-user-id", -929201159);
-var pqa = new C(null, "missing-param", "missing-param", -1995751725);
-var g2 = new C(
-  "notif",
-  "supported?",
-  "notif/supported?",
-  -257881954
+var pqa = new C(
+  null,
+  "missing-param",
+  "missing-param",
+  -1995751725
 );
-var oSa = new C("room-settings.matrix", "ban-desc", "room-settings.matrix/ban-desc", -270153795);
-var sSa = new C("matrix-settings", "delete-threepid", "matrix-settings/delete-threepid", 831771259);
+var g2 = new C("notif", "supported?", "notif/supported?", -257881954);
+var ASa = new C("room-settings.matrix", "ban-desc", "room-settings.matrix/ban-desc", -270153795);
+var FSa = new C("matrix-settings", "delete-threepid", "matrix-settings/delete-threepid", 831771259);
 var h2 = new C(null, "entries", "entries", -86943161);
 var i2 = new C(null, "pack-id", "pack-id", 1286350411);
 var MQa = new C(null, "invite-user", "invite-user", 1976483239);
 var j2 = new C("arg", "action-id", "arg/action-id", -1727861576);
-var Kv = new C(null, "on-cleanup-fn", "on-cleanup-fn", 322081302);
-var Vwa = new C(null, "rule-id", "rule-id", 426305841);
-var NQa = new C(
+var Kv = new C(
   null,
-  "ignored",
-  "ignored",
-  1227374526
+  "on-cleanup-fn",
+  "on-cleanup-fn",
+  322081302
 );
+var Vwa = new C(null, "rule-id", "rule-id", 426305841);
+var NQa = new C(null, "ignored", "ignored", 1227374526);
 var k2 = new Bc("cljs.spec.alpha", "coll-of", "cljs.spec.alpha/coll-of", 1019430407, null);
-var oNa = new C(null, "avatar-buffer", "avatar-buffer", 1000670851);
+var ANa = new C(null, "avatar-buffer", "avatar-buffer", 1000670851);
 var iQ = new C(null, "can-kick?", "can-kick?", 1029135567);
 var Ut = new C(null, "key-ring", "key-ring", 776745669);
 var l2 = new C("room", "unread-count", "room/unread-count", 1536417362);
 var m2 = new C(null, "packs", "packs", -1048532907);
-var n2 = new C("timeline", "sender-name", "timeline/sender-name", -1864596977);
+var n2 = new C(
+  "timeline",
+  "sender-name",
+  "timeline/sender-name",
+  -1864596977
+);
 var iGa = new C(null, "hasRoomCall", "hasRoomCall", -1236150694);
 var IF = new C(null, "verified", "verified", 1807036606);
-var uSa = new C("navigation.actions", "invite-here", "navigation.actions/invite-here", -1856364558);
-var xSa = new C("room-settings.matrix", "kick-desc", "room-settings.matrix/kick-desc", -44012994);
-var ySa = new C("navigation.actions", "settings", "navigation.actions/settings", -1380608042);
-var ASa = new C(null, "paginate?", "paginate?", 684104364);
+var HSa = new C("navigation.actions", "invite-here", "navigation.actions/invite-here", -1856364558);
+var ISa = new C("room-settings.matrix", "kick-desc", "room-settings.matrix/kick-desc", -44012994);
+var KSa = new C("navigation.actions", "settings", "navigation.actions/settings", -1380608042);
+var LSa = new C(null, "paginate?", "paginate?", 684104364);
 var cha = new C(null, "stopped", "stopped", -1490414640);
-var Dya = new C(null, "invalid-mime-type", "invalid-mime-type", -1034846830);
-var Lv = new C(
-  "paradise.shared.search.crawler",
-  "cleanup-failed",
-  "paradise.shared.search.crawler/cleanup-failed",
-  1906157205
+var Dya = new C(
+  null,
+  "invalid-mime-type",
+  "invalid-mime-type",
+  -1034846830
 );
+var Lv = new C("paradise.shared.search.crawler", "cleanup-failed", "paradise.shared.search.crawler/cleanup-failed", 1906157205);
 var Cwa = new C(null, "knock-accepted", "knock-accepted", 1627021085);
 var DLa = new C(null, "electron?", "electron?", 56245131);
 var mza = new C(null, "recovering", "recovering", -1304930442);
 var NP = new C(null, "relationships", "relationships", 249240731);
 var Bq = new C(null, "kvs", "kvs", 958455492);
 var YGa = new C(null, "can-edit-avatar?", "can-edit-avatar?", 1063311889);
-var o2 = new C("session", "deviceId", "session/deviceId", -951674642);
-var AJa = new C(null, "kty", "kty", 994841236);
-var FSa = new C(null, "chunk", "chunk", -1191159620);
+var o2 = new C(
+  "session",
+  "deviceId",
+  "session/deviceId",
+  -951674642
+);
+var FJa = new C(null, "kty", "kty", 994841236);
+var OSa = new C(null, "chunk", "chunk", -1191159620);
 var Bca = new C(null, "array-buffer", "array-buffer", 519008380);
 var Xt = new C(null, "is-edited?", "is-edited?", 1530351758);
 var TQa = new C("call", "rotate-e2ee-keys", "call/rotate-e2ee-keys", 1493459807);
 var Nca = new C("net", "upload-with-progress!", "net/upload-with-progress!", 613033207);
 var Ow = new C(null, "voice", "voice", 185716428);
-var HSa = new C("navigation.actions", "create-space", "navigation.actions/create-space", -1244532004);
+var PSa = new C("navigation.actions", "create-space", "navigation.actions/create-space", -1244532004);
 var Ik = new C(null, "__kind", "__kind", -704466290);
-var p2 = new C(
-  "thread",
-  "archived?",
-  "thread/archived?",
-  736411527
-);
+var p2 = new C("thread", "archived?", "thread/archived?", 736411527);
 var WQa = new C(null, "get-pinned-events", "get-pinned-events", 35646698);
 var rO = new C(null, "root-ts", "root-ts", -43338636);
-var jIa = new C(null, "name-label-key", "name-label-key", -884569596);
+var mIa = new C(null, "name-label-key", "name-label-key", -884569596);
 var zL = new C(null, "isOwn", "isOwn", -75249768);
-var KKa = new C(null, "role-attribute-toggles", "role-attribute-toggles", -487398667);
+var OKa = new C(null, "role-attribute-toggles", "role-attribute-toggles", -487398667);
 var q22 = new C("room", "unreadMessagesCount", "room/unreadMessagesCount", -855733939);
-var XQa = new Bc(null, "p1__28832#", "p1__28832#", 1222345580, null);
-var HDa = new C(
+var XQa = new Bc(
   null,
-  "own-status-msg",
-  "own-status-msg",
-  1365647037
+  "p1__28832#",
+  "p1__28832#",
+  1222345580,
+  null
 );
+var tEa = new C(null, "own-status-msg", "own-status-msg", 1365647037);
 var YQa = new Bc("cljs.core", "list?", "cljs.core/list?", -684796618, null);
 var ZQa = new C(null, "capability-space", "capability-space", 1327761821);
 var qoa = new C(null, "has-room-call", "has-room-call", 1679195904);
@@ -57816,238 +57786,213 @@ var Ewa = new C(null, "knock-retracted", "knock-retracted", -2024513367);
 var r2 = new C("profile", "profile-effect", "profile/profile-effect", -862617881);
 var Kna = new C(null, "include", "include", 153360230);
 var TBa = new C(null, "one-shot", "one-shot", -2139661191);
-var ISa = new C(
-  "room-settings.matrix",
-  "mention-room",
-  "room-settings.matrix/mention-room",
-  -538826268
-);
+var TSa = new C("room-settings.matrix", "mention-room", "room-settings.matrix/mention-room", -538826268);
 var aRa = new C(null, "sender-avatar-decoration", "sender-avatar-decoration", -2129162223);
 var bRa = new C(null, "boot-timeline", "boot-timeline", -674687295);
 var qRa = new C("paradise.shared.utils.helpers", "copy-to-clipboard!", "paradise.shared.utils.helpers/copy-to-clipboard!", -403550759);
 var ioa = new C(null, "logo-uri", "logo-uri", 96733237);
-var s2 = new C("paradise.engine.spec", "room-settings-tab", "paradise.engine.spec/room-settings-tab", 393316525);
-var nJa = new C(null, "order_by", "order_by", 439432200);
-var KSa = new C(
-  "room-settings.matrix",
-  "manage-space",
-  "room-settings.matrix/manage-space",
-  -1209520090
+var s2 = new C(
+  "paradise.engine.spec",
+  "room-settings-tab",
+  "paradise.engine.spec/room-settings-tab",
+  393316525
 );
+var rJa = new C(null, "order_by", "order_by", 439432200);
+var VSa = new C("room-settings.matrix", "manage-space", "room-settings.matrix/manage-space", -1209520090);
 var Zla = new C(null, "encryption", "encryption", 932327985);
-var VJa = new C(null, "referrerPolicy", "referrerPolicy", 1008691405);
+var ZJa = new C(null, "referrerPolicy", "referrerPolicy", 1008691405);
 var t2 = new Bc(null, "<child-len>", "<child-len>", -1454733286, null);
 var sRa = new C(null, "tbody", "tbody", -80678300);
 var u2 = new C(null, "module-id", "module-id", 376972113);
 var v2 = new C("space-layout", "groups", "space-layout/groups", 1617265353);
 var Dw = new C(null, "beacon", "beacon", 830759079);
-var Nna = new C(
-  null,
-  "power-level-content-override",
-  "power-level-content-override",
-  -1230513927
-);
+var Nna = new C(null, "power-level-content-override", "power-level-content-override", -1230513927);
 var w2 = new C("arg", "room-id", "arg/room-id", -400209891);
 var dRa = new C(null, "raw-event", "raw-event", -1608623885);
 var eRa = new C("paradise.engine.spec", "calling-config", "paradise.engine.spec/calling-config", 2140467409);
 var ACa = new Bc(null, "distinct?", "distinct?", -1684357959, null);
 var x2 = new C("plugin-ref", "default-enabled?", "plugin-ref/default-enabled?", -855090998);
-var LSa = new C(null, "hv-world-desc", "hv-world-desc", -492601627);
-var wRa = new C(null, "specs", "specs", 1426570741);
-var y2 = new C(
-  "engine-config",
-  "calling",
-  "engine-config/calling",
-  1154846732
+var XSa = new C(
+  null,
+  "hv-world-desc",
+  "hv-world-desc",
+  -492601627
 );
+var wRa = new C(null, "specs", "specs", 1426570741);
+var y2 = new C("engine-config", "calling", "engine-config/calling", 1154846732);
 var Jya = new C(null, "invalid-attachment-data", "invalid-attachment-data", -937574509);
 var pla = new C(null, "done-rooms", "done-rooms", -744670715);
-var OSa = new C(null, "members-plus", "members-plus", 1235609575);
+var hTa = new C(null, "members-plus", "members-plus", 1235609575);
 var rna = new C(null, "local", "local", -1497766724);
 var iRa = new C(null, "record-emote-usage", "record-emote-usage", 1932593267);
 var roa = new C(null, "creators", "creators", -1519765535);
-var On = new C(null, "tok-key", "tok-key", -1007532113);
-var ana = new C(null, "unsigned-device", "unsigned-device", -111941238);
-var Mza = new C(
+var On = new C(
   null,
-  "agreeing-count",
-  "agreeing-count",
-  -526393573
+  "tok-key",
+  "tok-key",
+  -1007532113
 );
+var ana = new C(null, "unsigned-device", "unsigned-device", -111941238);
+var Mza = new C(null, "agreeing-count", "agreeing-count", -526393573);
 var z22 = new C("room-config", "topic", "room-config/topic", 1226383321);
 var jRa = new C("paradise.engine.spec", "args-update-room-notifications", "paradise.engine.spec/args-update-room-notifications", -451723641);
 var wv = new C(null, "page", "page", 849072397);
 var xza = new C(null, "full", "full", 436801220);
 var A2 = new C("stream", "space-children", "stream/space-children", -305742950);
 var kRa = new C("paradise.engine.spec", "args-space-id", "paradise.engine.spec/args-space-id", 1594361845);
-var B2 = new C(
-  "timeline",
-  "id",
-  "timeline/id",
-  705005075
-);
+var B2 = new C("timeline", "id", "timeline/id", 705005075);
 var lRa = new C(null, "target-room-id", "target-room-id", 905302686);
 var dqa = new C(null, "connection-timeout", "connection-timeout", -375967149);
 var Aq = new C(null, "tag", "tag", -1290361223);
 var $K = new C(null, "qr-login", "qr-login", -1979102580);
 var SLa = new C(null, "mobile-runtime?", "mobile-runtime?", -672152923);
 var mt = new C(null, "label", "label", 1718410804);
-var mRa = new C(null, "cancel-qr-scan", "cancel-qr-scan", -1779836691);
-var C2 = new C("login-register", "platforms", "login-register/platforms", -1716771064);
-var zia = new C(
+var mRa = new C(
   null,
-  "incl-newline?",
-  "incl-newline?",
-  1384416974
+  "cancel-qr-scan",
+  "cancel-qr-scan",
+  -1779836691
 );
+var C2 = new C("login-register", "platforms", "login-register/platforms", -1716771064);
+var zia = new C(null, "incl-newline?", "incl-newline?", 1384416974);
 var RQ = new C(null, "verification-state", "verification-state", 1103812358);
 var ERa = new C(null, "data-mention-id", "data-mention-id", 90698734);
-var PSa = new C(null, "events-default-desc", "events-default-desc", -1615064446);
+var iTa = new C(null, "events-default-desc", "events-default-desc", -1615064446);
 var E2 = new C(null, "shadow-module", "shadow-module", 1627874926);
 var Bfa = new C(null, "years", "years", -1298579689);
-var RP = new C(null, "presence", "presence", -1580756953);
-var OIa = new C(null, "crop-method", "crop-method", 1451628369);
-var iA = new C(null, "homeserver-url", "homeserver-url", -2015042185);
-var xoa = new C(
+var RP = new C(
   null,
-  "alternative-aliases",
-  "alternative-aliases",
-  -1974347863
+  "presence",
+  "presence",
+  -1580756953
 );
-var XKa = new C(null, "action-tab", "action-tab", -1717723240);
+var RIa = new C(null, "crop-method", "crop-method", 1451628369);
+var iA = new C(null, "homeserver-url", "homeserver-url", -2015042185);
+var xoa = new C(null, "alternative-aliases", "alternative-aliases", -1974347863);
+var oLa = new C(null, "action-tab", "action-tab", -1717723240);
 var Kpa = new C(null, "poll-data", "poll-data", -172934296);
 var F2 = new C("room", "last-message-ts", "room/last-message-ts", -382894249);
 var oRa = new C(null, "categories", "categories", 178386610);
-var G2 = new C("creation-options", "default-encrypted?", "creation-options/default-encrypted?", -128747694);
-var H2 = new C("paradise.engine.spec", "space-layout-entry", "paradise.engine.spec/space-layout-entry", -760673587);
-var era = new C(
-  null,
-  "is-recoverable",
-  "is-recoverable",
-  2114056370
+var G2 = new C(
+  "creation-options",
+  "default-encrypted?",
+  "creation-options/default-encrypted?",
+  -128747694
 );
-var OJa = new C(null, "is_falling_back", "is_falling_back", -1652544386);
-var DMa = new C(null, "dummy?", "dummy?", 1622827539);
+var H2 = new C("paradise.engine.spec", "space-layout-entry", "paradise.engine.spec/space-layout-entry", -760673587);
+var era = new C(null, "is-recoverable", "is-recoverable", 2114056370);
+var SJa = new C(null, "is_falling_back", "is_falling_back", -1652544386);
+var MMa = new C(null, "dummy?", "dummy?", 1622827539);
 var pRa = new Bc(null, "p1__37527#", "p1__37527#", 97515989, null);
 var dpa = new C(null, "num-replies", "num-replies", 1858381372);
-var pLa = new C("room-settings.perms", "access-heading", "room-settings.perms/access-heading", -741522248);
+var zLa = new C("room-settings.perms", "access-heading", "room-settings.perms/access-heading", -741522248);
 var IRa = new C(null, "timeoutUntil", "timeoutUntil", 810453408);
 var by = new C(null, "disabled", "disabled", -1529784218);
 var I2 = new C(null, "polls", "polls", -580623582);
 var Ho = new C(null, "pred", "pred", 1927423397);
 var rRa = new Bc(null, "p1__37528#", "p1__37528#", 1891378391, null);
 var J2 = new C("notif-toggle", "desc", "notif-toggle/desc", -1065307021);
-var kHa = new C(null, "notifications-mode", "notifications-mode", -1287957196);
+var GHa = new C(null, "notifications-mode", "notifications-mode", -1287957196);
 var K2 = new C("call", "request-session", "call/request-session", 347433302);
 var Hh = new C("cljs.core", "not-found", "cljs.core/not-found", -1572889185);
 var UL = new C(null, "online", "online", 868574801);
 var ZQ = new C(null, "pack", "pack", -1240257891);
-var Rla = new C(
-  null,
-  "confine-to-room",
-  "confine-to-room",
-  -1773077426
-);
+var Rla = new C(null, "confine-to-room", "confine-to-room", -1773077426);
 var M2 = new C("member", "display-name-style", "member/display-name-style", 262267733);
 var Uu = new C(null, "utd-forced", "utd-forced", -113654203);
 var Xs = new C(null, "thread", "thread", 947001524);
 var N2 = new C("auth-challenge", "qr-data", "auth-challenge/qr-data", -712206006);
-var $Q = new C("paradise.shared.client.session-store", "clear-shell-cache!", "paradise.shared.client.session-store/clear-shell-cache!", 2001572593);
+var $Q = new C(
+  "paradise.shared.client.session-store",
+  "clear-shell-cache!",
+  "paradise.shared.client.session-store/clear-shell-cache!",
+  2001572593
+);
 var nfa = new C(null, "weeks", "weeks", 1844596125);
 var jL = new C(null, "on-success!", "on-success!", -1805620806);
-var bIa = new C(
-  null,
-  "smiley",
-  "smiley",
-  -1248048043
-);
+var hIa = new C(null, "smiley", "smiley", -1248048043);
 var Ax = new C(null, "room-tombstone", "room-tombstone", 641298374);
-var TSa = new C(null, "rebuild?", "rebuild?", 1814880968);
+var pTa = new C(null, "rebuild?", "rebuild?", 1814880968);
 var P2 = new C("login", "requires-proxy", "login/requires-proxy", 1234882402);
 var uRa = new C(null, "away", "away", 1142420954);
 var PH = new C(null, "core-optional", "core-optional", -2021551398);
 var du = new C(null, "remove", "remove", -131428414);
-var Q22 = new C("room-config", "can-manage-emotes?", "room-config/can-manage-emotes?", -1955078384);
-var R2 = new C(
-  "auth-challenge",
-  "qr-ecc",
-  "auth-challenge/qr-ecc",
-  -1879615412
+var Q22 = new C(
+  "room-config",
+  "can-manage-emotes?",
+  "room-config/can-manage-emotes?",
+  -1955078384
 );
+var R2 = new C("auth-challenge", "qr-ecc", "auth-challenge/qr-ecc", -1879615412);
 var S2 = new C("timeline", "send-state", "timeline/send-state", 1834540066);
 var Hla = new C(null, "catchup-cursor", "catchup-cursor", 48101392);
-var VSa = new C(null, "reached-end?", "reached-end?", 560556614);
+var rTa = new C(null, "reached-end?", "reached-end?", 560556614);
 var Gfa = new Bc(null, "symbol", "symbol", 601958831, null);
 var dCa = new C("cljs.spec.alpha", "problems", "cljs.spec.alpha/problems", 447400814);
 var nBa = new C(null, "failed-to-parse-state", "failed-to-parse-state", 717771834);
-var XSa = new C(null, "modal-create-title", "modal-create-title", -1859364366);
-var cz = new C(
-  null,
-  "timestamp",
-  "timestamp",
-  579478971
-);
+var sTa = new C(null, "modal-create-title", "modal-create-title", -1859364366);
+var cz = new C(null, "timestamp", "timestamp", 579478971);
 var oda = new C("uniffi", "panic", "uniffi/panic", 1878372351);
 var kK = new C(null, "scanned", "scanned", -1058190626);
 var sva = new C(null, "inviter-profile", "inviter-profile", -417098030);
 var qqa = new C(null, "missing-token", "missing-token", 315996889);
 var xRa = new C("stream", "prev-thread-id", "stream/prev-thread-id", 1670729106);
 var AH = new C(null, "optional-in-cap?", "optional-in-cap?", -939372674);
-var sGa = new C(null, "no-recipients", "no-recipients", 83391899);
-var Ak = new C(null, "headers", "headers", -835030129);
-var vqa = new C(
+var wGa = new C(
   null,
-  "room-in-use",
-  "room-in-use",
-  132301603
+  "no-recipients",
+  "no-recipients",
+  83391899
 );
+var Ak = new C(null, "headers", "headers", -835030129);
+var vqa = new C(null, "room-in-use", "room-in-use", 132301603);
 var yRa = new C("notif-ev", "is-dm?", "notif-ev/is-dm?", -1727268051);
-var zLa = new C("room-settings.perms", "thresholds-heading", "room-settings.perms/thresholds-heading", 849462703);
+var KLa = new C("room-settings.perms", "thresholds-heading", "room-settings.perms/thresholds-heading", 849462703);
 var Yea = new C(null, "dynamic", "dynamic", 704819571);
 var UN = new C(null, "internal-id", "internal-id", -305922306);
 var rva = new C(null, "remote-invite", "remote-invite", -1942109706);
-var PRa = new C("paradise.shared.utils.helpers", "linkify-text", "paradise.shared.utils.helpers/linkify-text", 67618265);
+var PRa = new C(
+  "paradise.shared.utils.helpers",
+  "linkify-text",
+  "paradise.shared.utils.helpers/linkify-text",
+  67618265
+);
 var uha = new C(null, "counts", "counts", 234305892);
-var hTa = new C(null, "align-items", "align-items", -267946462);
-var TJa = new C(null, "is_unicode", "is_unicode", -1683436679);
+var vTa = new C(null, "align-items", "align-items", -267946462);
+var XJa = new C(null, "is_unicode", "is_unicode", -1683436679);
 var MBa = new C(null, "did-start-sas-verification", "did-start-sas-verification", -1873918482);
 var WA = new C(null, "other", "other", 995793544);
 var Kta = new C(null, "remote", "remote", -1593576576);
 var oQ = new C(null, "scope-id", "scope-id", -1233824103);
 var RRa = new C(null, "comment", "comment", 532206069);
-var T2 = new C("paradise.engine.spec", "profile", "paradise.engine.spec/profile", 1238527566);
-var U2 = new C(
+var T2 = new C(
   "paradise.engine.spec",
-  "creation-options",
-  "paradise.engine.spec/creation-options",
-  -1892772570
+  "profile",
+  "paradise.engine.spec/profile",
+  1238527566
 );
+var U2 = new C("paradise.engine.spec", "creation-options", "paradise.engine.spec/creation-options", -1892772570);
 var BRa = new C("stream", "space-id", "stream/space-id", -182081320);
 var V2 = new C("room", "avatar", "room/avatar", -1612053076);
 var TRa = new C("paradise.shared.utils.helpers", "format-pretty-json", "paradise.shared.utils.helpers/format-pretty-json", 80028014);
 var CRa = new C("stream", "status-messages", "stream/status-messages", -473706640);
-var bma = new C(null, "posthog-api-key", "posthog-api-key", -1887392184);
-var OA = new C(null, "done", "done", -889844188);
-var tka = new C(
+var bma = new C(
   null,
-  "subtitle",
-  "subtitle",
-  -1614524363
+  "posthog-api-key",
+  "posthog-api-key",
+  -1887392184
 );
+var OA = new C(null, "done", "done", -889844188);
+var tka = new C(null, "subtitle", "subtitle", -1614524363);
 var wpa = new C(null, "well-known-lookup-disabled", "well-known-lookup-disabled", 1998885291);
 var Lca = new C(null, "on-progress", "on-progress", 1196110410);
 var W2 = new C("dm-pop", "name", "dm-pop/name", 1034852156);
 var nK = new C(null, "max-length", "max-length", -254826109);
-var iTa = new C(null, "device_id", "device_id", 366949563);
+var yTa = new C(null, "device_id", "device_id", 366949563);
 var jma = new C(null, "secret", "secret", 618547054);
 var FRa = new C("stream", "pinned-ids", "stream/pinned-ids", 831519546);
-var pTa = new C(null, "target-server", "target-server", 360429303);
-var rTa = new C(
-  null,
-  "user-signing?",
-  "user-signing?",
-  1269048706
-);
+var ETa = new C(null, "target-server", "target-server", 360429303);
+var MTa = new C(null, "user-signing?", "user-signing?", 1269048706);
 var ZRa = new C(null, "_otel-span-owned?", "_otel-span-owned?", 1242919811);
 var JKa = new C(null, "identifier", "identifier", -805503498);
 var Ala = new C(null, "retry-utd", "retry-utd", -1670686296);
@@ -58055,42 +58000,47 @@ var pwa = new Bc(null, "fn", "fn", 465265323, null);
 var X2 = new C("room", "is-space?", "room/is-space?", 1160546150);
 var pna = new C(null, "call-member", "call-member", -82052640);
 var Gwa = new C(null, "knock-denied", "knock-denied", -1272431389);
-var sTa = new C(null, "allow-unencrypted?", "allow-unencrypted?", -1371919789);
-var KRa = new C(
-  null,
-  "retry-payload",
-  "retry-payload",
-  1026291019
-);
+var XTa = new C(null, "allow-unencrypted?", "allow-unencrypted?", -1371919789);
+var KRa = new C(null, "retry-payload", "retry-payload", 1026291019);
 var FF = new C(null, "discover-native", "discover-native", 1233632603);
 var Lma = new C(null, "mcs-media-failed-to-decrypt", "mcs-media-failed-to-decrypt", -23854001);
-var uGa = new C(null, "skip-local-emit?", "skip-local-emit?", -638819717);
+var xGa = new C(null, "skip-local-emit?", "skip-local-emit?", -638819717);
 var kBa = new C(null, "user-display-name", "user-display-name", -1647819634);
-var vTa = new C("paradise.shared.client.session-store", "save-shell-cache!", "paradise.shared.client.session-store/save-shell-cache!", 1294259469);
-var cSa = new C(null, "sup", "sup", -2039492346);
-var yTa = new C(
-  null,
-  "imported",
-  "imported",
-  -984378622
+var YTa = new C(
+  "paradise.shared.client.session-store",
+  "save-shell-cache!",
+  "paradise.shared.client.session-store/save-shell-cache!",
+  1294259469
 );
+var cSa = new C(null, "sup", "sup", -2039492346);
+var aUa = new C(null, "imported", "imported", -984378622);
 var tL = new C(null, "local-mentions", "local-mentions", -827122260);
-var ETa = new C("navigation.actions", "leave-space", "navigation.actions/leave-space", 2025567448);
-var aGa = new C(null, "mainAccessToken", "mainAccessToken", -587104181);
+var cUa = new C("navigation.actions", "leave-space", "navigation.actions/leave-space", 2025567448);
+var fGa = new C(null, "mainAccessToken", "mainAccessToken", -587104181);
 var Y2 = new C("room", "isSpam", "room/isSpam", 852855800);
 var nz = new C(null, "user-ids", "user-ids", -652076250);
 var fSa = new C(null, "allow-plus?", "allow-plus?", 1753479794);
-var ix = new C(null, "room-avatar", "room-avatar", 2144426044);
+var ix = new C(
+  null,
+  "room-avatar",
+  "room-avatar",
+  2144426044
+);
 var Yl = new C(null, "base-url", "base-url", 9540398);
 var tK = new C(null, "redirect", "redirect", -1975673286);
 var Sn = new C(null, "key", "key", -1516042587);
 var YD = new C(null, "notice", "notice", -1121239112);
 var Zca = new C(null, "signal", "signal", -1984951589);
 var Z2 = new Bc("cljs.core", "vector?", "cljs.core/vector?", -1550392028, null);
-var MTa = new C("dm", "open-with-user", "dm/open-with-user", -494273254);
+var dUa = new C("dm", "open-with-user", "dm/open-with-user", -494273254);
 var $2 = new C("stream", "space-orders", "stream/space-orders", 1382138919);
 var CA = new C(null, "emoji", "emoji", 1031230144);
-var a3 = new C(null, "str", "str", 1089608819);
+var a3 = new C(
+  null,
+  "str",
+  "str",
+  1089608819
+);
 var QRa = new C(null, "pinned", "pinned", -1216085339);
 var fia = new C(null, "format-inst-fn", "format-inst-fn", 518148350);
 var cG = new C("cljs.spec.alpha", "invalid", "cljs.spec.alpha/invalid", -1220295119);
@@ -58100,81 +58050,67 @@ var yQ = new C(null, "status_msg", "status_msg", 669815518);
 var zoa = new C(null, "is-dm", "is-dm", 2102295243);
 var $qa = new C(null, "not-sent-yet", "not-sent-yet", -290483917);
 var Gl = new C(null, "bytes", "bytes", 1175866680);
-var Wqa = new C(
-  null,
-  "current-version",
-  "current-version",
-  326454225
-);
+var Wqa = new C(null, "current-version", "current-version", 326454225);
 var VQ = new C(null, "layout", "layout", -2120940921);
 var UQ = new C(null, "sub", "sub", -2093760025);
-var XTa = new C(null, "settings", "settings", 1556144875);
+var iUa = new C(null, "settings", "settings", 1556144875);
 var b2 = new Bc(null, "if", "if", 1181717262, null);
-var YTa = new C(null, "canonical_alias", "canonical_alias", -1516847393);
+var nUa = new C(null, "canonical_alias", "canonical_alias", -1516847393);
 var $ya = new C(null, "unknown-list", "unknown-list", -427185234);
 var IKa = new C(null, "can-send-messages?", "can-send-messages?", 420934832);
 var Kt = new C(null, "!flush-timer", "!flush-timer", 41411382);
-var Vga = new C(null, "sum", "sum", 136986814);
-var aUa = new C(
-  "matrix-settings",
-  "get-account-data",
-  "matrix-settings/get-account-data",
-  -1805440123
+var Vga = new C(
+  null,
+  "sum",
+  "sum",
+  136986814
 );
+var OUa = new C("matrix-settings", "get-account-data", "matrix-settings/get-account-data", -1805440123);
 var c3 = new Bc("cljs.core", "some?", "cljs.core/some?", -440439360, null);
 var LO = new C(null, "upload-id", "upload-id", -698132438);
 var Qy = new C(null, "sender-profile", "sender-profile", -788258062);
-var cUa = new C("container.member-actions", "view-profile", "container.member-actions/view-profile", 416876933);
+var PUa = new C("container.member-actions", "view-profile", "container.member-actions/view-profile", 416876933);
 var $na = new C(null, "latest-edit-json", "latest-edit-json", -1300429402);
 var d3 = new C("directory", "via", "directory/via", -1457773717);
 var ooa = new C(null, "senders", "senders", -1545898913);
-var RK = new C(
-  null,
-  "notifs",
-  "notifs",
-  -416990971
-);
+var RK = new C(null, "notifs", "notifs", -416990971);
 var e3 = new C("engine-def", "assets", "engine-def/assets", -1278634631);
-var kKa = new C(null, "deletable?", "deletable?", 2134719819);
-var dUa = new C(null, "preset-vip", "preset-vip", -640196263);
+var oKa = new C(null, "deletable?", "deletable?", 2134719819);
+var TUa = new C(null, "preset-vip", "preset-vip", -640196263);
 var mMa = new Bc(null, "uuid", "uuid", -504564192, null);
-var JJa = new C(null, "dur", "dur", 1464522452);
-var uIa = new C(null, "thumbnail-source-map", "thumbnail-source-map", -506488363);
+var OJa = new C(null, "dur", "dur", 1464522452);
+var xIa = new C(null, "thumbnail-source-map", "thumbnail-source-map", -506488363);
 var gaa = new C(null, "dup", "dup", 556298533);
-var iJa = new C(null, "still-utd", "still-utd", 1523506546);
+var mJa = new C(null, "still-utd", "still-utd", 1523506546);
 var P = new C(null, "status", "status", -1997798413);
-var NI = new C(
-  null,
-  "server",
-  "server",
-  1499190120
-);
+var NI = new C(null, "server", "server", 1499190120);
 var eCa = new C("cljs.spec.alpha", "spec", "cljs.spec.alpha/spec", 1947137578);
 var pGa = new C(null, "user_id", "user_id", 993497112);
 var YRa = new C(null, "invite-code", "invite-code", -1465740024);
 var oMa = new C(null, "style", "style", -496642736);
 var f3 = new Bc("cljs.core", "integer?", "cljs.core/integer?", 1710697810, null);
-var iUa = new C(null, "leave-space", "leave-space", 1219527657);
+var YUa = new C(null, "leave-space", "leave-space", 1219527657);
 var g3 = new C("cljs.spec.alpha", "k", "cljs.spec.alpha/k", -1602615178);
-var h3 = new Bc(null, "items", "items", -1622480831, null);
-var aO = new C(
+var h3 = new Bc(
   null,
-  "threaded?",
-  "threaded?",
-  -1359611644
+  "items",
+  "items",
+  -1622480831,
+  null
 );
+var aO = new C(null, "threaded?", "threaded?", -1359611644);
 var xja = new C("dom", "revoke-object-url!", "dom/revoke-object-url!", -23454805);
 var i3 = new C("paradise.engine.spec", "login-mode", "paradise.engine.spec/login-mode", 2086941734);
 var j3 = new C("notif-toggle", "value", "notif-toggle/value", -275367424);
 var SP = new C(null, "card-bg", "card-bg", 491361671);
 var nga = new C(null, "with-state?", "with-state?", 1044523183);
-var nUa = new C("room-settings.matrix", "manage-emotes", "room-settings.matrix/manage-emotes", -763489815);
+var ZUa = new C("room-settings.matrix", "manage-emotes", "room-settings.matrix/manage-emotes", -763489815);
 var Fka = new C(null, "members-map", "members-map", 1132238494);
 var rSa = new C(null, "sub-id", "sub-id", -35437494);
 var oBa = new C(null, "message-like-with-type", "message-like-with-type", -311278887);
-var OUa = new C("matrix-settings", "deactivate-account", "matrix-settings/deactivate-account", -789248060);
+var aVa = new C("matrix-settings", "deactivate-account", "matrix-settings/deactivate-account", -789248060);
 var dSa = new C("stream", "status-msg", "stream/status-msg", 304323725);
-var PUa = new C("room-settings.matrix", "state-default", "room-settings.matrix/state-default", -979735259);
+var bVa = new C("room-settings.matrix", "state-default", "room-settings.matrix/state-default", -979735259);
 var Yaa = new C(null, "parallelism", "parallelism", -930922333);
 var k3 = new C(
   "paradise.engine.spec",
@@ -58189,18 +58125,23 @@ var PP = new C(null, "timezone", "timezone", 1831928099);
 var vSa = new C(null, "report", "report", 1394055010);
 var wSa = new C(null, "med", "med", -1154404524);
 var m3 = new C("copy-file", "from", "copy-file/from", 1126876552);
-var TUa = new C(null, "amount", "amount", 364489504);
-var YUa = new C(null, "hv-invited-desc", "hv-invited-desc", -811949514);
+var dVa = new C(null, "amount", "amount", 364489504);
+var eVa = new C(
+  null,
+  "hv-invited-desc",
+  "hv-invited-desc",
+  -811949514
+);
 var n3 = new C("paradise.engine.spec", "membership", "paradise.engine.spec/membership", 1238050365);
-var ZUa = new C(null, "preset-member", "preset-member", -796861754);
+var fVa = new C(null, "preset-member", "preset-member", -796861754);
 var kw = new C(null, "key-verification-key", "key-verification-key", 994769764);
 var o3 = new C("paradise.engine.spec", "member", "paradise.engine.spec/member", -575262304);
-var aVa = new C("room-settings.matrix", "manage-roles-desc", "room-settings.matrix/manage-roles-desc", 1548024957);
+var gVa = new C("room-settings.matrix", "manage-roles-desc", "room-settings.matrix/manage-roles-desc", 1548024957);
 var JP = new C(null, "room-meta", "room-meta", -1540086024);
 var BSa = new C(null, "high+++", "high+++", 2048295289);
 var lSa = new C(null, "qr-image", "qr-image", -564068088);
 var bR = new C("paradise.shared.client.session-store", "extract-nav-from-shell", "paradise.shared.client.session-store/extract-nav-from-shell", -298860961);
-var UIa = new C(null, "utd", "utd", -1720408125);
+var XIa = new C(null, "utd", "utd", -1720408125);
 var p3 = new C("paradise.engine.spec", "args-room-and-event", "paradise.engine.spec/args-room-and-event", -497984030);
 var mSa = new C("paradise.engine.spec", "args-member-options", "paradise.engine.spec/args-member-options", -1135244589);
 var hu = new C(null, "scope", "scope", -439358418);
@@ -58220,13 +58161,13 @@ var Am = new C(null, "doc-store", "doc-store", -582565623);
 var Qga = new C(null, "mad", "mad", -1963165801);
 var rpa = new C(null, "send-delayed-event", "send-delayed-event", -1778492843);
 var v3 = new C("directory", "topic", "directory/topic", 1413844450);
-var w3 = new C(null, "presences", "presences", 2123061338);
-var so = new C(
+var w3 = new C(
   null,
-  "map",
-  "map",
-  1371690461
+  "presences",
+  "presences",
+  2123061338
 );
+var so = new C(null, "map", "map", 1371690461);
 var Lla = new C(null, "initial-delay-ms", "initial-delay-ms", 1017039194);
 var Lo = new C(null, "max", "max", 61366548);
 var DP = new C(null, "mime", "mime", -1846414642);
@@ -58234,120 +58175,115 @@ var hr = new C(null, "uri", "uri", -774711847);
 var hJa = new C(null, "score", "score", -1963588780);
 var Aha = new C(null, "handled", "handled", 1889700151);
 var Tl = new C(null, "cancelled?", "cancelled?", -293098402);
-var bVa = new C(null, "no-servers", "no-servers", 1037854661);
+var kVa = new C(null, "no-servers", "no-servers", 1037854661);
 var GSa = new C(null, "doc", "doc", 1913296891);
-var Lea = new C(null, "readers", "readers", -2118263030);
-var bka = new C(
+var Lea = new C(
   null,
-  "quota",
-  "quota",
-  752709486
+  "readers",
+  "readers",
+  -2118263030
 );
+var bka = new C(null, "quota", "quota", 752709486);
 var dG = new C(null, "path", "path", -188191168);
-var dVa = new C(null, "preserve-attachments?", "preserve-attachments?", 707055245);
+var mVa = new C(null, "preserve-attachments?", "preserve-attachments?", 707055245);
 var x3 = new C("timeline", "sender-id", "timeline/sender-id", 1043828506);
 var IH = new C(null, "handler", "handler", -195596612);
 var pSa = new C(null, "gif-search", "gif-search", 622136152);
 var JSa = new C("paradise.shared.utils.helpers", "set-date-format!", "paradise.shared.utils.helpers/set-date-format!", 936551582);
-var y3 = new C("profile", "username", "profile/username", -1866329055);
-var z3 = new C(
-  "search-idx",
-  "enabled?",
-  "search-idx/enabled?",
-  1938710007
+var y3 = new C(
+  "profile",
+  "username",
+  "profile/username",
+  -1866329055
 );
+var z3 = new C("search-idx", "enabled?", "search-idx/enabled?", 1938710007);
 var A3 = new C("shadow-module", "exports", "shadow-module/exports", -1876615257);
 var kna = new C(null, "room-policy", "room-policy", -1133619116);
-var IFa = new C(null, "localMentionsCount", "localMentionsCount", -1000564642);
+var TFa = new C(null, "localMentionsCount", "localMentionsCount", -1000564642);
 var rqa = new C(null, "not-json", "not-json", 14874715);
 var B3 = new C(null, "room-types", "room-types", -1234661231);
 var kF = new C(null, "state-key", "state-key", 1501674933);
 var jv = new C(null, "max-pages", "max-pages", 1090635293);
-var qSa = new C(null, "fetch-room-config", "fetch-room-config", -1587580493);
-var eVa = new C("matrix-settings", "request-msisdn-token", "matrix-settings/request-msisdn-token", -2020016210);
+var qSa = new C(
+  null,
+  "fetch-room-config",
+  "fetch-room-config",
+  -1587580493
+);
+var pVa = new C("matrix-settings", "request-msisdn-token", "matrix-settings/request-msisdn-token", -2020016210);
 var BCa = new C(null, "max-count", "max-count", 1539185305);
 var tSa = new C(null, "dnd", "dnd", -1142621657);
 var Hpa = new C(null, "daily", "daily", -697831483);
-var fVa = new C("container.header", "start-call", "container.header/start-call", -1852968051);
+var qVa = new C("container.header", "start-call", "container.header/start-call", -1852968051);
 var dwa = new C(null, "missing-adapter", "missing-adapter", 1899416190);
-var gVa = new C("matrix-settings", "add-threepid", "matrix-settings/add-threepid", 467186562);
-var kVa = new C(
-  "navigation.actions",
-  "chat-view",
-  "navigation.actions/chat-view",
-  -1239149469
-);
-var lKa = new C(null, "allowed-spaces", "allowed-spaces", 546483884);
+var rVa = new C("matrix-settings", "add-threepid", "matrix-settings/add-threepid", 467186562);
+var vVa = new C("navigation.actions", "chat-view", "navigation.actions/chat-view", -1239149469);
+var pKa = new C(null, "allowed-spaces", "allowed-spaces", 546483884);
 var Zv = new C(null, "call-candidates", "call-candidates", 1820792004);
 var zSa = new C(null, "role-bitflags", "role-bitflags", -739660013);
 var lna = new C(null, "room-retention", "room-retention", -497262013);
 var lO = new C(null, "back", "back", -417520012);
 var C3 = new C("dm-pop", "is-dm?", "dm-pop/is-dm?", -959903282);
 var D3 = new C("directory", "online-count", "directory/online-count", 1550906544);
-var gra = new C(
-  null,
-  "itemtype",
-  "itemtype",
-  936515270
-);
-var mVa = new C(null, "jr-knock-desc", "jr-knock-desc", -935121115);
+var gra = new C(null, "itemtype", "itemtype", 936515270);
+var yVa = new C(null, "jr-knock-desc", "jr-knock-desc", -935121115);
 var CSa = new C("paradise.engine.spec", "engine-config", "paradise.engine.spec/engine-config", 378970505);
 var wza = new C(null, "trusted-private-chat", "trusted-private-chat", -23764707);
 var E3 = new C("paradise.shared.utils.helpers", "format-bytes", "paradise.shared.utils.helpers/format-bytes", -62386177);
 var jO = new C(null, "focus-obj", "focus-obj", -922539819);
 var DSa = new C(null, "show-visibility?", "show-visibility?", -207594523);
-var F3 = new C(
-  "stream",
-  "type",
-  "stream/type",
-  -1738203124
-);
-var pVa = new C(null, "threepids", "threepids", 1776067906);
+var F3 = new C("stream", "type", "stream/type", -1738203124);
+var zVa = new C(null, "threepids", "threepids", 1776067906);
 var iL = new C(null, "dms", "dms", -357244827);
 var rv = new C(null, "oldest-ts", "oldest-ts", -1255653884);
 var XE = new C(null, "emojis", "emojis", -2098458463);
 var nL = new C(null, "mutual-rooms", "mutual-rooms", 187362766);
-var YKa = new C(null, "required-rank", "required-rank", -944012401);
-var QKa = new C(null, "capability-preview", "capability-preview", -1944529483);
-var qVa = new C("navigation.actions", "copy-link", "navigation.actions/copy-link", -174418769);
+var pLa = new C(null, "required-rank", "required-rank", -944012401);
+var WKa = new C(null, "capability-preview", "capability-preview", -1944529483);
+var AVa = new C("navigation.actions", "copy-link", "navigation.actions/copy-link", -174418769);
 var Bp = new C(null, "sample", "sample", 79023601);
 var LN = new C(null, "p-handle", "p-handle", -1148939519);
 var Cha = new C(null, "disallowed", "disallowed", 544208344);
-var rVa = new C(null, "change-password-enabled?", "change-password-enabled?", -1718805893);
+var IVa = new C(null, "change-password-enabled?", "change-password-enabled?", -1718805893);
 var Hea = new Bc(null, "-Inf", "-Inf", -2123243689, null);
 var G3 = new C("room", "first-parent-id", "room/first-parent-id", 898330825);
 var WP = new C(null, "roles-panel", "roles-panel", -1763445826);
-var jMa = new C(null, "ban-mxc", "ban-mxc", 912653333);
+var sMa = new C(null, "ban-mxc", "ban-mxc", 912653333);
 var H3 = new C(null, "schema", "schema", -1582001791);
-var vVa = new C(null, "pack-name", "pack-name", 1086730248);
-var xy = new C(
+var PVa = new C(
   null,
-  "info",
-  "info",
-  -317069002
+  "pack-name",
+  "pack-name",
+  1086730248
 );
+var xy = new C(null, "info", "info", -317069002);
 var I3 = new C("thread", "latest-sender", "thread/latest-sender", 314023374);
-var yVa = new C(null, "encryption-label", "encryption-label", 919099861);
+var RVa = new C(null, "encryption-label", "encryption-label", 919099861);
 var MSa = new C(null, "status-messages", "status-messages", -1114696720);
 var zxa = new C(null, "previous-users", "previous-users", -1791711311);
 var Gca = new C(null, "total-bytes", "total-bytes", 1693967112);
 var EG = new C("cljs.spec.alpha", "describe", "cljs.spec.alpha/describe", 1883026911);
-var Uoa = new C(null, "is-name-ambiguous", "is-name-ambiguous", -2073613033);
-var zz = new C(
+var Uoa = new C(
   null,
-  "client-uri",
-  "client-uri",
-  -1589125470
+  "is-name-ambiguous",
+  "is-name-ambiguous",
+  -2073613033
 );
-var lJa = new C(null, "direct?", "direct?", -1562219166);
+var zz = new C(null, "client-uri", "client-uri", -1589125470);
+var oJa = new C(null, "direct?", "direct?", -1562219166);
 var NSa = new C(null, "test", "test", 577538877);
 var aTa = new C(null, "div", "div", 1057191632);
 var vt = new C(null, "avatar-url", "avatar-url", -1034626103);
-var zVa = new C(null, "join-rule-label", "join-rule-label", -1206776957);
+var TVa = new C(null, "join-rule-label", "join-rule-label", -1206776957);
 var J3 = new C("manifest", "deps-sym", "manifest/deps-sym", 1586869089);
 var ZE = new C(null, "reset", "reset", -800929946);
 var cTa = new C(null, "avatar-uri", "avatar-uri", -1454862388);
-var AVa = new C(null, "include_all_networks", "include_all_networks", -497051534);
+var UVa = new C(
+  null,
+  "include_all_networks",
+  "include_all_networks",
+  -497051534
+);
 var fda = new C("net", "set-auth-context!", "net/set-auth-context!", 1941963156);
 var uwa = new C(null, "invitation-accepted", "invitation-accepted", -2088683254);
 var qH = new C("cljs.spec.alpha", "amp", "cljs.spec.alpha/amp", 831147508);
@@ -58355,95 +58291,85 @@ var QSa = new C("notif-ev", "sender-name", "notif-ev/sender-name", 844070754);
 var Sw = new C(null, "rtc-decline", "rtc-decline", 2032919543);
 var K3 = new C("manifest", "author", "manifest/author", 1973876737);
 var yp = new C(null, "kind-filter", "kind-filter", 2030810915);
-var YCa = new C(
-  "paradise.engine.spec",
-  "timeline-batch",
-  "paradise.engine.spec/timeline-batch",
-  -286730416
-);
+var YCa = new C("paradise.engine.spec", "timeline-batch", "paradise.engine.spec/timeline-batch", -286730416);
 var fTa = new C("paradise.shared.utils.helpers", "memoized-sanitize", "paradise.shared.utils.helpers/memoized-sanitize", 1619666283);
-var wKa = new C("room-settings.matrix", "hv-invited", "room-settings.matrix/hv-invited", 14109198);
+var BKa = new C("room-settings.matrix", "hv-invited", "room-settings.matrix/hv-invited", 14109198);
 var RSa = new C(null, "paginate-timeline", "paginate-timeline", 1960277171);
 var SSa = new C(null, "get-home-filters", "get-home-filters", -1393335262);
-var hH = new C("cljs.spec.alpha", "alt", "cljs.spec.alpha/alt", 523685437);
-var IVa = new C(null, "room-settings", "room-settings", 2084156619);
-var USa = new C(
-  "stream",
-  "data",
-  "stream/data",
-  -902009409
+var hH = new C(
+  "cljs.spec.alpha",
+  "alt",
+  "cljs.spec.alpha/alt",
+  523685437
 );
+var aWa = new C(null, "room-settings", "room-settings", 2084156619);
+var USa = new C("stream", "data", "stream/data", -902009409);
 var L3 = new C("directory", "join-rule", "directory/join-rule", 1890051880);
-var PVa = new C("matrix-settings", "request-email-token", "matrix-settings/request-email-token", -2032250938);
+var bWa = new C("matrix-settings", "request-email-token", "matrix-settings/request-email-token", -2032250938);
 var ct = new C(null, "usage", "usage", -1583752910);
 var WSa = new C("paradise.engine.spec", "args-login-action", "paradise.engine.spec/args-login-action", 1473419192);
-var hw = new C(null, "key-verification-start", "key-verification-start", -1817912952);
-var mTa = new C(null, "friends", "friends", -127631374);
-var bJ = new C(
+var hw = new C(
   null,
-  "spaces",
-  "spaces",
-  365984563
+  "key-verification-start",
+  "key-verification-start",
+  -1817912952
 );
+var mTa = new C(null, "friends", "friends", -127631374);
+var bJ = new C(null, "spaces", "spaces", 365984563);
 var oG = new C(null, "keys-pred", "keys-pred", 858984739);
 var zq = new C(null, "uid", "uid", -1447769400);
 var M3 = new C("paradise.engine.spec", "capabilities", "paradise.engine.spec/capabilities", 1326632657);
 var tJ = new C(null, "passphrase", "passphrase", -1519291766);
 var Jwa = new C(null, "has-been-edited", "has-been-edited", -278019899);
 var nTa = new C(null, "recipientAvatars", "recipientAvatars", 370512968);
-var RVa = new C(null, "phone", "phone", -763596057);
+var dWa = new C(null, "phone", "phone", -763596057);
 var YSa = new C(null, "native-e2ee", "native-e2ee", -1538846785);
-var WK = new C(
-  null,
-  "is-mention?",
-  "is-mention?",
-  1926903724
-);
-var kFa = new C(null, "cancel!", "cancel!", -676538519);
+var WK = new C(null, "is-mention?", "is-mention?", 1926903724);
+var BFa = new C(null, "cancel!", "cancel!", -676538519);
 var mL = new C(null, "members", "members", 159001018);
 var jx = new C(null, "room-canonical-alias", "room-canonical-alias", 1474845198);
-var sKa = new C("room-settings.matrix", "jr-restricted", "room-settings.matrix/jr-restricted", -1113111510);
-var yKa = new C("room-settings.matrix", "hv-invited-desc", "room-settings.matrix/hv-invited-desc", -494259408);
-var QHa = new C(null, "lock", "lock", -488188066);
-var Vl = new C(null, "text", "text", -1790561697);
-var Lga = new C(
+var wKa = new C("room-settings.matrix", "jr-restricted", "room-settings.matrix/jr-restricted", -1113111510);
+var CKa = new C("room-settings.matrix", "hv-invited-desc", "room-settings.matrix/hv-invited-desc", -494259408);
+var bIa = new C(
   null,
-  "mad-sum",
-  "mad-sum",
-  -768606937
+  "lock",
+  "lock",
+  -488188066
 );
+var Vl = new C(null, "text", "text", -1790561697);
+var Lga = new C(null, "mad-sum", "mad-sum", -768606937);
 var qTa = new C("dom", "download-text!", "dom/download-text!", -1367689842);
 var ZSa = new C(null, "prompt", "prompt", -78109487);
 var DE = new C(null, "append", "append", -291298229);
 var Uw = new C(null, "custom", "custom", 340151948);
 var N3 = new C("timeline", "sender-avatar-decoration", "timeline/sender-avatar-decoration", 206615512);
 var $Sa = new C(null, "create-forum-thread", "create-forum-thread", -1770623305);
-var dNa = new C(null, "session-data", "session-data", -331584648);
-var mp = new C(null, "level", "level", 1290497552);
-var O3 = new C(
-  "auth-challenge-input",
-  "input-mode",
-  "auth-challenge-input/input-mode",
-  -1637589145
+var iNa = new C(
+  null,
+  "session-data",
+  "session-data",
+  -331584648
 );
+var mp = new C(null, "level", "level", 1290497552);
+var O3 = new C("auth-challenge-input", "input-mode", "auth-challenge-input/input-mode", -1637589145);
 var P3 = new C("session", "auth-media?", "session/auth-media?", 1006044202);
 var tTa = new C(null, "min-len", "min-len", -717560485);
 var bTa = new C(null, "fetch-room-security", "fetch-room-security", -373131939);
 var dTa = new C(null, "disabled?", "disabled?", -1523234181);
 var qha = new C(null, "wrapped-handler-fn", "wrapped-handler-fn", -1449520424);
 var vP = new C(null, "loaded?", "loaded?", -1108015206);
-var ZIa = new C(null, "root-sender-id", "root-sender-id", -1757721440);
-var zKa = new C(
-  "room-settings.matrix",
-  "hv-joined",
-  "room-settings.matrix/hv-joined",
-  162200613
-);
+var bJa = new C(null, "root-sender-id", "root-sender-id", -1757721440);
+var DKa = new C("room-settings.matrix", "hv-joined", "room-settings.matrix/hv-joined", 162200613);
 var eTa = new C("paradise.engine.spec", "ret-member-options", "paradise.engine.spec/ret-member-options", -297432300);
-var GFa = new C("paradise.engine.matrix.unreads", "order", "paradise.engine.matrix.unreads/order", 1751372892);
+var JFa = new C("paradise.engine.matrix.unreads", "order", "paradise.engine.matrix.unreads/order", 1751372892);
 var gTa = new C(null, "display-name-key", "display-name-key", -955036920);
 var Q3 = new C("notif", "default-mode", "notif/default-mode", 283645338);
-var TVa = new C(null, "box-shadow", "box-shadow", 1600206755);
+var iWa = new C(
+  null,
+  "box-shadow",
+  "box-shadow",
+  1600206755
+);
 var eha = new C(null, "rl-backp", "rl-backp", -226781703);
 var Pqa = new C(null, "user-deactivated", "user-deactivated", 621387526);
 var Pi = new C(null, "ancestors", "ancestors", -776045424);
@@ -58453,42 +58379,36 @@ var lt = new C(null, "title-key", "title-key", 830482796);
 var IN = new C(null, "focused", "focused", 1851572115);
 var iDa = new C(null, "encoder", "encoder", -1113127834);
 var lDa = new C(null, "asset-urls", "asset-urls", 181492287);
-var zTa = new C(null, "del", "del", 574975584);
-var ATa = new C(
-  "paradise.shared.utils.helpers",
-  "safe-lower",
-  "paradise.shared.utils.helpers/safe-lower",
-  -619297738
+var zTa = new C(
+  null,
+  "del",
+  "del",
+  574975584
 );
+var ATa = new C("paradise.shared.utils.helpers", "safe-lower", "paradise.shared.utils.helpers/safe-lower", -619297738);
 var LE = new C(null, "push-back", "push-back", 62794163);
 var sG = new C(null, "req-keys", "req-keys", 514319221);
-var UVa = new C(null, "50", "50", -510472304);
+var kWa = new C(null, "50", "50", -510472304);
 var S3 = new C("emote-pack", "data", "emote-pack/data", 636980209);
 var ZBa = new C(null, "init-after-content-load", "init-after-content-load", -2121656160);
 var Pz = new C(null, "heroes", "heroes", 18061061);
 var dga = new C(null, "disallow-spec", "disallow-spec", -16464308);
 var AEa = new C(null, "main", "main", -2117802661);
 var xKa = new C(null, "panels-edn", "panels-edn", 40444131);
-var vFa = new C(
-  null,
-  "open-url",
-  "open-url",
-  -1504173381
-);
+var EFa = new C(null, "open-url", "open-url", -1504173381);
 var zha = new C(null, "filtered", "filtered", -437499761);
 var CTa = new C(null, "table", "table", -564943036);
 var tN = new C(null, "modes", "modes", -1377787092);
 var DTa = new C("paradise.shared.utils.helpers", "resolve-dm-display", "paradise.shared.utils.helpers/resolve-dm-display", 578966075);
 var T3 = new C("home-filter", "kind", "home-filter/kind", 721108127);
-var U3 = new C("room", "timeout-until", "room/timeout-until", 1309685260);
-var jTa = new C(null, "search-room", "search-room", -1464812543);
-var Dfa = new Bc(
-  "taoensso.encore",
-  "name-filter",
-  "taoensso.encore/name-filter",
-  -2070485905,
-  null
+var U3 = new C(
+  "room",
+  "timeout-until",
+  "room/timeout-until",
+  1309685260
 );
+var jTa = new C(null, "search-room", "search-room", -1464812543);
+var Dfa = new Bc("taoensso.encore", "name-filter", "taoensso.encore/name-filter", -2070485905, null);
 var FTa = new C(null, "profile-effect", "profile-effect", -66581232);
 var AO = new C(null, "!mutex", "!mutex", 1788635472);
 var ewa = new C(null, "registered", "registered", -388600037);
@@ -58497,18 +58417,13 @@ var GTa = new C(null, "session-scoped?", "session-scoped?", -177611101);
 var yP = new C(null, "buffer-b64", "buffer-b64", -673272724);
 var Yna = new C(null, "model", "model", 331153215);
 var TM = new C(null, "overview", "overview", -435037267);
-var hoa = new C(
-  null,
-  "client-name",
-  "client-name",
-  1843891115
-);
+var hoa = new C(null, "client-name", "client-name", 1843891115);
 var V3 = new C("profile-field", "type", "profile-field/type", -992385678);
-var AKa = new C("room-settings.matrix", "hv-joined-desc", "room-settings.matrix/hv-joined-desc", 705429148);
+var FKa = new C("room-settings.matrix", "hv-joined-desc", "room-settings.matrix/hv-joined-desc", 705429148);
 var ZHa = new C(null, "keyword-fn", "keyword-fn", -64566675);
 var W3 = new C("room", "activeRoomCallParticipants", "room/activeRoomCallParticipants", 1825570433);
-var BJa = new C(null, "key_ops", "key_ops", 1295784859);
-var KLa = new C(null, "my-rank", "my-rank", -474952463);
+var GJa = new C(null, "key_ops", "key_ops", 1295784859);
+var bMa = new C(null, "my-rank", "my-rank", -474952463);
 var Foa = new C(null, "privileged-creators-role", "privileged-creators-role", 165427250);
 var kTa = new C(null, "knock-room", "knock-room", 331894904);
 var TG = new C(null, "into", "into", -150836029);
@@ -58519,12 +58434,7 @@ var ITa = new C(null, "badge", "badge", -1277997221);
 var bq = new C(null, "root-len", "root-len", -204417175);
 var JTa = new C(null, "low", "low", -1601362409);
 var Y3 = new C(null, "data-md", "data-md", 340139527);
-var Z3 = new C(
-  "auth-challenge",
-  "state",
-  "auth-challenge/state",
-  1554397707
-);
+var Z3 = new C("auth-challenge", "state", "auth-challenge/state", 1554397707);
 var lTa = new C(null, "bans", "bans", 1754336462);
 var Jo = new C(null, "inst", "inst", 645962501);
 var PTa = new C(null, "dm-peer-id", "dm-peer-id", -567980259);
@@ -58533,20 +58443,20 @@ var oTa = new C(null, "encoder-script", "encoder-script", -1597232586);
 var Ffa = new Bc(null, "namespace", "namespace", 1263021155, null);
 var Fga = new C("limiter", "peek", "limiter/peek", -383713453);
 var $3 = new C("space-unread", "mentions", "space-unread/mentions", 143712939);
-var aWa = new C(null, "key-count", "key-count", 1170618309);
-var bWa = new C(
-  "room-settings.matrix",
-  "send-messages",
-  "room-settings.matrix/send-messages",
-  -1393447245
-);
+var lWa = new C(null, "key-count", "key-count", 1170618309);
+var nWa = new C("room-settings.matrix", "send-messages", "room-settings.matrix/send-messages", -1393447245);
 var VTa = new C(null, "nameplate", "nameplate", 1511258584);
-var dWa = new C("room-settings.moderation", "manage-roles", "room-settings.moderation/manage-roles", 178602157);
+var rWa = new C("room-settings.moderation", "manage-roles", "room-settings.moderation/manage-roles", 178602157);
 var uTa = new C("stream", "participant-id", "stream/participant-id", -1954349355);
 var xv = new C(null, "hard-cap", "hard-cap", 2111521089);
-var Xea = new C(null, "loc", "loc", -584284901);
-var iWa = new C(null, "current-password", "current-password", -10574282);
-var mJa = new C(null, "search_term", "search_term", -1240303334);
+var Xea = new C(
+  null,
+  "loc",
+  "loc",
+  -584284901
+);
+var tWa = new C(null, "current-password", "current-password", -10574282);
+var qJa = new C(null, "search_term", "search_term", -1240303334);
 var $ga = new C(null, "name-filter", "name-filter", -205720878);
 var U = new C(null, "log", "log", -1595516004);
 var Jv = new C(null, "step-delay-ms", "step-delay-ms", -176960385);
@@ -58555,104 +58465,105 @@ var mFa = new C(null, "avatar-mxc", "avatar-mxc", -1812004007);
 var Wt = new C(null, "!event-count", "!event-count", -1493890644);
 var a4 = new C("session", "userId", "session/userId", -1468113663);
 var ru = new C(null, "emit-progress-fn", "emit-progress-fn", -1711850346);
-var wTa = new C(
-  "paradise.engine.spec",
-  "args-create-poll",
-  "paradise.engine.spec/args-create-poll",
-  1385346249
-);
+var wTa = new C("paradise.engine.spec", "args-create-poll", "paradise.engine.spec/args-create-poll", 1385346249);
+var uWa = new C(null, "og:description", "og:description", 2121562668);
 var b4 = new C("engine-config", "notifications", "engine-config/notifications", -711389178);
 var c4 = new C("session", "base-url", "session/base-url", -1759452764);
 var lma = new C(null, "app-bar", "app-bar", -1275042908);
 var iv = new C(null, "backfill", "backfill", 1178222076);
-var cNa = new C(null, "searchKey", "searchKey", 1779634634);
+var gNa = new C(
+  null,
+  "searchKey",
+  "searchKey",
+  1779634634
+);
 var d4 = new C("search-doc", "is-edited?", "search-doc/is-edited?", -2076711887);
 var eI = new C(null, "userId", "userId", 575594135);
 var Pma = new C(null, "mcs-media-not-clean", "mcs-media-not-clean", 52417637);
-var xTa = new C(
-  null,
-  "android",
-  "android",
-  -2084094573
-);
-var gNa = new C(null, "avatar?", "avatar?", -195115191);
+var xTa = new C(null, "android", "android", -2084094573);
+var rNa = new C(null, "avatar?", "avatar?", -195115191);
 var Moa = new C(null, "membership-change-reason", "membership-change-reason", -200352702);
 var MLa = new C(null, "validator", "validator", -1966190681);
 var e4 = new C("notif", "mode", "notif/mode", 616765851);
-var aFa = new C(null, "callback-url", "callback-url", -2640317);
+var nFa = new C(
+  null,
+  "callback-url",
+  "callback-url",
+  -2640317
+);
 var QR = new C(null, "parent-space-id", "parent-space-id", 768196513);
 var DO = new C(null, "room?", "room?", 630721779);
 var g4 = new C(null, "fetch-power-level-tags", "fetch-power-level-tags", 194766823);
-var kma = new C(
-  null,
-  "standard",
-  "standard",
-  -1769206695
-);
+var kma = new C(null, "standard", "standard", -1769206695);
 var xra = new C(null, "other-device-already-signed-in", "other-device-already-signed-in", -787935221);
-var kWa = new C(null, "preset-mod", "preset-mod", -1070632423);
+var vWa = new C(null, "preset-mod", "preset-mod", -1070632423);
 var Yoa = new C(null, "device-display-name", "device-display-name", -877991549);
-var Zna = new C(null, "original-json", "original-json", 747866952);
+var Zna = new C(
+  null,
+  "original-json",
+  "original-json",
+  747866952
+);
 var zCa = new Bc("cljs.core", "<=", "cljs.core/<=", 1677001748, null);
 var mDa = new C(null, "account-id", "account-id", -860833743);
 var h4 = new C("engine-def", "on-preload", "engine-def/on-preload", 1725719971);
 var bUa = new C("paradise.shared.utils.helpers", "revoke-object-url!", "paradise.shared.utils.helpers/revoke-object-url!", -1196217577);
 var BTa = new C(null, "normalized-match-room-name", "normalized-match-room-name", 1658050765);
 var FK = new C(null, "unreadMessagesCount", "unreadMessagesCount", -864746836);
-var yK = new C(null, "own-presence", "own-presence", 461874384);
+var sK = new C(null, "own-presence", "own-presence", 461874384);
 var i4 = new C("thread", "latest-ts", "thread/latest-ts", 706682222);
-var lWa = new C("container.header", "search", "container.header/search", -1643531956);
-var au = new C(
-  null,
-  "sender-avatar",
-  "sender-avatar",
-  -168661738
-);
+var wWa = new C("container.header", "search", "container.header/search", -1643531956);
+var au = new C(null, "sender-avatar", "sender-avatar", -168661738);
 var j4 = new C("room", "is-group-dm?", "room/is-group-dm?", 1473696026);
 var Xq = new C(null, "max-entries", "max-entries", -1907149195);
 var k4 = new C("member", "roles", "member/roles", 1213350820);
 var fra = new C(null, "message-like", "message-like", -548864652);
-var xNa = new C(null, "capacitor-mobile?", "capacitor-mobile?", 1805310439);
-var VIa = new C(null, "root-id", "root-id", 1294683809);
-var rJa = new C(null, "after_limit", "after_limit", 1253449907);
-var bm = new C(null, "nanos", "nanos", -1777059258);
-var RE = new C(
+var xNa = new C(
   null,
-  "all-messages",
-  "all-messages",
-  1339943545
+  "capacitor-mobile?",
+  "capacitor-mobile?",
+  1805310439
 );
+var YIa = new C(null, "root-id", "root-id", 1294683809);
+var uJa = new C(null, "after_limit", "after_limit", 1253449907);
+var bm = new C(null, "nanos", "nanos", -1777059258);
+var RE = new C(null, "all-messages", "all-messages", 1339943545);
 var HTa = new C("paradise.engine.spec", "unknown", "paradise.engine.spec/unknown", -258913673);
-var nWa = new C("social", "unblock-user", "social/unblock-user", 1346957040);
+var xWa = new C("social", "unblock-user", "social/unblock-user", 1346957040);
 var Tv = new C(null, "audio", "audio", 1819127321);
 var l4 = new C("room", "avatar-url", "room/avatar-url", -1006674192);
-var m4 = new C("paradise.engine.spec", "room-preview", "paradise.engine.spec/room-preview", 403273730);
+var m4 = new C(
+  "paradise.engine.spec",
+  "room-preview",
+  "paradise.engine.spec/room-preview",
+  403273730
+);
 var ADa = new C(null, "audit", "audit", -1046653260);
 var Vpa = new C(null, "bad-alias", "bad-alias", -2015743136);
-var n4 = new C(
-  "member",
-  "role-ids",
-  "member/role-ids",
-  -374378361
-);
+var n4 = new C("member", "role-ids", "member/role-ids", -374378361);
 var STa = new C(null, "get-media", "get-media", -1720331663);
 var TTa = new C("paradise.engine.spec", "args-vote-poll", "paradise.engine.spec/args-vote-poll", 438362529);
 var o4 = new Bc("cljs.core", ">=", "cljs.core/>=", 350096541, null);
 var p4 = new C("member", "presence", "member/presence", -500884167);
-var WI = new C(null, "rooms", "rooms", 1196158176);
+var WI = new C(
+  null,
+  "rooms",
+  "rooms",
+  1196158176
+);
 var ila = new C(null, "lim", "lim", 1172958742);
 var qx = new C(null, "room-pinned-events", "room-pinned-events", 1651917831);
 var xO = new C(null, "has-more?", "has-more?", -1528440566);
-var tKa = new C(
-  "room-settings.matrix",
-  "jr-restricted-desc",
-  "room-settings.matrix/jr-restricted-desc",
-  -1677823849
-);
+var yKa = new C("room-settings.matrix", "jr-restricted-desc", "room-settings.matrix/jr-restricted-desc", -1677823849);
 var $pa = new C(null, "cannot-overwrite-media", "cannot-overwrite-media", -915618997);
 var Dy = new C(null, "canonical-alias", "canonical-alias", 621999736);
 var Hwa = new C(null, "not-implemented", "not-implemented", 1918806714);
-var uu = new C(null, "cp-cache", "cp-cache", -1755870477);
+var uu = new C(
+  null,
+  "cp-cache",
+  "cp-cache",
+  -1755870477
+);
 var $t = new C(null, "msg-tag", "msg-tag", -1691437965);
 var UTa = new C(null, "register-pusher", "register-pusher", -1754466752);
 var Bo = new C(null, "namespaced-map", "namespaced-map", 1235665380);
@@ -58661,64 +58572,74 @@ var q4 = new C(null, "supports-packs?", "supports-packs?", -1309837267);
 var WTa = new C(null, "get-member-options", "get-member-options", -493963187);
 var r4 = new C("directory", "id", "directory/id", -203502649);
 var wO = new C(null, "threads", "threads", -1717798734);
-var rWa = new C(null, "backup-enabled?", "backup-enabled?", -1155338911);
-var s4 = new C("manifest", "path", "manifest/path", -318571505);
-var oUa = new C(
-  "paradise.shared.utils.helpers",
-  "first-non-blank",
-  "paradise.shared.utils.helpers/first-non-blank",
-  1816541364
+var CWa = new C(
+  null,
+  "backup-enabled?",
+  "backup-enabled?",
+  -1155338911
 );
+var s4 = new C("manifest", "path", "manifest/path", -318571505);
+var oUa = new C("paradise.shared.utils.helpers", "first-non-blank", "paradise.shared.utils.helpers/first-non-blank", 1816541364);
 var t4 = new C("manifest", "module-id", "manifest/module-id", 264631560);
 var Lya = new C(null, "invalid-media-info", "invalid-media-info", -220342719);
-var tWa = new C("paradise.media.session", "default", "paradise.media.session/default", 1136703149);
-var Yma = new C(null, "mcs-media-request-failed", "mcs-media-request-failed", -1664733506);
+var EWa = new C("paradise.media.session", "default", "paradise.media.session/default", 1136703149);
+var Yma = new C(
+  null,
+  "mcs-media-request-failed",
+  "mcs-media-request-failed",
+  -1664733506
+);
 var ZTa = new C(null, "actions", "actions", -812656882);
 var $Ta = new C("stream", "space-unreads", "stream/space-unreads", 335565838);
 var OBa = new C(null, "acquire-capabilities", "acquire-capabilities", 1594416497);
 var MUa = new C("paradise.shared.utils.helpers", "extract-first-url", "paradise.shared.utils.helpers/extract-first-url", -312668456);
 var u4 = new C("stream", "loading?", "stream/loading?", -1135110231);
-var CIa = new C(null, "raw-inner", "raw-inner", 767088510);
+var GIa = new C(null, "raw-inner", "raw-inner", 767088510);
 var Tqa = new C(null, "weak-password", "weak-password", 890245550);
-var NUa = new C(null, "low-", "low-", 1453123823);
+var NUa = new C(
+  null,
+  "low-",
+  "low-",
+  1453123823
+);
 var IL = new C(null, "key-array", "key-array", 405886463);
 var v4 = new C("engine-def", "capabilities", "engine-def/capabilities", -1544871221);
-var w4 = new C(
-  "search-doc",
-  "sender-name",
-  "search-doc/sender-name",
-  -1053226435
-);
+var w4 = new C("search-doc", "sender-name", "search-doc/sender-name", -1053226435);
 var toa = new C(null, "fully-read-event-id", "fully-read-event-id", -915479259);
-var uWa = new C("room-settings.matrix", "ban-members", "room-settings.matrix/ban-members", -1413810449);
+var FWa = new C("room-settings.matrix", "ban-members", "room-settings.matrix/ban-members", -1413810449);
 var Xda = new C(null, "index-name", "index-name", -297122515);
-var vWa = new C("container.member-actions", "message", "container.member-actions/message", -74548571);
+var GWa = new C(
+  "container.member-actions",
+  "message",
+  "container.member-actions/message",
+  -74548571
+);
 var xp = new C(null, "id-filter", "id-filter", -572281277);
 var x4 = new C("calling", "native-e2ee", "calling/native-e2ee", -2053900037);
 var QUa = new C("hex", "insecure", "hex/insecure", -1411913130);
-var FFa = new C(null, "bytes-base64", "bytes-base64", 97498561);
+var IFa = new C(null, "bytes-base64", "bytes-base64", 97498561);
 var rB = new C(null, "total", "total", 1916810418);
-var xIa = new C(null, "vote-counts", "vote-counts", -1589606836);
+var AIa = new C(null, "vote-counts", "vote-counts", -1589606836);
 var RUa = new C(null, "reply-quote", "reply-quote", -549314817);
 var jl = new C(null, "pathname", "pathname", -1420497528);
 var y4 = new C("timeline", "read-by", "timeline/read-by", -121009334);
-var nFa = new C(null, "connecting", "connecting", -1347943866);
+var CFa = new C(null, "connecting", "connecting", -1347943866);
 var z4 = new C("stream", "spaces", "stream/spaces", 1525558451);
 var Qpa = new C(null, "olm-v1-curve25519-aes-sha2", "olm-v1-curve25519-aes-sha2", -94265132);
 var ODa = new C(null, "rooms-unfiltered-cache", "rooms-unfiltered-cache", -1181620186);
-var wWa = new C(null, "no-rooms", "no-rooms", -1846790640);
+var JWa = new C(null, "no-rooms", "no-rooms", -1846790640);
 var eUa = new C("stream", "status", "stream/status", 2110969203);
 var rs = new C(null, "target", "target", 253001721);
 var fUa = new C(null, "is-owner?", "is-owner?", -634904905);
 var VUa = new C(null, "nil", "nil", 99600501);
 var ow = new C(null, "poll-start", "poll-start", 1611015646);
 var hUa = new C(null, "redaction", "redaction", -1724903642);
-var oKa = new C("room-settings.matrix", "jr-public", "room-settings.matrix/jr-public", 133420462);
+var sKa = new C("room-settings.matrix", "jr-public", "room-settings.matrix/jr-public", 133420462);
 var uS = new C(null, "images", "images", 1757475080);
 var zx = new C(null, "room-name", "room-name", 2027339575);
-var xWa = new C("room", "fetch-pinned-events", "room/fetch-pinned-events", -204515981);
+var KWa = new C("room", "fetch-pinned-events", "room/fetch-pinned-events", -204515981);
 var jUa = new Bc("paradise.engine.spec", "valid-statuses", "paradise.engine.spec/valid-statuses", -187237068, null);
-var EJa = new C(null, "ext", "ext", -996964541);
+var IJa = new C(null, "ext", "ext", -996964541);
 var Bu = new C(null, "newest-ts", "newest-ts", 498727202);
 var Tma = new C(null, "mcs-mime-type-forbidden", "mcs-mime-type-forbidden", 1307966235);
 var B4 = new C("search-doc", "ts", "search-doc/ts", -1745657955);
@@ -58727,43 +58648,54 @@ var fw = new C(null, "image", "image", -58725096);
 var mUa = new C(null, "pattern", "pattern", 242135423);
 var C4 = new C("creation-options", "room-types", "creation-options/room-types", 459543105);
 var Yn = new C(null, "reader-exception", "reader-exception", -1938323098);
-var Pw = new C(null, "call-notify", "call-notify", -737127367);
-var gA = new C(null, "device-id", "device-id", 1535359525);
-var FKa = new C("room-settings.roles", "lead", "room-settings.roles/lead", -104712517);
-var PNa = new C(
+var Pw = new C(
   null,
-  "capacitor?",
-  "capacitor?",
-  1404459943
+  "call-notify",
+  "call-notify",
+  -737127367
 );
-var CWa = new C("container.header", "member-list", "container.header/member-list", -345241512);
+var gA = new C(null, "device-id", "device-id", 1535359525);
+var LKa = new C("room-settings.roles", "lead", "room-settings.roles/lead", -104712517);
+var PNa = new C(null, "capacitor?", "capacitor?", 1404459943);
+var MWa = new C("container.header", "member-list", "container.header/member-list", -345241512);
 var D4 = new C("room", "unreadNotificationsCount", "room/unreadNotificationsCount", 342087880);
-var mIa = new C(null, "topic-label-key", "topic-label-key", 78098769);
+var pIa = new C(null, "topic-label-key", "topic-label-key", 78098769);
 var zt = new C(null, "db-name", "db-name", 1157928745);
-var Xy = new C(null, "thumbnail-info", "thumbnail-info", 261121913);
-var vLa = new C(null, "choice-cards", "choice-cards", 532563485);
-var nKa = new C("room-settings.matrix", "jr-invite-desc", "room-settings.matrix/jr-invite-desc", -12213236);
+var Xy = new C(
+  null,
+  "thumbnail-info",
+  "thumbnail-info",
+  261121913
+);
+var FLa = new C(null, "choice-cards", "choice-cards", 532563485);
+var rKa = new C("room-settings.matrix", "jr-invite-desc", "room-settings.matrix/jr-invite-desc", -12213236);
 var sUa = new C(null, "registry-key", "registry-key", -1128363419);
 var tUa = new C("stream", "state", "stream/state", 1051019533);
 var jI = new C(null, "get-i18n", "get-i18n", 641867071);
 var uUa = new C("stream", "first-parent-id", "stream/first-parent-id", -85246332);
 var uz = new C(null, "reactions", "reactions", 2029850654);
-var EWa = new C("rooms", "knock", "rooms/knock", -1647829115);
+var NWa = new C(
+  "rooms",
+  "knock",
+  "rooms/knock",
+  -1647829115
+);
 var Iwa = new C(null, "poll", "poll", 316467951);
 var hga = new C(null, "spec", "spec", 347520401);
 var E4 = new C("arg", "user-id", "arg/user-id", -206779741);
-var FWa = new C(
-  null,
-  "delete-space",
-  "delete-space",
-  705890002
-);
+var OWa = new C(null, "delete-space", "delete-space", 705890002);
 var SUa = new C(null, "teardown-widget", "teardown-widget", -1978737835);
 var qG = new C(null, "req-specs", "req-specs", 553962313);
-var GWa = new C("rooms", "join", "rooms/join", -613473578);
+var RWa = new C("rooms", "join", "rooms/join", -613473578);
 var F4 = new C(null, "from", "from", 1815293044);
 var hVa = new C(null, "is-favourite?", "is-favourite?", -1688102864);
-var G4 = new Bc("cljs.core", "map", "cljs.core/map", -338988913, null);
+var G4 = new Bc(
+  "cljs.core",
+  "map",
+  "cljs.core/map",
+  -338988913,
+  null
+);
 var vp = new C(null, "priority", "priority", 1431093715);
 var OO = new C(null, "file-count", "file-count", 1062407070);
 var H4 = new C(null, "supports-group-dm?", "supports-group-dm?", -2126673475);
@@ -58771,24 +58703,24 @@ var iVa = new C(null, "nil-on-non-pos?", "nil-on-non-pos?", 167435783);
 var I4 = new C(null, "is-friend?", "is-friend?", 1704522365);
 var Zqa = new C(null, "current", "current", -1088038603);
 var UUa = new C(null, "thumbnail-template", "thumbnail-template", 1097619862);
-var FJ = new C(null, "home-filters", "home-filters", -52389334);
-var rma = new C(null, "join-existing-dm", "join-existing-dm", -1440302048);
+var CJ = new C(null, "home-filters", "home-filters", -52389334);
+var rma = new C(
+  null,
+  "join-existing-dm",
+  "join-existing-dm",
+  -1440302048
+);
 var J4 = new C("thread", "thread-id", "thread/thread-id", 2034424016);
 var K4 = new C(null, "answer-ids", "answer-ids", -160071263);
-var WUa = new C(
-  null,
-  "set-member-nickname",
-  "set-member-nickname",
-  -1136126656
-);
+var WUa = new C(null, "set-member-nickname", "set-member-nickname", -1136126656);
 var L4 = new C("login-field", "action-id", "login-field/action-id", -2075712648);
 var tca = new C(null, "net", "net", 344042539);
 var oN = new C(null, "accent", "accent", -1826298468);
 var Kea = new Bc(null, "Inf", "Inf", 647172781, null);
 var XUa = new C(null, "get-event", "get-event", -169118051);
-var JWa = new C(null, "p256dh", "p256dh", -108685062);
+var VWa = new C(null, "p256dh", "p256dh", -108685062);
 var js = new C(null, "class", "class", -2030961996);
-var KWa = new C(null, "alert", "alert", -571950580);
+var WWa = new C(null, "alert", "alert", -571950580);
 var eba = new C(null, "port", "port", 1534937262);
 var UA = new C(null, "index", "index", -1531685915);
 var $Ua = new C(null, "expires-at", "expires-at", 1654982210);
@@ -58796,15 +58728,15 @@ var YN = new C(null, "grid-template-columns", "grid-template-columns", -59411213
 var M4 = new C("room", "notification-count", "room/notification-count", 1367639876);
 var Zi = new C(null, "default", "default", -1987822328);
 var rea = new C(null, "ex-kind", "ex-kind", 1581199296);
-var DK = new C(null, "unreadNotificationsCount", "unreadNotificationsCount", 340867547);
-var MWa = new C(null, "request-id", "request-id", -985684093);
-var uya = new C(null, "infinite", "infinite", -121292194);
-var NWa = new C(
+var DK = new C(
   null,
-  "hybrid",
-  "hybrid",
-  -1594229919
+  "unreadNotificationsCount",
+  "unreadNotificationsCount",
+  340867547
 );
+var ZWa = new C(null, "request-id", "request-id", -985684093);
+var uya = new C(null, "infinite", "infinite", -121292194);
+var cXa = new C(null, "hybrid", "hybrid", -1594229919);
 var Soa = new C(null, "is-service-member", "is-service-member", -923859481);
 var N4 = new Bc("cljs.spec.alpha", "valid?", "cljs.spec.alpha/valid?", -142132235, null);
 var Nxa = new C(null, "invalid-ipv6-address", "invalid-ipv6-address", -747391487);
@@ -58812,271 +58744,257 @@ var O4 = new C("paradise.engine.spec", "capability", "paradise.engine.spec/capab
 var Npa = new C(null, "backing-up", "backing-up", 152600401);
 var pI = new C(null, "dictionary-edn", "dictionary-edn", -1720960218);
 var P4 = new C(null, "drafts", "drafts", 1523624562);
-var Q4 = new C(
-  "auth-challenge",
-  "account-name",
-  "auth-challenge/account-name",
-  593085676
-);
+var Q4 = new C("auth-challenge", "account-name", "auth-challenge/account-name", 593085676);
 var kO = new C(null, "forward", "forward", -557345303);
 var cVa = new C("call", "request-sfu-token", "call/request-sfu-token", -522372820);
 var wL = new C(null, "latestEventMeta", "latestEventMeta", 796107676);
-var PHa = new C("room-settings", "permissions-desc", "room-settings/permissions-desc", -1827955866);
+var aIa = new C("room-settings", "permissions-desc", "room-settings/permissions-desc", -1827955866);
 var PL = new C(null, "err", "err", -2089457205);
 var Apa = new C(null, "sliding-sync", "sliding-sync", 1016421126);
 var yAa = new C(null, "automatic", "automatic", 104479799);
-var OE = new C(
-  null,
-  "insert",
-  "insert",
-  1286475395
-);
+var OE = new C(null, "insert", "insert", 1286475395);
 var R4 = new C("timeline", "content", "timeline/content", -2068274119);
 var hGa = new C(null, "canSendMessages", "canSendMessages", -268948747);
 var NG = new C("cljs.spec.alpha", "kfn", "cljs.spec.alpha/kfn", 672643897);
 var S4 = new C("timeline", "sender-clan-tag", "timeline/sender-clan-tag", 853531102);
-var T4 = new C("paradise.engine.spec", "room-notification-settings", "paradise.engine.spec/room-notification-settings", -1245084329);
-var OWa = new C(null, "banner?", "banner?", 1923269429);
-var kha = new C(null, "when-fn", "when-fn", -57616971);
-var U4 = new C(
-  "room",
-  "dm-peer-id",
-  "room/dm-peer-id",
-  -572665868
+var T4 = new C(
+  "paradise.engine.spec",
+  "room-notification-settings",
+  "paradise.engine.spec/room-notification-settings",
+  -1245084329
 );
-var RWa = new C(null, "data-channel", "data-channel", 229687792);
+var dXa = new C(null, "banner?", "banner?", 1923269429);
+var kha = new C(null, "when-fn", "when-fn", -57616971);
+var U4 = new C("room", "dm-peer-id", "room/dm-peer-id", -572665868);
+var gXa = new C(null, "data-channel", "data-channel", 229687792);
 var ega = new C(null, "nanoid", "nanoid", -90964628);
-var VWa = new C(null, "kick-members", "kick-members", -1625876421);
+var iXa = new C(null, "kick-members", "kick-members", -1625876421);
 var sL = new C(null, "mutual-friends", "mutual-friends", -212578277);
 var Jw = new C(null, "sticker", "sticker", -1721688125);
-var WWa = new C("matrix-settings", "push-encrypted-settings", "matrix-settings/push-encrypted-settings", 926210647);
-var ipa = new C(null, "report-utds", "report-utds", -1473244312);
-var jVa = new C(
-  null,
-  "set-media-session",
-  "set-media-session",
-  359273611
+var jXa = new C(
+  "matrix-settings",
+  "push-encrypted-settings",
+  "matrix-settings/push-encrypted-settings",
+  926210647
 );
+var ipa = new C(null, "report-utds", "report-utds", -1473244312);
+var jVa = new C(null, "set-media-session", "set-media-session", 359273611);
 var st = new C(null, "is-dm?", "is-dm?", -107814241);
-var ZWa = new C(null, "background", "background", -863952629);
+var lXa = new C(null, "background", "background", -863952629);
 var hx = new C(null, "content", "content", 15833224);
 var lVa = new C(null, "sender-display-name-style", "sender-display-name-style", 836485461);
 var bQ = new C(null, "editable?", "editable?", -1805477333);
-var V4 = new C("member", "status-msg", "member/status-msg", 51566947);
+var V4 = new C(
+  "member",
+  "status-msg",
+  "member/status-msg",
+  51566947
+);
 var W4 = new C("home-filter", "id", "home-filter/id", 872055342);
-var cXa = new C(null, "total_room_count_estimate", "total_room_count_estimate", 448216416);
+var mXa = new C(null, "total_room_count_estimate", "total_room_count_estimate", 448216416);
 var H0 = new C(null, "nav", "nav", 719540477);
 var nVa = new Bc("cljs.core", "nil?", "cljs.core/nil?", 945071861, null);
 var oVa = new Bc(null, "non-blank-string?", "non-blank-string?", 1234265440, null);
 var X4 = new C("dm-pop", "is-group-dm?", "dm-pop/is-group-dm?", -1487828276);
 var Vqa = new C(null, "wrong-room-keys-version", "wrong-room-keys-version", -1611557486);
-var Wia = new C(null, "data-emote-uri", "data-emote-uri", -986764986);
+var Wia = new C(
+  null,
+  "data-emote-uri",
+  "data-emote-uri",
+  -986764986
+);
 var Cqa = new C(null, "threepid-not-found", "threepid-not-found", -1192975126);
 var lo = new C(null, "eof", "eof", -489063237);
-var UBa = new C(
-  null,
-  "manual",
-  "manual",
-  -237370608
-);
-var OMa = new C(null, "refreshToken", "refreshToken", -1274875461);
+var UBa = new C(null, "manual", "manual", -237370608);
+var cNa = new C(null, "refreshToken", "refreshToken", -1274875461);
 var yz = new C(null, "redirect-uri", "redirect-uri", 374475842);
 var LBa = new C(null, "did-finish", "did-finish", -73408805);
-var dXa = new C(null, "placeholder-users", "placeholder-users", 1688690432);
-var vIa = new C(null, "end-ts", "end-ts", -249708060);
-var gXa = new C(null, "access-heading", "access-heading", -530391842);
-var iXa = new C(null, "target-space-id", "target-space-id", -2071154759);
-var FVa = new C(
-  "paradise.shared.utils.helpers",
-  "clamp01",
-  "paradise.shared.utils.helpers/clamp01",
-  1935598362
-);
+var I0 = new C("paradise.shared.client.session-store", "slim-url-preview", "paradise.shared.client.session-store/slim-url-preview", -1266463797);
+var sXa = new C(null, "placeholder-users", "placeholder-users", 1688690432);
+var yIa = new C(null, "end-ts", "end-ts", -249708060);
+var yXa = new C(null, "access-heading", "access-heading", -530391842);
+var IXa = new C(null, "target-space-id", "target-space-id", -2071154759);
+var FVa = new C("paradise.shared.utils.helpers", "clamp01", "paradise.shared.utils.helpers/clamp01", 1935598362);
 var Y4 = new C("paradise.shared.utils.helpers", "deep-merge", "paradise.shared.utils.helpers/deep-merge", -307607813);
 var sVa = new C(null, "checkbox", "checkbox", 1612615655);
-var rt = new C(null, "subtitle-key", "subtitle-key", 2028002);
-var yGa = new C(null, "isMention", "isMention", -1505882936);
+var rt = new C(
+  null,
+  "subtitle-key",
+  "subtitle-key",
+  2028002
+);
+var CGa = new C(null, "isMention", "isMention", -1505882936);
 var or = new C(null, "data-mx-bg-color", "data-mx-bg-color", 1074676266);
 var Z4 = new C(null, "handle-atom", "handle-atom", 1268239815);
 var hG = new C(null, "req-un", "req-un", 1074571008);
 var Mk = new C(null, "env", "env", -1815813235);
-var tVa = new C(
-  null,
-  "join-room",
-  "join-room",
-  -1262893833
-);
+var tVa = new C(null, "join-room", "join-room", -1262893833);
 var uVa = new C(null, "sound", "sound", -2127407070);
 var wA = new C(null, "reason", "reason", -2070751759);
-var JBa = new C(null, "did-receive-verification-request", "did-receive-verification-request", 230851621);
+var JBa = new C(
+  null,
+  "did-receive-verification-request",
+  "did-receive-verification-request",
+  230851621
+);
 var JVa = new C("paradise.shared.utils.helpers", "date-day-key", "paradise.shared.utils.helpers/date-day-key", 334188066);
 var MN = new C(null, "latest-avatar", "latest-avatar", -1211260682);
 var KVa = new C(null, "no-wrap?", "no-wrap?", 2080720814);
-var AGa = new C(null, "isActivityNotification", "isActivityNotification", -1883801197);
-var jXa = new C("matrix-settings", "fetch-e2ee-status", "matrix-settings/fetch-e2ee-status", -2126520464);
+var EGa = new C(null, "isActivityNotification", "isActivityNotification", -1883801197);
+var JXa = new C("matrix-settings", "fetch-e2ee-status", "matrix-settings/fetch-e2ee-status", -2126520464);
 var $4 = new C("search-doc", "sender-id", "search-doc/sender-id", -1847781908);
-var MVa = new C("paradise.shared.utils.helpers", "process-raw-event", "paradise.shared.utils.helpers/process-raw-event", 1361002117);
+var MVa = new C(
+  "paradise.shared.utils.helpers",
+  "process-raw-event",
+  "paradise.shared.utils.helpers/process-raw-event",
+  1361002117
+);
 var NVa = new C(null, "data-mx-pill", "data-mx-pill", -1636586584);
 var wVa = new C(null, "remove-pusher", "remove-pusher", 290794525);
 var RD = new C(null, "rules", "rules", 1198912366);
 var Oi = new C(null, "parents", "parents", -2027538891);
-var PE = new C(
-  null,
-  "truncate",
-  "truncate",
-  -1327322939
-);
+var PE = new C(null, "truncate", "truncate", -1327322939);
 var xVa = new C(null, "save-space-layout", "save-space-layout", -931635286);
 var QVa = new C(null, "data-mx-ping", "data-mx-ping", 1520768194);
-var lXa = new C(null, "no-e2ee", "no-e2ee", 179797567);
-var tJa = new C(null, "room_events", "room_events", 1926865836);
+var MXa = new C(null, "no-e2ee", "no-e2ee", 179797567);
+var wJa = new C(null, "room_events", "room_events", 1926865836);
 var Wn = new C(null, "terms", "terms", -1556977978);
 var EN = new C(null, "reply-count", "reply-count", 452851747);
-var mXa = new C(null, "send-attempt", "send-attempt", -152265992);
+var OXa = new C(null, "send-attempt", "send-attempt", -152265992);
 var Wv = new C(null, "call-invite", "call-invite", 658861617);
-var sXa = new C(
-  "rooms",
-  "mark-read",
-  "rooms/mark-read",
-  440638513
-);
+var PXa = new C("rooms", "mark-read", "rooms/mark-read", 440638513);
 var Lt = new C(null, "backend", "backend", -847489124);
 var a5 = new C("login-field", "type", "login-field/type", 1379630642);
-var b5 = new C("paradise.engine.spec", "args-room-id", "paradise.engine.spec/args-room-id", 324032932);
+var b5 = new C(
+  "paradise.engine.spec",
+  "args-room-id",
+  "paradise.engine.spec/args-room-id",
+  324032932
+);
 var BVa = new Bc(null, "symbol?", "symbol?", 1820680511, null);
 var c5 = new C(null, "supports-usage?", "supports-usage?", 1445872408);
 var CVa = new C(null, "non-left", "non-left", 562105627);
 var DVa = new C("paradise.engine.spec", "ret-creation-options", "paradise.engine.spec/ret-creation-options", -794184497);
-var XVa = new C(
-  null,
-  "online-count",
-  "online-count",
-  -1743778367
-);
+var XVa = new C(null, "online-count", "online-count", -1743778367);
 var Jx = new C(null, "space-child", "space-child", 1901383721);
-var bJa = new C(null, "target-gain", "target-gain", 493778863);
-var YEa = new C(null, "oauth-auth-data", "oauth-auth-data", -367112136);
+var gJa = new C(null, "target-gain", "target-gain", 493778863);
+var aFa = new C(
+  null,
+  "oauth-auth-data",
+  "oauth-auth-data",
+  -367112136
+);
 var YVa = new C("paradise.shared.utils.helpers", "format-shortcode", "paradise.shared.utils.helpers/format-shortcode", -1546930120);
 var tOa = new C(null, "ios-native?", "ios-native?", -226071439);
 var d5 = new C("search-doc", "id", "search-doc/id", -119406943);
 var $P = new C(null, "fields", "fields", -1932066230);
-var fna = new C(
-  null,
-  "withheld-by-sender",
-  "withheld-by-sender",
-  1108488368
-);
+var fna = new C(null, "withheld-by-sender", "withheld-by-sender", 1108488368);
 var foa = new C(null, "media-previews", "media-previews", -1419719686);
 var Pt = new C(null, "store-id", "store-id", -869340477);
-var bP = new C(null, "results", "results", -1134170113);
-var EVa = new C(null, "gif-favorite-toggle", "gif-favorite-toggle", 991853692);
-var I0 = new C("paradise.shared.client.session-store", "load-shell-cache", "paradise.shared.client.session-store/load-shell-cache", -29896784);
-var f5 = new C("space-unread", "highlight?", "space-unread/highlight?", -1452724479);
-var dQ = new C(
+var bP = new C(
   null,
-  "supports-password?",
-  "supports-password?",
-  222847497
+  "results",
+  "results",
+  -1134170113
 );
-var NMa = new C(null, "create-recovery-key", "create-recovery-key", -1779111456);
+var EVa = new C(null, "gif-favorite-toggle", "gif-favorite-toggle", 991853692);
+var e2 = new C("paradise.shared.client.session-store", "load-shell-cache", "paradise.shared.client.session-store/load-shell-cache", -29896784);
+var f5 = new C("space-unread", "highlight?", "space-unread/highlight?", -1452724479);
+var dQ = new C(null, "supports-password?", "supports-password?", 222847497);
+var VMa = new C(null, "create-recovery-key", "create-recovery-key", -1779111456);
 var LM = new C(null, "phase", "phase", 575722892);
-var Ula = new C(null, "send-notification-type", "send-notification-type", 1039102727);
+var Ula = new C(
+  null,
+  "send-notification-type",
+  "send-notification-type",
+  1039102727
+);
 var Ila = new C(null, "retry?", "retry?", -1054643849);
 var GVa = new C(null, "auth-media?", "auth-media?", -1238986348);
 var HVa = new C("paradise.engine.spec", "account-summary", "paradise.engine.spec/account-summary", 464154228);
 var Vn = new C(null, "phrases", "phrases", -942258995);
-var bI = new C(
-  null,
-  "select",
-  "select",
-  1147833503
-);
+var bI = new C(null, "select", "select", 1147833503);
 var Qwa = new C(null, "unable-to-decrypt", "unable-to-decrypt", -265594846);
 var g5 = new C("paradise.shared.utils.helpers", "clamp-int", "paradise.shared.utils.helpers/clamp-int", 1356075610);
 var xu = new C(null, "max-ts", "max-ts", -621325740);
-var VKa = new C(null, "action-label-key", "action-label-key", 1358673372);
-var OKa = new C(null, "default-new-role", "default-new-role", -1955540518);
-var yXa = new C(null, "backup-algo", "backup-algo", 298260790);
+var mLa = new C(null, "action-label-key", "action-label-key", 1358673372);
+var UKa = new C(null, "default-new-role", "default-new-role", -1955540518);
+var VXa = new C(null, "backup-algo", "backup-algo", 298260790);
 var wt = new C(null, "user-id", "user-id", -206822291);
-var Mha = new C(
-  null,
-  "last-only?",
-  "last-only?",
-  159474618
-);
+var Mha = new C(null, "last-only?", "last-only?", 159474618);
 var aoa = new C(null, "itemtypes", "itemtypes", 403881468);
 var h5 = new C("profile", "banner-color", "profile/banner-color", 785003938);
 var Cia = new C(null, "output-fn", "output-fn", 1600951539);
-var UKa = new C("room-settings.roles", "unlocked-heading", "room-settings.roles/unlocked-heading", -399591982);
-var GP = new C(null, "manage-roles", "manage-roles", -318052404);
-var BKa = new C("room-settings.matrix", "hv-world", "room-settings.matrix/hv-world", 904960217);
-var GMa = new C(null, "accepted", "accepted", -1953464374);
-var LVa = new C(
-  "paradise.engine.spec",
-  "search-doc",
-  "paradise.engine.spec/search-doc",
-  -355708256
+var YKa = new C(
+  "room-settings.roles",
+  "unlocked-heading",
+  "room-settings.roles/unlocked-heading",
+  -399591982
 );
+var GP = new C(null, "manage-roles", "manage-roles", -318052404);
+var GKa = new C("room-settings.matrix", "hv-world", "room-settings.matrix/hv-world", 904960217);
+var OMa = new C(null, "accepted", "accepted", -1953464374);
+var LVa = new C("paradise.engine.spec", "search-doc", "paradise.engine.spec/search-doc", -355708256);
 var OVa = new C(null, "show-history?", "show-history?", -947014265);
 var qE = new C(null, "incomplete", "incomplete", -998567478);
 var Ty = new C(null, "via", "via", -1904457336);
-var IXa = new C(null, "mxc", "mxc", -1573668754);
+var WXa = new C(null, "mxc", "mxc", -1573668754);
 var $N = new C(null, "upsert", "upsert", 1416724984);
 var Nma = new C(null, "m-unknown-token", "m-unknown-token", -868301938);
 var $M = new C(null, "private-receipts?", "private-receipts?", 524751114);
-var JXa = new C("navigation.actions", "invite-to", "navigation.actions/invite-to", 528392738);
+var ZXa = new C("navigation.actions", "invite-to", "navigation.actions/invite-to", 528392738);
 var gWa = new C(null, "high++", "high++", 2122734286);
-var hIa = new C(null, "members-count", "members-count", -1182131537);
+var kIa = new C(null, "members-count", "members-count", -1182131537);
 var SVa = new C(null, "relay-url", "relay-url", -1403536868);
 var UP = new C(null, "brightness", "brightness", 1067055820);
-var MXa = new C("room-settings.matrix", "invite-users", "room-settings.matrix/invite-users", -42626049);
+var $Xa = new C("room-settings.matrix", "invite-users", "room-settings.matrix/invite-users", -42626049);
 var HN = new C(null, "latest-body", "latest-body", -342736877);
 var oL = new C(null, "first-parent-id", "first-parent-id", 899411460);
 var rw = new C(null, "poll-response", "poll-response", 1864838817);
-var mma = new C(
-  null,
-  "start-call",
-  "start-call",
-  1364413031
-);
-var OXa = new C(null, "jr-restricted", "jr-restricted", -2003848400);
+var mma = new C(null, "start-call", "start-call", 1364413031);
+var bYa = new C(null, "jr-restricted", "jr-restricted", -2003848400);
 var VVa = new C(null, "remove-relationship", "remove-relationship", -1158920717);
 var WVa = new C(null, "send-typing", "send-typing", -1149565694);
 var CG = new C("cljs.spec.alpha", "kind-form", "cljs.spec.alpha/kind-form", -1047104697);
 var i5 = new C("notif", "modes", "notif/modes", -1876159396);
 var mWa = new C(null, "data-mx-maths", "data-mx-maths", 1027682551);
 var j5 = new C("paradise.engine.spec", "status", "paradise.engine.spec/status", 1577652707);
-var Ku = new C(
-  null,
-  "catchup-pending?",
-  "catchup-pending?",
-  30381546
-);
-var XJa = new C(null, "fallback-retries", "fallback-retries", -902867717);
+var Ku = new C(null, "catchup-pending?", "catchup-pending?", 30381546);
+var aKa = new C(null, "fallback-retries", "fallback-retries", -902867717);
 var cP = new C(null, "hashes", "hashes", -61686786);
 var Ov = new C(null, "header", "header", 119441134);
-var xA = new C(null, "driver", "driver", 1515263546);
+var xA = new C(
+  null,
+  "driver",
+  "driver",
+  1515263546
+);
 var k5 = new C("space-unread", "notif-count", "space-unread/notif-count", -1482032292);
 var ZVa = new C(null, "update-room-profile", "update-room-profile", 743175646);
 var XQ = new C(null, "accessToken", "accessToken", 1833707055);
 var oWa = new C(null, "script", "script", -1304443801);
-var jF = new C(
-  null,
-  "msg-like",
-  "msg-like",
-  724299619
-);
+var jF = new C(null, "msg-like", "msg-like", 724299619);
 var $Va = new C("stream", "key-array", "stream/key-array", 1354376831);
-var f1 = new C("paradise.shared.client.session-store", "slim-room-preview", "paradise.shared.client.session-store/slim-room-preview", -1132030719);
-var PXa = new C(null, "pushers", "pushers", -2017422517);
-var VXa = new C(null, "handle-set-media-session", "handle-set-media-session", 1992434447);
+var f1 = new C(
+  "paradise.shared.client.session-store",
+  "slim-room-preview",
+  "paradise.shared.client.session-store/slim-room-preview",
+  -1132030719
+);
+var dYa = new C(null, "pushers", "pushers", -2017422517);
+var hYa = new C(null, "handle-set-media-session", "handle-set-media-session", 1992434447);
 var Vka = new C(null, "cpKey", "cpKey", -155034353);
 var mga = new C(null, "allow-basic?", "allow-basic?", -810481502);
 var cA = new C(null, "raw-name", "raw-name", -792949665);
 var Xpa = new C(null, "bad-status", "bad-status", -634279725);
 var El = new C(null, "body", "body", -2049205669);
 var l5 = new C("shadow-module", "entries", "shadow-module/entries", 2118011134);
-var sWa = new C(null, "data-mx-spoiler", "data-mx-spoiler", -163299235);
+var sWa = new C(
+  null,
+  "data-mx-spoiler",
+  "data-mx-spoiler",
+  -163299235
+);
 var av = new C(null, "mode", "mode", 654403691);
 var m5 = new C("search-doc", "msg-tag", "search-doc/msg-tag", 1211754434);
 var qI = new C(null, "assets", "assets", 210278279);
@@ -59084,126 +59002,136 @@ var n5 = new C("auth-challenge", "avatar-url", "auth-challenge/avatar-url", 2620
 var cWa = new C(null, "invisible", "invisible", 810504226);
 var uA = new C(null, "read", "read", 1140058661);
 var ICa = new C(null, "distinct", "distinct", -1788879121);
-var WXa = new C(null, "duration-ms", "duration-ms", 1993555055);
+var jYa = new C(null, "duration-ms", "duration-ms", 1993555055);
 var Xn = new C(null, "lookup-tokens", "lookup-tokens", 790637775);
-var eIa = new C(null, "send-state", "send-state", -367028255);
+var eIa = new C(
+  null,
+  "send-state",
+  "send-state",
+  -367028255
+);
 var Eaa = new C(null, "fallback-impl", "fallback-impl", -1501286995);
 var Ln = new C(null, "name", "name", 1843675177);
-var vGa = new C(null, "vec", "vec", -657847931);
+var yGa = new C(null, "vec", "vec", -657847931);
 var o5 = new Bc(null, "map?", "map?", -1780568534, null);
 var eWa = new C(null, "set-presence", "set-presence", 2001641528);
 var p5 = new C("member", "avatar-border", "member/avatar-border", 1379969265);
 var rH = new C("cljs.spec.alpha", "pcat", "cljs.spec.alpha/pcat", 26406623);
 var ska = new C(null, "desc-args", "desc-args", -1280488806);
-var fWa = new C(null, "paginate-room-list", "paginate-room-list", 418302266);
+var fWa = new C(
+  null,
+  "paginate-room-list",
+  "paginate-room-list",
+  418302266
+);
 var hy = new C(null, "plain-text", "plain-text", 369463634);
 var dw = new C(null, "call-select-answer", "call-select-answer", 1397255900);
 var hWa = new Bc("paradise.engine.spec", "all-capabilities", "paradise.engine.spec/all-capabilities", 56522770, null);
-var zpa = new C(
-  null,
-  "well-known-deserialization-error",
-  "well-known-deserialization-error",
-  -381659378
-);
+var zpa = new C(null, "well-known-deserialization-error", "well-known-deserialization-error", -381659378);
 var q5 = new C("auth-challenge", "action-id", "auth-challenge/action-id", 1310555216);
 var Hi = new C(null, "keywordize-keys", "keywordize-keys", 1310784252);
-var yWa = new Bc(null, "inst", "inst", -2008473268, null);
+var yWa = new Bc(
+  null,
+  "inst",
+  "inst",
+  -2008473268,
+  null
+);
 var mk = new C(null, "msg", "msg", -1386103444);
 var IP = new C(null, "shortcode", "shortcode", 2072340497);
-var ZXa = new C(null, "typing?", "typing?", 1497474101);
+var kYa = new C(null, "typing?", "typing?", 1497474101);
 var jWa = new C("paradise.engine.spec", "shadow-module", "paradise.engine.spec/shadow-module", 313268222);
-var $Xa = new C(
-  null,
-  "invite-room",
-  "invite-room",
-  -2001921604
-);
+var mYa = new C(null, "invite-room", "invite-room", -2001921604);
 var Vz = new C(null, "call", "call", -519999866);
 var pr = new C(null, "data-color", "data-color", -1132407184);
-var bYa = new C("navigation.actions", "notification-settings", "navigation.actions/notification-settings", 1468125721);
+var rYa = new C(
+  "navigation.actions",
+  "notification-settings",
+  "navigation.actions/notification-settings",
+  1468125721
+);
 var lsa = new C(null, "check-code-cannot-be-sent", "check-code-cannot-be-sent", -1140982410);
 var vfa = new C(null, "hours", "hours", 58380855);
 var DWa = new C(null, "auth-fn", "auth-fn", -677285384);
 var zP = new C(null, "buffer", "buffer", 617295198);
-var LGa = new C(
-  null,
-  "org.matrix.msc3401.call.member",
-  "org.matrix.msc3401.call.member",
-  317268960
-);
+var OGa = new C(null, "org.matrix.msc3401.call.member", "org.matrix.msc3401.call.member", 317268960);
 var Rea = new C("truss", "ctx", "truss/ctx", -336831129);
 var xQ = new C(null, "banner-url", "banner-url", -1466915141);
 var Gz = new C(null, "kick", "kick", -1875581722);
-var Uv = new C(null, "call-answer", "call-answer", 146657188);
-var QMa = new C(null, "oauthData", "oauthData", -1107838400);
+var Uv = new C(
+  null,
+  "call-answer",
+  "call-answer",
+  146657188
+);
+var dNa = new C(null, "oauthData", "oauthData", -1107838400);
 var Mo = new C(null, "context", "context", -830191113);
 var Ema = new C(null, "not-encrypted", "not-encrypted", -1553407728);
 var r5 = new C("room", "dmPeerId", "room/dmPeerId", 1035222400);
 var yya = new C(null, "identity-violations", "identity-violations", -799130920);
-var dYa = new C(
-  null,
-  "access_token",
-  "access_token",
-  1591156073
-);
+var xYa = new C(null, "access_token", "access_token", 1591156073);
 var xla = new C(null, "latest-event-id", "latest-event-id", 373369978);
 var pWa = new C("notif-ev", "ts", "notif-ev/ts", -24452542);
-var pG = new C(null, "opt-keys", "opt-keys", 1262688261);
+var pG = new C(
+  null,
+  "opt-keys",
+  "opt-keys",
+  1262688261
+);
 var mD = new C(null, "cancelled", "cancelled", 488726224);
 var oz = new C(null, "msg-type", "msg-type", -2132567822);
 var t5 = new C("ban", "reason", "ban/reason", -2070857244);
-var bKa = new C(null, "resolved-user-id", "resolved-user-id", -1317446690);
+var fKa = new C(null, "resolved-user-id", "resolved-user-id", -1317446690);
 var vI = new C(null, "i18n", "i18n", -563422499);
-var qWa = new C(
-  "paradise.engine.spec",
-  "any",
-  "paradise.engine.spec/any",
-  1225336975
-);
-var hYa = new C(null, "modal-edit-title", "modal-edit-title", 1894555398);
+var qWa = new C("paradise.engine.spec", "any", "paradise.engine.spec/any", 1225336975);
+var yYa = new C(null, "modal-edit-title", "modal-edit-title", 1894555398);
 var Zoa = new C(null, "first-seen-timestamp", "first-seen-timestamp", 1218589348);
-var kL = new C(null, "local-notifs", "local-notifs", -1569211098);
+var kL = new C(
+  null,
+  "local-notifs",
+  "local-notifs",
+  -1569211098
+);
 var Nza = new C(null, "indices", "indices", -1218138343);
 var u5 = new C("auth-challenge", "title", "auth-challenge/title", 1528431725);
 var Ou = new C(null, "utd-ids", "utd-ids", 598375527);
-var OEa = new C(null, "vzl1", "vzl1", 1155779817);
-var jYa = new C(null, "submit_url", "submit_url", -998721256);
-var uG = new C(
-  null,
-  "pred-forms",
-  "pred-forms",
-  172611832
-);
-var kYa = new C(null, "ed25519-key", "ed25519-key", 1826182530);
+var WEa = new C(null, "vzl1", "vzl1", 1155779817);
+var zYa = new C(null, "submit_url", "submit_url", -998721256);
+var uG = new C(null, "pred-forms", "pred-forms", 172611832);
+var AYa = new C(null, "ed25519-key", "ed25519-key", 1826182530);
 var dt = new C(null, "val", "val", 128701612);
-var zya = new C(null, "cross-verification-required", "cross-verification-required", -563899604);
+var zya = new C(
+  null,
+  "cross-verification-required",
+  "cross-verification-required",
+  -563899604
+);
 var Fqa = new C(null, "unable-to-grant-join", "unable-to-grant-join", 44022874);
 var ura = new C(null, "unsupported-protocol", "unsupported-protocol", 1207042051);
 var ir = new C(null, "file-info", "file-info", 1492124461);
 var Pga = new C(null, "var", "var", -769682797);
-var mYa = new C(null, "has-ssss?", "has-ssss?", -1665595237);
-var rYa = new C(
-  "matrix-settings",
-  "verification-decline",
-  "matrix-settings/verification-decline",
-  421009796
-);
+var DYa = new C(null, "has-ssss?", "has-ssss?", -1665595237);
+var LYa = new C("matrix-settings", "verification-decline", "matrix-settings/verification-decline", 421009796);
 var Woa = new C(null, "num-joined-members", "num-joined-members", 1294746990);
-var ora = new C(null, "check-code-string", "check-code-string", -875177429);
-var FJa = new C(null, "sha256", "sha256", 1890611800);
-var xYa = new C("matrix-settings", "verification-cancel", "matrix-settings/verification-cancel", 2075220748);
-var Tn = new C(null, "norm-query", "norm-query", 886021826);
-var hKa = new C(null, "ignored_users", "ignored_users", -1626320465);
-var zWa = new Bc(
-  "cljs.core",
-  "let",
-  "cljs.core/let",
-  -308701135,
-  null
+var ora = new C(
+  null,
+  "check-code-string",
+  "check-code-string",
+  -875177429
 );
+var JJa = new C(null, "sha256", "sha256", 1890611800);
+var RYa = new C("matrix-settings", "verification-cancel", "matrix-settings/verification-cancel", 2075220748);
+var Tn = new C(null, "norm-query", "norm-query", 886021826);
+var lKa = new C(null, "ignored_users", "ignored_users", -1626320465);
+var zWa = new Bc("cljs.core", "let", "cljs.core/let", -308701135, null);
 var AWa = new C(null, "invites", "invites", 1962160761);
 var Sz = new C(null, "inviter", "inviter", -1845455858);
-var ypa = new C(null, "well-known-lookup-failed", "well-known-lookup-failed", -463950820);
+var ypa = new C(
+  null,
+  "well-known-lookup-failed",
+  "well-known-lookup-failed",
+  -463950820
+);
 var Zw = new C(null, "policy-rule-room", "policy-rule-room", 332266453);
 var BWa = new C(null, "cleanup-timeline", "cleanup-timeline", -610311582);
 var ua = new C(null, "flush-on-newline", "flush-on-newline", -151457939);
@@ -59211,204 +59139,208 @@ var hz = new C(null, "blurhash", "blurhash", 327726511);
 var v5 = new C("login-register", "action-id", "login-register/action-id", 1440430661);
 var Ok = new C(null, "caps", "caps", -183763072);
 var GB = new C(null, "invited", "invited", -1657625727);
-var yYa = new C(null, "flex-direction", "flex-direction", 364609438);
-var w5 = new C("directory", "invite-code", "directory/invite-code", -268259691);
-var zYa = new C("navigation.room-list.filters", "all", "navigation.room-list.filters/all", -1303188271);
-var AYa = new C("navigation.actions", "join-room", "navigation.actions/join-room", -458951662);
+var SYa = new C(null, "flex-direction", "flex-direction", 364609438);
+var w5 = new C(
+  "directory",
+  "invite-code",
+  "directory/invite-code",
+  -268259691
+);
+var hZa = new C("navigation.room-list.filters", "all", "navigation.room-list.filters/all", -1303188271);
+var oZa = new C("navigation.actions", "join-room", "navigation.actions/join-room", -458951662);
 var VD = new C(null, "profile", "profile", -545963874);
-var DYa = new C(null, "chat-bubble", "chat-bubble", -235349109);
+var sZa = new C(null, "chat-bubble", "chat-bubble", -235349109);
 var UWa = new C(null, "nil-on-neg?", "nil-on-neg?", -990153958);
 var Bqa = new C(null, "threepid-medium-not-supported", "threepid-medium-not-supported", -1753345393);
-var gI = new C(null, "get-asset-urls", "get-asset-urls", -47613597);
+var gI = new C(
+  null,
+  "get-asset-urls",
+  "get-asset-urls",
+  -47613597
+);
 var fu = new C(null, "all?", "all?", 1103779750);
 var x5 = new C("paradise.engine.spec", "dm-pop-item", "paradise.engine.spec/dm-pop-item", -791418825);
 var mla = new C(null, "format-hit-fn", "format-hit-fn", 1782752552);
 var HWa = new Bc("cljs.core", "name", "cljs.core/name", -260873443, null);
-var IWa = new C(
-  "call",
-  "fetch-soundboard",
-  "call/fetch-soundboard",
-  -2036433790
-);
+var IWa = new C("call", "fetch-soundboard", "call/fetch-soundboard", -2036433790);
 var XWa = new C(null, "timeout", "timeout", -318625318);
 var y5 = new C(null, "unread", "unread", -1950424572);
 var jxa = new C(null, "not-supported", "not-supported", 1913569354);
-var z5 = new C("directory", "server", "directory/server", 276575419);
+var z5 = new C(
+  "directory",
+  "server",
+  "directory/server",
+  276575419
+);
 var YWa = new C(null, "strong", "strong", 269529e3);
-var LYa = new C(null, "dispatch-many", "dispatch-many", 1077027922);
+var xZa = new C(null, "dispatch-many", "dispatch-many", 1077027922);
 var xt = new C(null, "display-name", "display-name", 694513143);
 var ZP = new C(null, "access", "access", 2027349272);
 var $Wa = new C(null, "member-count", "member-count", 753583042);
-var mEa = new C(
-  null,
-  "is-bold?",
-  "is-bold?",
-  -1091100906
-);
-var RYa = new C("ui", "open-modal", "ui/open-modal", 947789880);
+var mEa = new C(null, "is-bold?", "is-bold?", -1091100906);
+var yZa = new C("ui", "open-modal", "ui/open-modal", 947789880);
 var jga = new Bc(null, "rate-limiter-spec", "rate-limiter-spec", 1678589253, null);
-var bXa = new C(null, "!in-flight", "!in-flight", -37657047);
+var bXa = new C(
+  null,
+  "!in-flight",
+  "!in-flight",
+  -37657047
+);
 var Dt = new C(null, "upserts", "upserts", -351273798);
 var jia = new C(null, "raw-error?", "raw-error?", -39485940);
 var sna = new C(null, "sync", "sync", -624148946);
 var Vla = new C(null, "element-call-url", "element-call-url", 1339967028);
 var lEa = new C(null, "is-marked-unread?", "is-marked-unread?", -694574353);
-var A5 = new C(
-  "paradise.engine.spec",
-  "home-filter",
-  "paradise.engine.spec/home-filter",
-  -1551590100
-);
+var A5 = new C("paradise.engine.spec", "home-filter", "paradise.engine.spec/home-filter", -1551590100);
 var soa = new C(null, "service-members", "service-members", -42974140);
 var LWa = new C(null, "gif-favorites", "gif-favorites", 929691515);
 var $Ga = new C(null, "can-manage-emotes?", "can-manage-emotes?", -910962788);
-var SYa = new C(null, "set-privacy-prefs", "set-privacy-prefs", 189683417);
+var BZa = new C(null, "set-privacy-prefs", "set-privacy-prefs", 189683417);
 var sw = new C(null, "unstable-poll-response", "unstable-poll-response", -1807277992);
 var vAa = new C(null, "force-thread", "force-thread", 464726394);
 var Rqa = new C(null, "user-locked", "user-locked", -849740724);
 var MB = new C(null, "repr", "repr", 669525472);
 var R = new C(null, "symbol", "symbol", -1038572696);
 var tO = new C(null, "!end-reached?", "!end-reached?", 1659436448);
-var hZa = new C(null, "normalize", "normalize", -1904390051);
+var CZa = new C(
+  null,
+  "normalize",
+  "normalize",
+  -1904390051
+);
 var B5 = new C(null, "room-profiles", "room-profiles", -2061696766);
-var oZa = new C(null, "join-space", "join-space", 286296083);
+var DZa = new C(null, "join-space", "join-space", 286296083);
 var Qla = new C(null, "app-prompt", "app-prompt", -673761986);
 var yx = new C(null, "room-third-party-invite", "room-third-party-invite", -1803096916);
 var MI = new C(null, "items", "items", 1031954938);
-var uJ = new C(
-  null,
-  "order",
-  "order",
-  -1254677256
-);
+var uJ = new C(null, "order", "order", -1254677256);
 var Twa = new C(null, "invalid-room-id", "invalid-room-id", -830903237);
 var C5 = new C("stream", "engine-id", "stream/engine-id", 851908072);
-var D5 = new C("room", "timeoutUntil", "room/timeoutUntil", 840038853);
+var D5 = new C(
+  "room",
+  "timeoutUntil",
+  "room/timeoutUntil",
+  840038853
+);
 var as = new C(null, "data-emote-id", "data-emote-id", -1304509845);
 var E5 = new C("paradise.engine.spec", "presence-status-arg", "paradise.engine.spec/presence-status-arg", -763848371);
 var F5 = new C("copy-file", "to", "copy-file/to", -654611981);
 var PWa = new C(null, "space-add-child", "space-add-child", -2083576581);
-var ZN = new C(
-  null,
-  "grid-template-rows",
-  "grid-template-rows",
-  -372292629
-);
+var ZN = new C(null, "grid-template-rows", "grid-template-rows", -372292629);
 var gga = new C(null, "entry", "entry", 505168823);
 var QWa = new C(null, "sender-avatar-border", "sender-avatar-border", 2124405486);
-var Hga = new C(null, "req-id", "req-id", -471642231);
+var Hga = new C(
+  null,
+  "req-id",
+  "req-id",
+  -471642231
+);
 var jp = new C(null, "min", "min", 444991522);
-var sZa = new C("rooms", "open-settings", "rooms/open-settings", 1718493985);
+var EZa = new C("rooms", "open-settings", "rooms/open-settings", 1718493985);
 var Mn = new C(null, "supported?", "supported?", -202949746);
 var G5 = new C("notif", "can-edit?", "notif/can-edit?", -1881252416);
 var uZa = new C(null, "is-announcement?", "is-announcement?", 1776264927);
-var yla = new C(
-  null,
-  "timer",
-  "timer",
-  -1266967739
-);
+var yla = new C(null, "timer", "timer", -1266967739);
 var sH = new C(null, "rep+", "rep+", -281382396);
 var H5 = new C("login", "modes", "login/modes", -1878346587);
-var wEa = new C(null, "last-timeline", "last-timeline", 390396865);
+var LEa = new C(null, "last-timeline", "last-timeline", 390396865);
 var SWa = new C(null, "start-sync", "start-sync", -870607977);
 var WL = new C(null, "previews", "previews", -388670715);
 var GN = new C(null, "presence-visibility", "presence-visibility", 504796307);
 var rQ = new C(null, "pronouns", "pronouns", -653657334);
 var TWa = new C(null, "category-name", "category-name", -1615496579);
-var qpa = new C(
-  null,
-  "update-delayed-event",
-  "update-delayed-event",
-  965958817
-);
+var qpa = new C(null, "update-delayed-event", "update-delayed-event", 965958817);
 var I5 = new Bc("cljs.spec.alpha", "map-of", "cljs.spec.alpha/map-of", 153715093, null);
 var yia = new C(null, "nsecs", "nsecs", 1510077757);
 var WO = new C(null, "item", "item", 249373802);
 var vEa = new C(null, "qr-ecc", "qr-ecc", -1194553654);
-var tEa = new C(null, "saved-at", "saved-at", -1192920864);
+var KEa = new C(null, "saved-at", "saved-at", -1192920864);
 var hL = new C(null, "space-unreads", "space-unreads", -598375026);
-var xZa = new C(null, "check", "check", 1226308904);
+var GZa = new C(null, "check", "check", 1226308904);
 var YP = new C(null, "permissions-panel", "permissions-panel", -801279947);
-var yZa = new C(
-  "room-settings.matrix",
-  "invite-desc",
-  "room-settings.matrix/invite-desc",
-  -14649571
-);
-var XIa = new C(null, "transactionId", "transactionId", -1563380247);
+var JZa = new C("room-settings.matrix", "invite-desc", "room-settings.matrix/invite-desc", -14649571);
+var $Ia = new C(null, "transactionId", "transactionId", -1563380247);
 var Rka = new C(null, "docKey", "docKey", 1137712184);
-var BZa = new C(null, "manage-space-desc", "manage-space-desc", 1777724417);
+var OZa = new C(
+  null,
+  "manage-space-desc",
+  "manage-space-desc",
+  1777724417
+);
 var Fna = new C(null, "end-reached", "end-reached", -665342853);
 var aXa = new C("paradise.engine.spec", "args-get-url-preview", "paradise.engine.spec/args-get-url-preview", 410171205);
 var J5 = new C("notif-toggle", "label-key", "notif-toggle/label-key", -625897215);
 var Lfa = new Bc(null, "set", "set", 1945134081, null);
-var Bja = new C(
-  "dom",
-  "click-element!",
-  "dom/click-element!",
-  -376690253
-);
+var Bja = new C("dom", "click-element!", "dom/click-element!", -376690253);
 var pXa = new C(null, "handler-stats_", "handler-stats_", -831095881);
 var K5 = new C(null, "depends-on", "depends-on", -1448442022);
-var Eqa = new C(null, "unable-to-authorize-join", "unable-to-authorize-join", 2000129495);
+var Eqa = new C(
+  null,
+  "unable-to-authorize-join",
+  "unable-to-authorize-join",
+  2000129495
+);
 var wDa = new C(null, "arguments", "arguments", -1182834456);
 var Ena = new C(null, "changed", "changed", 570724917);
 var FN = new C(null, "latest-sender", "latest-sender", 1452844456);
 var Mv = new C(null, "namespace", "namespace", -377510372);
 var zy = new C(null, "description", "description", -1428560544);
-var FH = new C(
-  null,
-  "capabilities",
-  "capabilities",
-  212739361
-);
+var FH = new C(null, "capabilities", "capabilities", 212739361);
 var L5 = new C("member", "timeout-until", "member/timeout-until", -1920009143);
 var ML = new C(null, "hs", "hs", -788788955);
-var CZa = new C("settings.context-menu", "copy-id", "settings.context-menu/copy-id", -1066822678);
+var SZa = new C(
+  "settings.context-menu",
+  "copy-id",
+  "settings.context-menu/copy-id",
+  -1066822678
+);
 var rXa = new C(null, "hr", "hr", 1377740067);
-var DZa = new C("matrix-settings", "pull-encrypted-settings", "matrix-settings/pull-encrypted-settings", -1896830067);
+var TZa = new C("matrix-settings", "pull-encrypted-settings", "matrix-settings/pull-encrypted-settings", -1896830067);
 var Rl = new C(null, "cancel-ctx", "cancel-ctx", -1578092316);
-var AIa = new C(null, "is-tie?", "is-tie?", 32302998);
-var aKa = new C(null, "fallback-urls", "fallback-urls", 798575649);
+var DIa = new C(null, "is-tie?", "is-tie?", 32302998);
+var eKa = new C(null, "fallback-urls", "fallback-urls", 798575649);
 var eXa = new C(null, "set-media-preview-policy", "set-media-preview-policy", 1865433106);
 var M5 = new C("timeline", "spoiler?", "timeline/spoiler?", 294055838);
-var $ia = new C(null, "emote-id", "emote-id", 1834983592);
+var $ia = new C(
+  null,
+  "emote-id",
+  "emote-id",
+  1834983592
+);
 var uXa = new C(null, "active-call-participants", "active-call-participants", -1161934188);
 var Nfa = new Bc(null, "regex", "regex", -1714946913, null);
 var N5 = new C("engine-def", "handlers", "engine-def/handlers", 1527940439);
 var fXa = new C(null, "el", "el", -1618201118);
-var EZa = new C(null, "en", "en", 88457073);
+var UZa = new C(null, "en", "en", 88457073);
 var xXa = new C(null, "em", "em", 707813035);
-var eNa = new C(null, "overrides", "overrides", 1738628867);
+var oNa = new C(null, "overrides", "overrides", 1738628867);
 var SO = new C(null, "ok?", "ok?", 447310304);
 var coa = new C(null, "asset-type", "asset-type", -1419820094);
-var QM = new C(null, "invite-policy", "invite-policy", 251890093);
+var QM = new C(
+  null,
+  "invite-policy",
+  "invite-policy",
+  251890093
+);
 var Sv = new C(null, "discriminant", "discriminant", 861681484);
 var O5 = new C("paradise.shared.utils.helpers", "hiccup->text", "paradise.shared.utils.helpers/hiccup->text", 640375510);
 var BG = new Bc("cljs.core", "count", "cljs.core/count", -921270233, null);
 var lza = new C(null, "setting-up", "setting-up", -1550549487);
-var hXa = new Bc(
-  null,
-  "p1__28247#",
-  "p1__28247#",
-  1039913317,
-  null
-);
+var hXa = new Bc(null, "p1__28247#", "p1__28247#", 1039913317, null);
 var P5 = new C("thread", "title", "thread/title", 1775190001);
 var uDa = new C(null, "virtualizer-pool", "virtualizer-pool", -1535139474);
-var Q5 = new C("dm-pop", "avatar-url", "dm-pop/avatar-url", -208558914);
+var Q5 = new C(
+  "dm-pop",
+  "avatar-url",
+  "dm-pop/avatar-url",
+  -208558914
+);
 var R5 = new C("room", "is-favourite?", "room/is-favourite?", -1684530997);
-var QIa = new C(null, "overflow-count", "overflow-count", -1279043163);
+var TIa = new C(null, "overflow-count", "overflow-count", -1279043163);
 var S5 = new Bc("cljs.core", "fn", "cljs.core/fn", -1065745098, null);
 var zXa = new C(null, "h1", "h1", -1896887462);
 var s5 = new C(null, "fn", "fn", -1175266204);
-var Swa = new C(
-  null,
-  "invalid-parameter",
-  "invalid-parameter",
-  -294143061
-);
+var Swa = new C(null, "invalid-parameter", "invalid-parameter", -294143061);
 var vq = new C(null, "kind", "kind", -717265803);
 var CHa = new C(null, "note-key", "note-key", 564064865);
 var AXa = new C(null, "h6", "h6", 557293780);
@@ -59419,94 +59351,99 @@ var CXa = new C(null, "h2", "h2", -372662728);
 var boa = new C(null, "is-live", "is-live", -234361433);
 var DXa = new C(null, "h5", "h5", -1829156625);
 var EXa = new C(null, "h4", "h4", 2004862993);
-var TIa = new C(
-  null,
-  "grid-style",
-  "grid-style",
-  438486422
-);
+var WIa = new C(null, "grid-style", "grid-style", 438486422);
 var T5 = new C("auth-challenge", "qr-bytes", "auth-challenge/qr-bytes", -1602454895);
-var GZa = new C(null, "open-profile-preview", "open-profile-preview", 791187762);
-var QA = new C(null, "recovery-key", "recovery-key", -2071039192);
+var VZa = new C(null, "open-profile-preview", "open-profile-preview", 791187762);
+var QA = new C(
+  null,
+  "recovery-key",
+  "recovery-key",
+  -2071039192
+);
 var uqa = new C(null, "admin-contact", "admin-contact", 642408503);
 var eAa = new C(null, "only-message", "only-message", -1895367595);
 var Uka = new C(null, "docKeys", "docKeys", -869624716);
 var GXa = new C(null, "summary", "summary", 380847952);
 var Qn = new C(null, "ct", "ct", 2136438941);
-var iAa = new C(
-  null,
-  "verification-request",
-  "verification-request",
-  306806720
-);
+var iAa = new C(null, "verification-request", "verification-request", 306806720);
 var MD = new C(null, "public", "public", 1566243851);
 var U5 = new C("paradise.engine.spec", "space-summary", "paradise.engine.spec/space-summary", 2057499118);
-var pN = new C(null, "icon", "icon", 1679606541);
+var pN = new C(
+  null,
+  "icon",
+  "icon",
+  1679606541
+);
 var lv = new C(null, "cp", "cp", -678439312);
 var ED = new C(null, "off", "off", 606440789);
 var up = new C(null, "dispatch-opts", "dispatch-opts", -1246785291);
 var qK = new C(null, "confirming", "confirming", 2121693453);
 var HXa = new C("paradise.shared.utils.helpers", "attachment-ext-label", "paradise.shared.utils.helpers/attachment-ext-label", 1542064866);
 var V5 = new C("paradise.shared.client.session-store", "portable-setting-key?", "paradise.shared.client.session-store/portable-setting-key?", -1199342606);
-var At = new C(null, "db", "db", 993250759);
+var At = new C(
+  null,
+  "db",
+  "db",
+  993250759
+);
 var Mpa = new C(null, "creating-recovery-key", "creating-recovery-key", -625209143);
-var JZa = new C(null, "hv-shared-desc", "hv-shared-desc", -1207411462);
+var WZa = new C(null, "hv-shared-desc", "hv-shared-desc", -1207411462);
 var W5 = new C("login-field", "autocomplete", "login-field/autocomplete", 709623535);
 var NE = new C(null, "pop-back", "pop-back", -1063131990);
-var MJa = new C(null, "user_ids", "user_ids", -1283816487);
-var kXa = new C(
-  null,
-  "joined?",
-  "joined?",
-  274033679
-);
+var QJa = new C(null, "user_ids", "user_ids", -1283816487);
+var kXa = new C(null, "joined?", "joined?", 274033679);
 var X5 = new C("paradise.engine.spec", "copy-file", "paradise.engine.spec/copy-file", -1907764961);
 var Wea = new C(null, "dt", "dt", -368444759);
-var OZa = new C("navigation.actions", "forum-view", "navigation.actions/forum-view", 1429934906);
-var cma = new C(null, "rageshake-submit-url", "rageshake-submit-url", 30109481);
-var SZa = new C(null, "name-label", "name-label", 1051389241);
-var nXa = new C("paradise.engine.spec", "ret-client-context", "paradise.engine.spec/ret-client-context", 304610182);
-var NXa = new C(
-  null,
-  "solid",
-  "solid",
-  -2023773691
+var YZa = new C(
+  "navigation.actions",
+  "forum-view",
+  "navigation.actions/forum-view",
+  1429934906
 );
+var cma = new C(null, "rageshake-submit-url", "rageshake-submit-url", 30109481);
+var ZZa = new C(null, "name-label", "name-label", 1051389241);
+var nXa = new C("paradise.engine.spec", "ret-client-context", "paradise.engine.spec/ret-client-context", 304610182);
+var NXa = new C(null, "solid", "solid", -2023773691);
 var oXa = new C(null, "update-room-notifications", "update-room-notifications", -1203494874);
 var fP = new C(null, "last-used", "last-used", -2103101988);
-var fE = new C(null, "msgtype", "msgtype", 1341939189);
-var qXa = new C(null, "social", "social", -1560314971);
-var TZa = new C(null, "existed?", "existed?", -1218285568);
-var RXa = new C(null, "badges", "badges", -288609067);
-var nMa = new C(null, "flows", "flows", -1369576628);
-var jra = new C(null, "qr-scanned", "qr-scanned", -608316737);
-var SIa = new C(null, "visible-items", "visible-items", 1351335131);
-var tXa = new C(
-  "clank.platform.transport",
-  "transport-pending-flush",
-  "clank.platform.transport/transport-pending-flush",
-  737317101
+var fE = new C(
+  null,
+  "msgtype",
+  "msgtype",
+  1341939189
 );
-var vXa = new C("paradise.shared.client.session-store", "import-settings-map!", "paradise.shared.client.session-store/import-settings-map!", 617811655);
+var qXa = new C(null, "social", "social", -1560314971);
+var c_a = new C(null, "existed?", "existed?", -1218285568);
+var RXa = new C(null, "badges", "badges", -288609067);
+var DMa = new C(null, "flows", "flows", -1369576628);
+var jra = new C(null, "qr-scanned", "qr-scanned", -608316737);
+var VIa = new C(null, "visible-items", "visible-items", 1351335131);
+var tXa = new C("clank.platform.transport", "transport-pending-flush", "clank.platform.transport/transport-pending-flush", 737317101);
+var vXa = new C(
+  "paradise.shared.client.session-store",
+  "import-settings-map!",
+  "paradise.shared.client.session-store/import-settings-map!",
+  617811655
+);
 var vDa = new C(null, "process-timeline-diff", "process-timeline-diff", 1026323210);
 var UXa = new C(null, "as", "as", 1148689641);
-var IIa = new C(null, "media-tag", "media-tag", 1185591081);
+var LIa = new C(null, "media-tag", "media-tag", 1185591081);
 var wXa = new C(null, "empty", "empty", 767870958);
 var Y5 = new C("login-field", "placeholder", "login-field/placeholder", -897420773);
 var hha = new C(null, "rl-error", "rl-error", 1545982960);
-var UZa = new C(null, "justify-content", "justify-content", -1990475787);
-var hp = new C(null, "rand-bytes-fn", "rand-bytes-fn", 501267911);
+var g_a = new C(null, "justify-content", "justify-content", -1990475787);
+var hp = new C(
+  null,
+  "rand-bytes-fn",
+  "rand-bytes-fn",
+  501267911
+);
 var Tz = new C(null, "is-marked-unread", "is-marked-unread", -1206875761);
 var Z5 = new C("login", "username-hint", "login/username-hint", -1222163321);
 var qja = new C(null, "br", "br", 934104792);
 var vma = new C(null, "start-call-dm-voice", "start-call-dm-voice", -1329351739);
-var wIa = new C(null, "winners", "winners", -1791403926);
-var $5 = new C(
-  "thread",
-  "latest-body",
-  "thread/latest-body",
-  263278085
-);
+var zIa = new C(null, "winners", "winners", -1791403926);
+var $5 = new C("thread", "latest-body", "thread/latest-body", 263278085);
 var Zz = new C(null, "pinned-event-ids", "pinned-event-ids", 1904463978);
 var Co = new C(null, "column", "column", 2078222095);
 var BD = new C(null, "on", "on", 173873944);
@@ -59516,15 +59453,15 @@ var Pl = new C(null, "ok", "ok", 967785236);
 var FXa = new C(null, "fetch-space-hierarchy", "fetch-space-hierarchy", -470796963);
 var a6 = new C("paradise.engine.spec", "plugin-descriptor", "paradise.engine.spec/plugin-descriptor", -838336466);
 var NL = new C(null, "app_id", "app_id", 1219902058);
-var VZa = new C(
-  null,
-  "active-server",
-  "active-server",
-  -1948100044
-);
+var h_a = new C(null, "active-server", "active-server", -1948100044);
 var GPa = new C(null, "os", "os", 795021913);
-var WZa = new C(null, "hv-joined", "hv-joined", 1115459343);
-var wN = new C(null, "send-typing?", "send-typing?", 1472288972);
+var i_a = new C(null, "hv-joined", "hv-joined", 1115459343);
+var wN = new C(
+  null,
+  "send-typing?",
+  "send-typing?",
+  1472288972
+);
 var jy = new C(null, "duration", "duration", 1444101068);
 var GA = new C(null, "audio-info", "audio-info", -1182132212);
 var b6 = new C("timeline", "is-local?", "timeline/is-local?", -1411666238);
@@ -59533,32 +59470,32 @@ var dha = new C(null, "drained?", "drained?", -1635967677);
 var Tpa = new C(null, "session-id", "session-id", -1147060351);
 var KXa = new C(null, "gif-categories", "gif-categories", -1828182027);
 var LXa = new C(null, "accept-friend-request", "accept-friend-request", 999442199);
-var CP = new C(null, "pl", "pl", -1690940563);
+var CP = new C(
+  null,
+  "pl",
+  "pl",
+  -1690940563
+);
 var kfa = new C(null, "by-idx", "by-idx", -1997587605);
 var iH = new C(null, "ps", "ps", 292358046);
 var mpa = new C(null, "call-joined-ts", "call-joined-ts", -1942015799);
 var PM = new C(null, "removals", "removals", -259736012);
-var YZa = new C(null, "type-voice", "type-voice", 2104297132);
-var dna = new C(
-  null,
-  "withheld-for-unverified-or-insecure-device",
-  "withheld-for-unverified-or-insecure-device",
-  1232179142
-);
+var j_a = new C(null, "type-voice", "type-voice", 2104297132);
+var dna = new C(null, "withheld-for-unverified-or-insecure-device", "withheld-for-unverified-or-insecure-device", 1232179142);
 var Yt = new C(null, "sender-name", "sender-name", 349590992);
-var c6 = new C("paradise.engine.spec", "emote-pack", "paradise.engine.spec/emote-pack", -1084866155);
-var ZZa = new C(null, "generic_search_term", "generic_search_term", 29345361);
+var c6 = new C(
+  "paradise.engine.spec",
+  "emote-pack",
+  "paradise.engine.spec/emote-pack",
+  -1084866155
+);
+var l_a = new C(null, "generic_search_term", "generic_search_term", 29345361);
 var d6 = new Bc(null, "keyword?", "keyword?", 1917797069, null);
 var e6 = new C("manifest", "name", "manifest/name", 1587375706);
 var f6 = new Bc("cljs.core", "or", "cljs.core/or", 1201033885, null);
 var jha = new C(null, "backp-fn", "backp-fn", 1835678931);
-var c_a = new C(null, "hv-shared", "hv-shared", -921798897);
-var QXa = new C(
-  null,
-  "fetch-room-profile",
-  "fetch-room-profile",
-  1479926220
-);
+var o_a = new C(null, "hv-shared", "hv-shared", -921798897);
+var QXa = new C(null, "fetch-room-profile", "fetch-room-profile", 1479926220);
 var mfa = new C(null, "ms", "ms", -1152709733);
 var Gia = new C(null, "!seq", "!seq", 1977286508);
 var SXa = new C(null, "load-sessions", "load-sessions", 1850694584);
@@ -59569,33 +59506,33 @@ var fA = new C(null, "refresh-token", "refresh-token", -1032003584);
 var TXa = new C(null, "resolve-push-notification", "resolve-push-notification", -1269968377);
 var iYa = new C(null, "timeout-until", "timeout-until", 1296677167);
 var Vea = new C(null, "arg-form", "arg-form", 1400564013);
-var dH = new C(null, "p1", "p1", -936759954);
+var dH = new C(
+  null,
+  "p1",
+  "p1",
+  -936759954
+);
 var h6 = new C("paradise.shared.client.session-store", "nav-state-key", "paradise.shared.client.session-store/nav-state-key", 2016494424);
 var aq = new C(null, "secure?", "secure?", -368029718);
 var i6 = new C("timeline", "thread-summary", "timeline/thread-summary", -790517203);
-var g_a = new C(null, "search-status-active", "search-status-active", 115983099);
-var iea = new C(
-  null,
-  "matches-query?",
-  "matches-query?",
-  -1684843052
-);
+var q_a = new C(null, "search-status-active", "search-status-active", 115983099);
+var iea = new C(null, "matches-query?", "matches-query?", -1684843052);
 var j6 = new Bc(null, "session", "session", -1646156666, null);
-var h_a = new C("social", "block-user", "social/block-user", 1034709242);
+var s_a = new C(
+  "social",
+  "block-user",
+  "social/block-user",
+  1034709242
+);
 var YXa = new C("stream", "title", "stream/title", 1763377519);
 var ZG = new C(null, "p2", "p2", 905500641);
 var Ep = new C(null, "ns", "ns", 441598760);
-var i_a = new C("room-settings.matrix", "state-default-desc", "room-settings.matrix/state-default-desc", -807224001);
-var j_a = new C(null, "clear!", "clear!", -144814418);
-var ZLa = new C(null, "acct-raw", "acct-raw", 226563327);
-var AA = new C(
-  null,
-  "room-membership",
-  "room-membership",
-  1905483419
-);
+var z_a = new C("room-settings.matrix", "state-default-desc", "room-settings.matrix/state-default-desc", -807224001);
+var C_a = new C(null, "clear!", "clear!", -144814418);
+var kMa = new C(null, "acct-raw", "acct-raw", 226563327);
+var AA = new C(null, "room-membership", "room-membership", 1905483419);
 var aYa = new C(null, "next-batch", "next-batch", -159980025);
-var l_a = new C(null, "invite-to", "invite-to", 1877185293);
+var D_a = new C(null, "invite-to", "invite-to", 1877185293);
 var WPa = new C(null, "has-dom?", "has-dom?", -2097461394);
 var sx = new C(null, "room-power-levels", "room-power-levels", 1791379625);
 var dza = new C(null, "list-name", "list-name", -32600364);
@@ -59603,50 +59540,55 @@ var cQ = new C(null, "moderation-panel", "moderation-panel", 1677192411);
 var Dna = new C(null, "removed", "removed", 609626430);
 var Px = new C(null, "people", "people", 1443537404);
 var jH = new C(null, "ks", "ks", 1900203942);
-var cYa = new C(
-  null,
-  "account-name",
-  "account-name",
-  -296718226
-);
+var cYa = new C(null, "account-name", "account-name", -296718226);
 var vka = new C(null, "subtitle-args", "subtitle-args", 452445633);
-var k6 = new C("paradise.engine.spec", "timeline-item", "paradise.engine.spec/timeline-item", 1215627050);
+var k6 = new C(
+  "paradise.engine.spec",
+  "timeline-item",
+  "paradise.engine.spec/timeline-item",
+  1215627050
+);
 var Oma = new C(null, "m-not-found", "m-not-found", 732536063);
 var oE = new C(null, "client", "client", -1323448117);
 var l6 = new C(null, "kw", "kw", 1158308175);
 var m6 = new C("manifest", "i18n", "manifest/i18n", -694448716);
-var o_a = new C("matrix-settings", "reset-recovery-key", "matrix-settings/reset-recovery-key", 1325595433);
-var n6 = new C(
-  "session",
-  "user-id",
-  "session/user-id",
-  -2000968989
-);
+var F_a = new C("matrix-settings", "reset-recovery-key", "matrix-settings/reset-recovery-key", 1325595433);
+var n6 = new C("session", "user-id", "session/user-id", -2000968989);
 var gr = new C(null, "source-map", "source-map", 1706252311);
-var o6 = new C("paradise.shared.utils.helpers", "format-date", "paradise.shared.utils.helpers/format-date", -1893019454);
+var o6 = new C(
+  "paradise.shared.utils.helpers",
+  "format-date",
+  "paradise.shared.utils.helpers/format-date",
+  -1893019454
+);
 var sYa = new C(null, "li", "li", 723558921);
 var QEa = new C(null, "room-previews", "room-previews", 1714771739);
 var Nka = new C(null, "other-user", "other-user", -77584800);
 var eYa = new C("stream", "items", "stream/items", -397092486);
 var fYa = new C(null, "descriptor", "descriptor", 76122018);
 var EI = new C(null, "filter-id", "filter-id", -84826199);
-var p6 = new C(
-  "timeline",
-  "sender-display-name-style",
-  "timeline/sender-display-name-style",
-  -1237912180
+var p6 = new C("timeline", "sender-display-name-style", "timeline/sender-display-name-style", -1237912180);
+var gYa = new C(
+  "notif-ev",
+  "is-mention?",
+  "notif-ev/is-mention?",
+  359910938
 );
-var gYa = new C("notif-ev", "is-mention?", "notif-ev/is-mention?", 359910938);
 var s6 = new C(null, "calling", "calling", -1879714471);
 var Kqa = new C(null, "soft-logout", "soft-logout", 973209471);
 var wYa = new C(null, "merged", "merged", 1648712643);
 var t6 = new C("paradise.engine.spec", "member-option", "paradise.engine.spec/member-option", -1111950032);
 var wq = new C(null, "id", "id", -1388402092);
-var q_a = new C(null, "preset-admin", "preset-admin", 1014266632);
+var H_a = new C(null, "preset-admin", "preset-admin", 1014266632);
 var mia = new C(null, "incl-keys", "incl-keys", 625658308);
 var mG = new C(null, "in", "in", -1531184865);
-var u6 = new C("search-idx", "rooms-done", "search-idx/rooms-done", 1347925128);
-var rMa = new C(null, "completed", "completed", -486056503);
+var u6 = new C(
+  "search-idx",
+  "rooms-done",
+  "search-idx/rooms-done",
+  1347925128
+);
+var EMa = new C(null, "completed", "completed", -486056503);
 var nQ = new C(null, "key-meta", "key-meta", -171457969);
 var Pn = new C(null, "iv", "iv", -1550102132);
 var Ux = new C(null, "join", "join", -758861890);
@@ -59654,33 +59596,34 @@ var v6 = new C("emote-pack", "pack-id", "emote-pack/pack-id", 815921565);
 var Av = new C(null, "cursor", "cursor", 1011937484);
 var gm = new C(null, "unique?", "unique?", -392536907);
 var lw = new C(null, "key-verification-mac", "key-verification-mac", 641444544);
-var s_a = new C(null, "scope-room", "scope-room", -2039898738);
-var VMa = new C(null, "storeId", "storeId", -74170573);
+var I_a = new C(null, "scope-room", "scope-room", -2039898738);
+var fNa = new C(
+  null,
+  "storeId",
+  "storeId",
+  -74170573
+);
 var ml = new C(null, "origin", "origin", 1037372088);
-var GGa = new C(null, "externalInviter", "externalInviter", -1822615660);
+var JGa = new C(null, "externalInviter", "externalInviter", -1822615660);
 var w6 = new C("engine-def", "on-bootstrap", "engine-def/on-bootstrap", 70002281);
 var bga = new C(null, "deny", "deny", 1589338523);
-var z_a = new C("navigation.actions", "reject-invite", "navigation.actions/reject-invite", -1084712058);
+var O_a = new C("navigation.actions", "reject-invite", "navigation.actions/reject-invite", -1084712058);
 var Z = new Bc(null, "%", "%", -950237169, null);
-var lCa = new C(
-  "cljs.spec.alpha",
-  "value",
-  "cljs.spec.alpha/value",
-  1974786274
+var lCa = new C("cljs.spec.alpha", "value", "cljs.spec.alpha/value", 1974786274);
+var dKa = new C(null, "fallback-url", "fallback-url", -210306);
+var x6 = new Bc(
+  "cljs.core",
+  "symbol?",
+  "cljs.core/symbol?",
+  1422196122,
+  null
 );
-var $Ja = new C(null, "fallback-url", "fallback-url", -210306);
-var x6 = new Bc("cljs.core", "symbol?", "cljs.core/symbol?", 1422196122, null);
 var Aea = new Bc(null, "/", "/", -1371932971, null);
 var yCa = new Bc("cljs.core", "coll?", "cljs.core/coll?", 1208130522, null);
 var lYa = new C(null, "live-url-preview?", "live-url-preview?", 1997134875);
-var C_a = new C("room-settings.matrix", "room-meta-desc", "room-settings.matrix/room-meta-desc", -977954799);
+var Q_a = new C("room-settings.matrix", "room-meta-desc", "room-settings.matrix/room-meta-desc", -977954799);
 var nYa = new Bc(null, "boolean?", "boolean?", 1790940868, null);
-var TE = new C(
-  null,
-  "mentions-and-keywords-only",
-  "mentions-and-keywords-only",
-  -1767664727
-);
+var TE = new C(null, "mentions-and-keywords-only", "mentions-and-keywords-only", -1767664727);
 var Ap = new C(null, "ns-filter", "ns-filter", 108598448);
 var y6 = new C("profile-field", "max-length", "profile-field/max-length", 2071577945);
 var oYa = new Bc(null, "p1__28734#", "p1__28734#", -260780925, null);
@@ -59690,19 +59633,19 @@ var pYa = new C(null, "end-poll", "end-poll", -367935577);
 var Is = new C(null, "caption", "caption", -855383902);
 var qYa = new C("call", "broadcast-e2ee-key", "call/broadcast-e2ee-key", -1694734479);
 var fQa = new C(null, "has-webcrypto?", "has-webcrypto?", 916282525);
-var hda = new C("browser", "open-url!", "browser/open-url!", -1696787609);
+var hda = new C(
+  "browser",
+  "open-url!",
+  "browser/open-url!",
+  -1696787609
+);
 var Ioa = new C(null, "is-favourite", "is-favourite", -1150651268);
 var Jza = new C(null, "partial", "partial", 241141745);
 var B6 = new C("room-option", "id", "room-option/id", -71859027);
 var Bz = new C(null, "question", "question", -1411720117);
-var D_a = new C(null, "content-available", "content-available", 1191550393);
+var R_a = new C(null, "content-available", "content-available", 1191550393);
 var oO = new C(null, "paginate-amount", "paginate-amount", 1936276228);
-var C6 = new C(
-  "member",
-  "membership",
-  "member/membership",
-  1324458775
-);
+var C6 = new C("member", "membership", "member/membership", 1324458775);
 var gv = new C(null, "pages-per-slice", "pages-per-slice", -214384795);
 var tYa = new Bc(null, "p1__29629#", "p1__29629#", -1800345819, null);
 var uYa = new C(null, "search-directory", "search-directory", -2090200949);
@@ -59711,26 +59654,21 @@ var KYa = new C(null, "ul", "ul", -1349521403);
 var It = new C(null, "dels", "dels", 1541670153);
 var vYa = new C("cljs.spec.alpha", "kvs->map", "cljs.spec.alpha/kvs->map", 579713455);
 var D6 = new C("profile", "profile-schema", "profile/profile-schema", 1397014092);
-var E6 = new C(
-  "creation-options",
-  "show-visibility?",
-  "creation-options/show-visibility?",
-  -730013131
-);
+var E6 = new C("creation-options", "show-visibility?", "creation-options/show-visibility?", -730013131);
 var F6 = new C("room", "id", "room/id", -1375585959);
 var OP = new C(null, "manage-space", "manage-space", -354902244);
 var jGa = new C(null, "pinnedEventIds", "pinnedEventIds", 2146334426);
 var rya = new C(null, "relative-url-with-cannot-be-a-base-base", "relative-url-with-cannot-be-a-base-base", -142185660);
 var Zy = new C(null, "thumbnail-source", "thumbnail-source", -1610106474);
-var bMa = new C(null, "bio-changed?", "bio-changed?", 1040948220);
-var jAa = new C(
-  null,
-  "event-filter",
-  "event-filter",
-  -1929052893
-);
+var nMa = new C(null, "bio-changed?", "bio-changed?", 1040948220);
+var jAa = new C(null, "event-filter", "event-filter", -1929052893);
 var G6 = new Bc(null, "k", "k", -505765866, null);
-var Hoa = new C(null, "encryption-state", "encryption-state", -1725624518);
+var Hoa = new C(
+  null,
+  "encryption-state",
+  "encryption-state",
+  -1725624518
+);
 var q6 = new Bc(null, "s", "s", -948495851, null);
 var Rra = new C(null, "check-code-already-sent", "check-code-already-sent", -992897486);
 var r6 = new Bc(null, "v", "v", 1661996586, null);
@@ -59738,13 +59676,13 @@ var PQ = new C(null, "key-id", "key-id", 433432263);
 var MYa = new C(null, "systemid", "systemid", -2052878192);
 var H6 = new Bc(null, "x", "x", -555367584, null);
 var xP = new C(null, "auth", "auth", 1389754926);
-var F_a = new C(
-  "navigation.actions",
-  "leave-room",
-  "navigation.actions/leave-room",
-  700600572
+var U_a = new C("navigation.actions", "leave-room", "navigation.actions/leave-room", 700600572);
+var vy = new C(
+  null,
+  "filename",
+  "filename",
+  -1428840783
 );
-var vy = new C(null, "filename", "filename", -1428840783);
 var OYa = new C(null, "high", "high", 2027297808);
 var eN = new C(null, "permissions", "permissions", 67803075);
 var Exa = new C(null, "invalid-port", "invalid-port", 1713907419);
@@ -59753,11 +59691,16 @@ var J6 = new Bc("cljs.core", "number?", "cljs.core/number?", -811857295, null);
 var PYa = new C(null, "hierarchy", "hierarchy", -1053470341);
 var Pv = new C(null, "preload", "preload", 1646824722);
 var K6 = new C("login", "register", "login/register", 1873499563);
-var CKa = new C("room-settings.matrix", "hv-world-desc", "room-settings.matrix/hv-world-desc", -1246401061);
+var HKa = new C(
+  "room-settings.matrix",
+  "hv-world-desc",
+  "room-settings.matrix/hv-world-desc",
+  -1246401061
+);
 var L6 = new C("arg", "query", "arg/query", -1288609112);
 var M6 = new C("room-preview", "is-call?", "room-preview/is-call?", 1026408335);
 var N6 = new C("paradise.shared.utils.helpers", "sanitize-custom-html", "paradise.shared.utils.helpers/sanitize-custom-html", 1191770885);
-var H_a = new C(null, "response?", "response?", -1184161096);
+var V_a = new C(null, "response?", "response?", -1184161096);
 var CO = new C(null, "!update-seq", "!update-seq", 1021981296);
 var Mga = new C(null, "p99", "p99", 1592595400);
 var O6 = new C(
@@ -59766,20 +59709,15 @@ var O6 = new C(
   "paradise.shared.utils.helpers/format-time",
   961542886
 );
-var PDa = new C(null, "rooms-cache", "rooms-cache", 715746477);
-var I_a = new C(null, "delete-room", "delete-room", 921422243);
+var wEa = new C(null, "rooms-cache", "rooms-cache", 715746477);
+var W_a = new C(null, "delete-room", "delete-room", 921422243);
 var qka = new C(null, "desc", "desc", 2093485764);
 var zu = new C(null, "max-id", "max-id", -1584630242);
 var P6 = new C("room", "lastMessageTs", "room/lastMessageTs", 1211697021);
 var qQa = new C(null, "mac-os?", "mac-os?", -1478507137);
-var O_a = new C(null, "sessions", "sessions", -699316392);
+var Z_a = new C(null, "sessions", "sessions", -699316392);
 var Q6 = new C("room", "isBold", "room/isBold", -1147013065);
-var TP = new C(
-  null,
-  "animal-has",
-  "animal-has",
-  45343624
-);
+var TP = new C(null, "animal-has", "animal-has", 45343624);
 var TYa = new C(null, "td", "td", 1479933353);
 var R6 = new C("thread", "room-id", "thread/room-id", 457415649);
 var S6 = new C("manifest", "copy-files", "manifest/copy-files", -1165522439);
@@ -59789,7 +59727,12 @@ var U6 = new C("manifest", "version", "manifest/version", 305145161);
 var oA = new C(null, "state", "state", -1988618099);
 var cp = new C(null, "allow", "allow", -1857325745);
 var VYa = new C(null, "th", "th", -545608566);
-var Ona = new C(null, "join-rule-override", "join-rule-override", -976497925);
+var Ona = new C(
+  null,
+  "join-rule-override",
+  "join-rule-override",
+  -976497925
+);
 var Ct = new C(null, "ts", "ts", 1617209904);
 var WYa = new C(null, "tr", "tr", -1424774646);
 var Xqa = new C(null, "progress", "progress", 244323547);
@@ -59799,15 +59742,15 @@ var V6 = new C(null, "to", "to", 192099007);
 var Yw = new C(null, "v0", "v0", -895937461);
 var CYa = new C(null, "sounds", "sounds", 1244211385);
 var Tt = new C(null, "!queue", "!queue", 1852548161);
-var Q_a = new C(
+var a0a = new C(null, "master-key?", "master-key?", -1342716512);
+var ZYa = new C(
   null,
-  "master-key?",
-  "master-key?",
-  -1342716512
+  "document",
+  "document",
+  -1329188687
 );
-var ZYa = new C(null, "document", "document", -1329188687);
 var EYa = new C(null, "send-thread-message", "send-thread-message", 1697854208);
-var JFa = new C(null, "domain", "domain", 1847214937);
+var UFa = new C(null, "domain", "domain", 1847214937);
 var Mka = new C(null, "group-dm?", "group-dm?", -860425633);
 var FYa = new C(null, "requires-proxy", "requires-proxy", 1065402043);
 var Pla = new C(null, "hide-header", "hide-header", 407154965);
@@ -59815,35 +59758,40 @@ var bZa = new C(null, "abort", "abort", 521193198);
 var Oga = new C(null, "p90", "p90", 313918962);
 var GYa = new C("stream", "presences", "stream/presences", 1396762330);
 var Wga = new C(null, "p95", "p95", -1078985474);
-var HYa = new C(null, "fetch-room-notifications", "fetch-room-notifications", 743810005);
+var HYa = new C(
+  null,
+  "fetch-room-notifications",
+  "fetch-room-notifications",
+  743810005
+);
 var IYa = new C("paradise.engine.spec", "args-set-presence", "paradise.engine.spec/args-set-presence", 685879820);
 var W6 = new C(null, "fetch-roles-and-permissions", "fetch-roles-and-permissions", 1540654340);
-var R_a = new C(null, "account_management_uri", "account_management_uri", -734299467);
+var b0a = new C(null, "account_management_uri", "account_management_uri", -734299467);
 var Kga = new C(null, "p75", "p75", -552641530);
-var nLa = new C(null, "sections", "sections", -886710106);
-var kx = new C(
-  null,
-  "room-create",
-  "room-create",
-  407597982
-);
+var wLa = new C(null, "sections", "sections", -886710106);
+var kx = new C(null, "room-create", "room-create", 407597982);
 var NYa = new C(null, "web", "web", -654701153);
-var QYa = new C(null, "challenge", "challenge", 1302148691);
+var QYa = new C(
+  null,
+  "challenge",
+  "challenge",
+  1302148691
+);
 var DJ = new C(null, "qr", "qr", -492846619);
 var oqa = new C(null, "limit-exceeded", "limit-exceeded", -1321471168);
-var U_a = new C(null, "alt-text", "alt-text", -1540833707);
-var LEa = new C(null, "first-id", "first-id", -1905103627);
+var c0a = new C(null, "alt-text", "alt-text", -1540833707);
+var PEa = new C(null, "first-id", "first-id", -1905103627);
 var Xga = new C(null, "var-sum", "var-sum", -1026113793);
 var X6 = new C("room", "isDirect", "room/isDirect", -4461851);
 var Y6 = new C("timeline", "retry-payload", "timeline/retry-payload", -2092527350);
-var jZa = new C(
+var jZa = new C(null, "banner-color", "banner-color", 557357755);
+var GL = new C(
   null,
-  "banner-color",
-  "banner-color",
-  557357755
+  "key-index",
+  "key-index",
+  -1638151152
 );
-var GL = new C(null, "key-index", "key-index", -1638151152);
-var V_a = new C(null, "display", "display", 242065432);
+var e0a = new C(null, "display", "display", 242065432);
 var lZa = new C(null, "isGroupDm", "isGroupDm", 1124200049);
 var UYa = new C("paradise.engine.spec", "login-config", "paradise.engine.spec/login-config", -1732045912);
 var Z6 = new C("stream", "room-id", "stream/room-id", 439967095);
@@ -59851,7 +59799,12 @@ var $6 = new C("member", "sort-name", "member/sort-name", -2086032819);
 var nZa = new C(null, "start", "start", -355208981);
 var XYa = new C(null, "get-account-data", "get-account-data", 1175993428);
 var zO = new C(null, "!root-fallback", "!root-fallback", 1983956228);
-var pZa = new C(null, "recipient-avatars", "recipient-avatars", 333146663);
+var pZa = new C(
+  null,
+  "recipient-avatars",
+  "recipient-avatars",
+  333146663
+);
 var yha = new C(null, "dropped", "dropped", -1651285782);
 var Sq = new C(null, "run-nsecs", "run-nsecs", 32621724);
 var YYa = new C("paradise.engine.spec", "timeline-mode", "paradise.engine.spec/timeline-mode", 2138870870);
@@ -59859,21 +59812,26 @@ var rZa = new C(null, "document-type", "document-type", -1309437776);
 var $Ya = new C(null, "boot-thread", "boot-thread", 42659103);
 var Doa = new C(null, "num-unread-messages", "num-unread-messages", 1166006576);
 var a7 = new C("directory", "alias", "directory/alias", 1091287941);
-var JH = new C(null, "push-url", "push-url", 3094637);
-var kIa = new C(null, "emoji-scope", "emoji-scope", 1655136782);
+var JH = new C(
+  null,
+  "push-url",
+  "push-url",
+  3094637
+);
+var nIa = new C(null, "emoji-scope", "emoji-scope", 1655136782);
 var Dv = new C(null, "events", "events", 1792552201);
 var gZa = new C(null, "dl-room-id", "dl-room-id", -70872951);
 var tZa = new C(null, "prefs", "prefs", -1818938470);
 var aZa = new C("paradise.engine.spec", "notifications-config", "paradise.engine.spec/notifications-config", -2115701100);
 var cZa = new C(null, "channel-type", "channel-type", -349837193);
-var wZa = new C(
-  null,
-  "max-len",
-  "max-len",
-  -18846016
-);
+var wZa = new C(null, "max-len", "max-len", -18846016);
 var b7 = new C(null, "divider?", "divider?", 1882560157);
-var c7 = new C("profile-schema", "fields", "profile-schema/fields", 173519013);
+var c7 = new C(
+  "profile-schema",
+  "fields",
+  "profile-schema/fields",
+  173519013
+);
 var d7 = new C("paradise.engine.spec", "notification-toggle", "paradise.engine.spec/notification-toggle", -2090499692);
 var hA = new C(null, "power-level", "power-level", 1441280787);
 var Gha = new C(null, "allowed", "allowed", 1436019743);
@@ -59881,60 +59839,65 @@ var e7 = new C(null, "upsert-role", "upsert-role", -2078956166);
 var dZa = new C(null, "space-remove-child", "space-remove-child", 382120229);
 var az = new C(null, "sender", "sender", 1557303285);
 var eZa = new C(null, "plugins", "plugins", 1900073717);
-var f7 = new C(null, "manifest", "manifest", -1386791956);
+var f7 = new C(
+  null,
+  "manifest",
+  "manifest",
+  -1386791956
+);
 var Sga = new C(null, "p50", "p50", -1500126372);
 var g7 = new C("tab", "id", "tab/id", -1388418401);
-var NGa = new C("invites", "space", "invites/space", 571227353);
+var RGa = new C("invites", "space", "invites/space", 571227353);
 var dja = new C(null, "element", "element", 1974019749);
 var h7 = new C("home-filter", "social-tab", "home-filter/social-tab", 934796381);
 var zZa = new C(null, "publicid", "publicid", 1557995850);
 var pv = new C(null, "now", "now", -1650525531);
 var fma = new C(null, "sentry-environment", "sentry-environment", -296602469);
-var AZa = new C("paradise.shared.utils.helpers", "sanitize-text", "paradise.shared.utils.helpers/sanitize-text", 484285614);
+var AZa = new C(
+  "paradise.shared.utils.helpers",
+  "sanitize-text",
+  "paradise.shared.utils.helpers/sanitize-text",
+  484285614
+);
 var fZa = new C(null, "toggles", "toggles", 1077909479);
 var lha = new C(null, "middleware", "middleware", 1462115504);
 var i7 = new C("directory", "relay-url", "directory/relay-url", 1656234383);
 var j7 = new C("manifest", "commit", "manifest/commit", 229294726);
 var tBa = new C(null, "to-device", "to-device", -727844184);
 var MF = new C(null, "recur", "recur", -437573268);
-var W_a = new C(null, "requesting", "requesting", 16987228);
-var sK = new C(
-  null,
-  "spaces-list",
-  "spaces-list",
-  1902246415
-);
+var g0a = new C(null, "requesting", "requesting", 16987228);
+var FJ = new C(null, "spaces-list", "spaces-list", 1902246415);
 var Wma = new C(null, "mcs-bad-decryption", "mcs-bad-decryption", -41922336);
 var Bt = new C(null, "room-tag", "room-tag", 292486947);
 var k7 = new C("member", "user-id", "member/user-id", 862821095);
 var l7 = new C("search-idx", "rooms-total", "search-idx/rooms-total", 1201325175);
-var Z_a = new C(null, "!sessions", "!sessions", 1031165338);
+var h0a = new C(null, "!sessions", "!sessions", 1031165338);
 var Sla = new C(null, "hide-screensharing", "hide-screensharing", -1218264171);
 var iZa = new C(null, "upload-media", "upload-media", 1476480071);
 var Nga = new C(null, "p25", "p25", 1907931661);
-var xya = new C(
+var xya = new C(null, "user-device-map", "user-device-map", 218983042);
+var ima = new C(
   null,
-  "user-device-map",
-  "user-device-map",
-  218983042
+  "shared-secret",
+  "shared-secret",
+  284397677
 );
-var ima = new C(null, "shared-secret", "shared-secret", 284397677);
 var gQ = new C(null, "can-manage-permissions?", "can-manage-permissions?", -1780361688);
 var Lia = new C(null, "target-uri", "target-uri", 982429743);
-var dIa = new C("room-settings.tabs", "members", "room-settings.tabs/members", -368226623);
+var iIa = new C("room-settings.tabs", "members", "room-settings.tabs/members", -368226623);
 var kZa = new C(null, "non-space", "non-space", -158077519);
 var m7 = new C(null, "plugin", "plugin", -1688841923);
 var Bha = new C(null, "back-pressure", "back-pressure", -1355705609);
-var mZa = new C(
+var mZa = new C(null, "archived?", "archived?", 1338233213);
+var ZFa = new C(null, "ciphertext", "ciphertext", 1181802199);
+var joa = new C(
   null,
-  "archived?",
-  "archived?",
-  1338233213
+  "tos-uri",
+  "tos-uri",
+  1759547823
 );
-var KFa = new C(null, "ciphertext", "ciphertext", 1181802199);
-var joa = new C(null, "tos-uri", "tos-uri", 1759547823);
 var NF = new C(null, "promise-error", "promise-error", -90673560);
-var a0a = new C(null, "is-self?", "is-self?", -1025631711);
+var k0a = new C(null, "is-self?", "is-self?", -1025631711);
 var jw = new C(null, "key-verification-accept", "key-verification-accept", 150618423);
 var IZa = new C(null, "can-send-reason", "can-send-reason", -857773388);
 var Bxa = new C(null, "empty-host", "empty-host", -2087069974);
@@ -59950,215 +59913,195 @@ var tja = new C(null, "clean-hiccup", "clean-hiccup", -1996066285);
 var hF = new C(null, "root-event-id", "root-event-id", -294879475);
 var qZa = new C(null, "fetch-relationships", "fetch-relationships", -1327416167);
 var KZa = new C(null, "low--", "low--", -1484729873);
-var b0a = new C(null, "erase?", "erase?", -828557402);
-var c0a = new C(null, "source-type", "source-type", -237000407);
-var vZa = new C(
-  "paradise.engine.spec",
-  "non-blank-string",
-  "paradise.engine.spec/non-blank-string",
-  356338686
+var n0a = new C(null, "erase?", "erase?", -828557402);
+var p0a = new C(null, "source-type", "source-type", -237000407);
+var vZa = new C("paradise.engine.spec", "non-blank-string", "paradise.engine.spec/non-blank-string", 356338686);
+var tKa = new C(
+  "room-settings.matrix",
+  "jr-public-desc",
+  "room-settings.matrix/jr-public-desc",
+  -2045343431
 );
-var pKa = new C("room-settings.matrix", "jr-public-desc", "room-settings.matrix/jr-public-desc", -2045343431);
 var q7 = new C("paradise.engine.spec", "profile-field", "paradise.engine.spec/profile-field", -1029172171);
 var PF = new C(null, "register", "register", 1968522516);
 var hv = new C(null, "catchup", "catchup", -476411133);
-var e0a = new C(null, "api-base", "api-base", 891294827);
+var s0a = new C(null, "api-base", "api-base", 891294827);
 var lp = new C(null, "floats?", "floats?", 1396567155);
-var r7 = new C(
-  "session",
-  "accessToken",
-  "session/accessToken",
-  -455303851
-);
-var g0a = new C(null, "lead", "lead", 1214038903);
+var r7 = new C("session", "accessToken", "session/accessToken", -455303851);
+var x0a = new C(null, "lead", "lead", 1214038903);
 var Ru = new C(null, "unknown", "unknown", -935977881);
 var fs = new C(null, "attrs", "attrs", -2090668713);
-var EGa = new C(null, "notificationState", "notificationState", -7942767);
-var h0a = new C(null, "ban-members", "ban-members", -255261195);
+var HGa = new C(null, "notificationState", "notificationState", -7942767);
+var B0a = new C(null, "ban-members", "ban-members", -255261195);
 var ii = new C(null, "more-marker", "more-marker", -14717935);
 var RZa = new C(null, "avatar-decoration", "avatar-decoration", -1119731881);
-var k0a = new C(null, "phone-number", "phone-number", 453925028);
+var F0a = new C(null, "phone-number", "phone-number", 453925028);
 var s7 = new C("dm-pop", "unread?", "dm-pop/unread?", 918646680);
-var n0a = new C(
+var H0a = new C(null, "has-other-devices?", "has-other-devices?", 1195648494);
+var ZIa = new C(
   null,
-  "has-other-devices?",
-  "has-other-devices?",
-  1195648494
+  "media-only?",
+  "media-only?",
+  -309023089
 );
-var WIa = new C(null, "media-only?", "media-only?", -309023089);
-var p0a = new C("room-settings.moderation", "ban", "room-settings.moderation/ban", -241710968);
+var I0a = new C("room-settings.moderation", "ban", "room-settings.moderation/ban", -241710968);
 var LF = new C(null, "unverified", "unverified", 1597787101);
 var t7 = new C("session", "token", "session/token", 1045960475);
 var xna = new C(null, "has-been-sent", "has-been-sent", -605085569);
 var fba = new C(null, "href", "href", -793805698);
 var FZa = new C(null, "hidden", "hidden", -312506092);
-var UFa = new C(null, "reset?", "reset?", -1051875415);
-var Bna = new C(
-  null,
-  "messages",
-  "messages",
-  345434482
+var aGa = new C(null, "reset?", "reset?", -1051875415);
+var Bna = new C(null, "messages", "messages", 345434482);
+var J0a = new C(null, "type-label", "type-label", 2083744598);
+var SG = new C(
+  "cljs.spec.alpha",
+  "conform-all",
+  "cljs.spec.alpha/conform-all",
+  45201917
 );
-var s0a = new C(null, "type-label", "type-label", 2083744598);
-var SG = new C("cljs.spec.alpha", "conform-all", "cljs.spec.alpha/conform-all", 45201917);
 var HZa = new C("stream", "filters-edn", "stream/filters-edn", -1614337652);
-var x0a = new C("matrix-settings", "fetch-devices", "matrix-settings/fetch-devices", 1184960723);
+var P0a = new C("matrix-settings", "fetch-devices", "matrix-settings/fetch-devices", 1184960723);
 var sqa = new C(null, "not-yet-uploaded", "not-yet-uploaded", 473410068);
 var u7 = new C("room", "active-call-participants", "room/active-call-participants", -1157379217);
-var LZa = new C(
-  null,
-  "room-profile-schema",
-  "room-profile-schema",
-  -1548177630
-);
+var LZa = new C(null, "room-profile-schema", "room-profile-schema", -1548177630);
 var MZa = new C(null, "logout-client", "logout-client", -560295767);
-var mha = new C(null, "sample-rate", "sample-rate", -603246554);
+var mha = new C(
+  null,
+  "sample-rate",
+  "sample-rate",
+  -603246554
+);
 var v7 = new C("home-filter", "label", "home-filter/label", 371590742);
 var w7 = new C("paradise.shared.utils.helpers", "clean-shortcode", "paradise.shared.utils.helpers/clean-shortcode", -1468309686);
 var NZa = new C("virtualizer", "skip", "virtualizer/skip", 1623092696);
-var CFa = new C(null, "syncing", "syncing", -291323582);
-var B0a = new C(null, "requested", "requested", 1992266651);
-var vv = new C(
-  null,
-  "all-events",
-  "all-events",
-  -835645557
-);
+var GFa = new C(null, "syncing", "syncing", -291323582);
+var S0a = new C(null, "requested", "requested", 1992266651);
+var vv = new C(null, "all-events", "all-events", -835645557);
 var Tca = new C(null, "on-upload-done", "on-upload-done", 41073844);
-var GAa = new C(null, "call-intent", "call-intent", 1816330524);
+var GAa = new C(
+  null,
+  "call-intent",
+  "call-intent",
+  1816330524
+);
 var o7 = new C(null, "link", "link", -1769163468);
 var uL = new C(null, "invited?", "invited?", -815817831);
-var DKa = new C(null, "lead-key", "lead-key", -1385660603);
+var KKa = new C(null, "lead-key", "lead-key", -1385660603);
 var ko = new C(null, "line", "line", 212345235);
-var ZGa = new C("room-settings", "notifications-desc", "room-settings/notifications-desc", -515329889);
+var nHa = new C("room-settings", "notifications-desc", "room-settings/notifications-desc", -515329889);
 var PZa = new C(null, "soundboard", "soundboard", 2058132426);
-var QZa = new C(
-  null,
-  "note",
-  "note",
-  1426297904
-);
+var QZa = new C(null, "note", "note", 1426297904);
 var Ol = new C(null, "method", "method", 55703592);
 var oha = new C(null, "handler-fn", "handler-fn", -799387730);
 var uja = new C(null, "clean-text", "clean-text", 1550712277);
 var x7 = new C("search-doc", "html", "search-doc/html", -1707780850);
 var Vt = new C(null, "!indexing-enabled?", "!indexing-enabled?", 1681084390);
-var e2 = new C("paradise.shared.client.session-store", "load-shell-and-nav", "paradise.shared.client.session-store/load-shell-and-nav", -1708948874);
-var F0a = new C(null, "forum-mode?", "forum-mode?", -1015991265);
-var f_a = new C(
-  null,
-  "data-maths",
-  "data-maths",
-  -1193271482
-);
+var D2 = new C("paradise.shared.client.session-store", "load-shell-and-nav", "paradise.shared.client.session-store/load-shell-and-nav", -1708948874);
+var T0a = new C(null, "forum-mode?", "forum-mode?", -1015991265);
+var f_a = new C(null, "data-maths", "data-maths", -1193271482);
 var y7 = new C(null, "engine-config", "engine-config", 1274794969);
-var H0a = new C(null, "device-curve25519", "device-curve25519", -1801463975);
+var U0a = new C(
+  null,
+  "device-curve25519",
+  "device-curve25519",
+  -1801463975
+);
 var Hz = new C(null, "events-default", "events-default", 525699113);
-var I0a = new C(null, "banner-mime", "banner-mime", 409777737);
-var LJa = new C(null, "reply-target", "reply-target", -54779647);
+var W0a = new C(null, "banner-mime", "banner-mime", 409777737);
+var PJa = new C(null, "reply-target", "reply-target", -54779647);
 var $m = new C(null, "count", "count", 2139924085);
 var Jqa = new C(null, "unknown-token", "unknown-token", -1161837959);
 var qra = new C(null, "verification-uri", "verification-uri", 1907100594);
-var Gx = new C(
-  null,
-  "room-topic",
-  "room-topic",
-  -1264906077
-);
+var Gx = new C(null, "room-topic", "room-topic", -1264906077);
 var IK = new C(null, "unread?", "unread?", -168163197);
-var sA = new C(null, "waveform", "waveform", 1355199399);
+var sA = new C(
+  null,
+  "waveform",
+  "waveform",
+  1355199399
+);
 var z7 = new C("search-idx", "supported?", "search-idx/supported?", -1586751818);
 var nra = new C(null, "establishing-secure-channel", "establishing-secure-channel", -417010963);
 var A7 = new C("room", "canSendMessages", "room/canSendMessages", -297621038);
 var wP = new C(null, "loaded", "loaded", -1246482293);
 var EH = new C(null, "explain", "explain", 484226146);
-var J0a = new C(
+var X0a = new C(null, "display-name-changed?", "display-name-changed?", -2056939893);
+var Y0a = new C(null, "ban-desc", "ban-desc", 1257265339);
+var Osa = new C(
   null,
-  "display-name-changed?",
-  "display-name-changed?",
-  -2056939893
+  "continuation-cannot-be-sent",
+  "continuation-cannot-be-sent",
+  -1814489435
 );
-var P0a = new C(null, "ban-desc", "ban-desc", 1257265339);
-var Osa = new C(null, "continuation-cannot-be-sent", "continuation-cannot-be-sent", -1814489435);
 var va = new C(null, "readably", "readably", 1129599760);
 var KBa = new C(null, "did-cancel", "did-cancel", 1180822389);
 var XZa = new C(null, "get-room-options", "get-room-options", 1625587228);
-var S0a = new C(null, "create-group", "create-group", -19493558);
+var b1a = new C(null, "create-group", "create-group", -19493558);
 var pp = new C(null, "handler-id", "handler-id", 1160395333);
-var IBa = new C(
-  null,
-  "did-accept-verification-request",
-  "did-accept-verification-request",
-  -1757136942
-);
+var IBa = new C(null, "did-accept-verification-request", "did-accept-verification-request", -1757136942);
 var Jp = new C(null, "data", "data", -232669377);
 var gRa = new C(null, "platform-name", "platform-name", -495923011);
-var ILa = new C(null, "guest-access", "guest-access", 492853608);
+var ZLa = new C(null, "guest-access", "guest-access", 492853608);
 var Poa = new C(null, "is-ignored", "is-ignored", -1337664094);
 var VA = new C(null, "sent", "sent", -1537501490);
 var BH = new C(null, "core", "core", -86019209);
 var m_a = new C(null, "data-ping", "data-ping", -1929672150);
 var fr = new C(null, "ttl-ms", "ttl-ms", 1305262875);
 var upa = new C(null, "pin", "pin", -2111774834);
-var T0a = new C(null, "navigation", "navigation", 369417);
-var No = new C(
-  null,
-  "by-len",
-  "by-len",
-  587837753
-);
+var d1a = new C(null, "navigation", "navigation", 369417);
+var No = new C(null, "by-len", "by-len", 587837753);
 var $Za = new Bc(null, "p1__29630#", "p1__29630#", 1005028276, null);
-var a_a = new C(null, "confirm-qr-scan", "confirm-qr-scan", 467792239);
+var a_a = new C(
+  null,
+  "confirm-qr-scan",
+  "confirm-qr-scan",
+  467792239
+);
 var b_a = new C("paradise.engine.spec", "room-filter", "paradise.engine.spec/room-filter", 471925878);
 var B7 = new C("auth-challenge", "kind", "auth-challenge/kind", 2024090359);
 var C7 = new C("paradise.shared.client.session-store", "get-setting", "paradise.shared.client.session-store/get-setting", 1995489196);
 var ON = new C(null, "failed", "failed", -1397425762);
-var U0a = new C(
-  null,
-  "new-password",
-  "new-password",
-  -1530942754
-);
+var l1a = new C(null, "new-password", "new-password", -1530942754);
 var AF = new C(null, "create", "create", -1301499256);
-var uv = new C(null, "nxt-old-id", "nxt-old-id", 1211095701);
+var uv = new C(
+  null,
+  "nxt-old-id",
+  "nxt-old-id",
+  1211095701
+);
 var d_a = new C(null, "desktop", "desktop", 1494219798);
 var D7 = new C("space-layout-entry", "type", "space-layout-entry/type", 1574363666);
 var Iqa = new C(null, "unauthorized", "unauthorized", -2089027806);
 var E7 = new C("space-layout-entry", "id", "space-layout-entry/id", -1240478530);
 var e_a = new C("stream", "patch?", "stream/patch?", 1243621535);
-var tMa = new C(null, "supports-sso?", "supports-sso?", 1552635876);
-var W0a = new C(
-  null,
-  "redact-messages",
-  "redact-messages",
-  -2105057748
-);
+var HMa = new C(null, "supports-sso?", "supports-sso?", 1552635876);
+var o1a = new C(null, "redact-messages", "redact-messages", -2105057748);
 var VN = new C(null, "virtual", "virtual", -1139229001);
-var aA = new C(null, "notification-count", "notification-count", 1374816045);
+var aA = new C(
+  null,
+  "notification-count",
+  "notification-count",
+  1374816045
+);
 var tfa = new C(null, "days", "days", -1394072564);
 var Zq = new C(null, "on-evict", "on-evict", 91944155);
 var hEa = new C(null, "unread-messages-count", "unread-messages-count", 745656162);
 var F7 = new C("paradise.engine.spec", "args-room-user", "paradise.engine.spec/args-room-user", 1466489249);
-var X0a = new C(null, "scope-all", "scope-all", -224010704);
-var LL = new C(
-  null,
-  "senderName",
-  "senderName",
-  -321882362
+var p1a = new C(null, "scope-all", "scope-all", -224010704);
+var LL = new C(null, "senderName", "senderName", -321882362);
+var q1a = new C(
+  "navigation.room-list.social",
+  "block",
+  "navigation.room-list.social/block",
+  -1319766755
 );
-var Y0a = new C("navigation.room-list.social", "block", "navigation.room-list.social/block", -1319766755);
 var CD = new C(null, "runtime", "runtime", -1331573996);
 var zk = new C("net", "proxy-fetch-raw!", "net/proxy-fetch-raw!", -1319657638);
-var b1a = new C(null, "fetch-media", "fetch-media", 1717907210);
+var s1a = new C(null, "fetch-media", "fetch-media", 1717907210);
 var wra = new C(null, "device-not-found", "device-not-found", -1954654071);
 var Bm = new C(null, "file-store", "file-store", -1323152370);
 var k_a = new C(null, "fetch-room-members", "fetch-room-members", -281022258);
-var d1a = new C(
-  "room-settings.matrix",
-  "redact-desc",
-  "room-settings.matrix/redact-desc",
-  601557109
-);
+var u1a = new C("room-settings.matrix", "redact-desc", "room-settings.matrix/redact-desc", 601557109);
 var zF = new C(null, "app-id", "app-id", 2035039555);
 var G7 = new C("paradise.engine.spec", "search-index-status", "paradise.engine.spec/search-index-status", 260456094);
 var rwa = new C(null, "kicked", "kicked", -1237440996);
@@ -60166,47 +60109,42 @@ var kQ = new C(null, "uia-session", "uia-session", 1632656376);
 var n_a = new C(null, "mark-read", "mark-read", 332267257);
 var DCa = new C(null, "conform-keys", "conform-keys", -1800041814);
 var k1a = new C(null, "native-forum?", "native-forum?", -2064472385);
-var Jt = new C(
-  null,
-  "cp-key",
-  "cp-key",
-  -1319509960
-);
+var Jt = new C(null, "cp-key", "cp-key", -1319509960);
 var p_a = new C(null, "teams-voice", "teams-voice", -1849693951);
-var SDa = new C(null, "scoped?", "scoped?", 1493075156);
+var SDa = new C(
+  null,
+  "scoped?",
+  "scoped?",
+  1493075156
+);
 var vra = new C(null, "missing-secrets-backup", "missing-secrets-backup", 132813770);
 var H7 = new C("paradise.engine.spec", "id", "paradise.engine.spec/id", 266583108);
 var LH = new C(null, "driver-url", "driver-url", -113031090);
-var l1a = new C("paradise.shared.client.session-store", "clear-all-shell-caches!", "paradise.shared.client.session-store/clear-all-shell-caches!", 451927119);
-var o1a = new C(
-  null,
-  "app_display_name",
-  "app_display_name",
-  -1880339318
-);
+var v1a = new C("paradise.shared.client.session-store", "clear-all-shell-caches!", "paradise.shared.client.session-store/clear-all-shell-caches!", 451927119);
+var w1a = new C(null, "app_display_name", "app_display_name", -1880339318);
 var Oz = new C(null, "history-visibility", "history-visibility", 126291939);
 var CH = new C(null, "alias-of", "alias-of", -450906190);
 var r_a = new C("stream", "previews", "stream/previews", -1112634235);
-var p1a = new C("navigation.actions", "knock-room", "navigation.actions/knock-room", 1136893691);
+var B1a = new C("navigation.actions", "knock-room", "navigation.actions/knock-room", 1136893691);
 var nE = new C(null, "fully-read", "fully-read", -86040784);
 var Et = new C(null, "deletes", "deletes", 2085953887);
 var bna = new C(null, "unknown-device", "unknown-device", -1440562419);
 var Gw = new C(null, "room-message", "room-message", -1615710152);
 var wF = new C(null, "on-update", "on-update", 1680216496);
-var t_a = new C(null, "load-draft", "load-draft", 1737317688);
+var t_a = new C(
+  null,
+  "load-draft",
+  "load-draft",
+  1737317688
+);
 var u_a = new C(null, "supports-servers?", "supports-servers?", 753999422);
 var v_a = new C(null, "copy-room-link", "copy-room-link", -1624764111);
 var I7 = new C("room", "pinned-event-ids", "room/pinned-event-ids", 1901023621);
-var vJa = new C(null, "m.new_content", "m.new_content", 1520470675);
+var zJa = new C(null, "m.new_content", "m.new_content", 1520470675);
 var ku = new C(null, "!state", "!state", 1311412932);
 var J7 = new Bc("cljs.spec.alpha", "tuple", "cljs.spec.alpha/tuple", -415901908, null);
-var hE = new C(
-  null,
-  "end-time",
-  "end-time",
-  -1849817460
-);
-var sJ = new C(null, "is-encrypted?", "is-encrypted?", -1801018432);
+var hE = new C(null, "end-time", "end-time", -1849817460);
+var oJ = new C(null, "is-encrypted?", "is-encrypted?", -1801018432);
 var Iz = new C(null, "redact", "redact", 591770150);
 var w_a = new C(null, "paginate-space", "paginate-space", -2143314894);
 var x_a = new C(null, "social-tab", "social-tab", -1107045241);
@@ -60214,186 +60152,190 @@ var vk = new C(null, "error", "error", -978969032);
 var cF = new C(null, "live", "live", -1610148039);
 var Tla = new C(null, "controlled-audio-devices", "controlled-audio-devices", -309863409);
 var y_a = new C(null, "send-voice-message", "send-voice-message", -225487358);
-var K7 = new C(
-  null,
-  "object",
-  "object",
-  1474613949
-);
-var q1a = new C(null, "manage-roles-desc", "manage-roles-desc", -346641005);
+var K7 = new C(null, "object", "object", 1474613949);
+var C1a = new C(null, "manage-roles-desc", "manage-roles-desc", -346641005);
 var L7 = new C("manifest", "description", "manifest/description", -1558006865);
 var GJ = new C(null, "waiting", "waiting", 895906735);
 var M7 = new C("calling", "native-driver", "calling/native-driver", -968946472);
-var fJa = new C(null, "hit-start?", "hit-start?", -22126245);
-var GLa = new C(null, "allow-self-role-change?", "allow-self-role-change?", 655929139);
+var kJa = new C(null, "hit-start?", "hit-start?", -22126245);
+var VLa = new C(null, "allow-self-role-change?", "allow-self-role-change?", 655929139);
 var N7 = new C("auth-challenge", "input", "auth-challenge/input", 470324535);
 var Kk = new C(null, "args", "args", 1315556576);
 var A_a = new C(null, "sender-clan-tag", "sender-clan-tag", -1491544549);
-var Tna = new C(null, "local-created-at", "local-created-at", 980868649);
+var Tna = new C(
+  null,
+  "local-created-at",
+  "local-created-at",
+  980868649
+);
 var zRa = new C(null, "has-idb?", "has-idb?", -927243929);
 var O7 = new C(null, "msg-id", "msg-id", -1965771869);
 var PI = new C(null, "server-url", "server-url", 1982223374);
-var s1a = new C(null, "reached-start?", "reached-start?", 1339415366);
+var F1a = new C(null, "reached-start?", "reached-start?", 1339415366);
 var aCa = new C(null, "raw-url", "raw-url", -1085191716);
 var B_a = new Bc(null, "p1__29636#", "p1__29636#", -1090039010, null);
 var aP = new C(null, "pct", "pct", 1209357649);
-var Dha = new C(
-  null,
-  "suppressed",
-  "suppressed",
-  -5041288
-);
+var Dha = new C(null, "suppressed", "suppressed", -5041288);
 var wna = new C(null, "is-sending", "is-sending", 245614474);
-var P7 = new C(null, "display_name", "display_name", -1494335013);
-var MGa = new C(null, "m.call.member", "m.call.member", -344211120);
-var zGa = new C(null, "isNotification", "isNotification", -1979327074);
+var P7 = new C(
+  null,
+  "display_name",
+  "display_name",
+  -1494335013
+);
+var PGa = new C(null, "m.call.member", "m.call.member", -344211120);
+var DGa = new C(null, "isNotification", "isNotification", -1979327074);
 var KP = new C(null, "policy", "policy", 902736495);
-var u1a = new C(null, "!active-user-id", "!active-user-id", 2006380014);
+var I1a = new C(null, "!active-user-id", "!active-user-id", 2006380014);
 var Zl = new C("uniffi", "code", "uniffi/code", -793294771);
 var dF = new C(null, "space", "space", 348133475);
-var Q7 = new Bc(
-  null,
-  "notifications-edn",
-  "notifications-edn",
-  1135922185,
-  null
-);
+var Q7 = new Bc(null, "notifications-edn", "notifications-edn", 1135922185, null);
 var BDa = new C(null, "pending?", "pending?", -2133618792);
-var Ofa = new C(null, "cache?", "cache?", -1601953949);
+var Ofa = new C(
+  null,
+  "cache?",
+  "cache?",
+  -1601953949
+);
 var Wna = new C(null, "forwarder", "forwarder", -920358665);
-var v1a = new C(null, "logout_devices", "logout_devices", 1779734448);
-var WKa = new C("room-settings.roles", "configure-thresholds", "room-settings.roles/configure-thresholds", 1570922684);
+var K1a = new C(null, "logout_devices", "logout_devices", 1779734448);
+var nLa = new C("room-settings.roles", "configure-thresholds", "room-settings.roles/configure-thresholds", 1570922684);
 var E_a = new C(null, "paginate-thread", "paginate-thread", 622282096);
-var tIa = new C(null, "t-handle", "t-handle", 1807761584);
+var wIa = new C(null, "t-handle", "t-handle", 1807761584);
 var S_a = new C("merge", "replace?", "merge/replace?", -914523787);
-var HFa = new C(null, "localNotificationsCount", "localNotificationsCount", -1333802909);
-var po = new C(null, "list", "list", 765357683);
+var KFa = new C(null, "localNotificationsCount", "localNotificationsCount", -1333802909);
+var po = new C(
+  null,
+  "list",
+  "list",
+  765357683
+);
 var R7 = new C("room", "membership", "room/membership", 257997144);
 var T_a = new C("paradise.shared.utils.helpers", "hex->rgba", "paradise.shared.utils.helpers/hex->rgba", -1252770479);
-var w1a = new C(null, "platform", "platform", -1086422114);
+var L1a = new C(null, "platform", "platform", -1086422114);
 var St = new C(null, "on-count-fn", "on-count-fn", 165995247);
 var G_a = new C(null, "non-favorite", "non-favorite", 131230819);
-var uoa = new C(
-  null,
-  "active-service-members-count",
-  "active-service-members-count",
-  -156627674
+var uoa = new C(null, "active-service-members-count", "active-service-members-count", -156627674);
+var O1a = new C(null, "erase", "erase", 2118177471);
+var X_a = new C(
+  "clank.platform.storage",
+  "storage-host-bridge",
+  "clank.platform.storage/storage-host-bridge",
+  1903721989
 );
-var B1a = new C(null, "erase", "erase", 2118177471);
-var X_a = new C("clank.platform.storage", "storage-host-bridge", "clank.platform.storage/storage-host-bridge", 1903721989);
-var C1a = new C("settings.profile", "display-name-placeholder", "settings.profile/display-name-placeholder", 1034691067);
+var W1a = new C("settings.profile", "display-name-placeholder", "settings.profile/display-name-placeholder", 1034691067);
 var J_a = new C(null, "discord-dave", "discord-dave", 1192204640);
 var Lqa = new C(null, "unrecognized", "unrecognized", 301694737);
 var GBa = new C(null, "did-fail", "did-fail", 1615236105);
-var nx = new C(
-  null,
-  "room-history-visibility",
-  "room-history-visibility",
-  -1591619115
-);
+var nx = new C(null, "room-history-visibility", "room-history-visibility", -1591619115);
 var K_a = new C(null, "exports", "exports", -745008272);
-var S7 = new Bc("cljs.core", "fn?", "cljs.core/fn?", 71876239, null);
+var S7 = new Bc(
+  "cljs.core",
+  "fn?",
+  "cljs.core/fn?",
+  71876239,
+  null
+);
 var L_a = new C(null, "copy-files", "copy-files", -2103265176);
 var M_a = new C(null, "fetch-frequent-emotes", "fetch-frequent-emotes", 395094894);
 var vF = new C(null, "event", "event", 301435442);
 var nha = new C(null, "rate-limit", "rate-limit", 1748082022);
 var T7 = new C(null, "options-edn", "options-edn", -541572029);
-var N_a = new C(
-  "paradise.shared.client.session-store",
-  "load-nav-state",
-  "paradise.shared.client.session-store/load-nav-state",
-  1769873329
-);
+var N_a = new C("paradise.shared.client.session-store", "load-nav-state", "paradise.shared.client.session-store/load-nav-state", 1769873329);
 var qm = new C(null, "value", "value", 305978217);
-var Fp = new C(null, "min-level", "min-level", 1634684919);
-var F1a = new C(null, "text-only?", "text-only?", 874713960);
-var FLa = new C("room-settings.moderation", "lead", "room-settings.moderation/lead", 637234008);
+var Fp = new C(
+  null,
+  "min-level",
+  "min-level",
+  1634684919
+);
+var Z1a = new C(null, "text-only?", "text-only?", 874713960);
+var TLa = new C("room-settings.moderation", "lead", "room-settings.moderation/lead", 637234008);
 var U7 = new C("member", "avatar-url", "member/avatar-url", 42625455);
 var P_a = new C(null, "default-encrypted?", "default-encrypted?", 1430712290);
-var I1a = new C(null, "medium", "medium", -1864319384);
+var B2a = new C(null, "medium", "medium", -1864319384);
 var V7 = new C("thread", "reply-count", "thread/reply-count", 1327031833);
-var K1a = new C(
+var C2a = new C(null, "quick-switcher", "quick-switcher", -42643768);
+var rra = new C(
   null,
-  "quick-switcher",
-  "quick-switcher",
-  -42643768
+  "continuation-sender",
+  "continuation-sender",
+  1361193621
 );
-var rra = new C(null, "continuation-sender", "continuation-sender", 1361193621);
-var L1a = new C(null, "encrypted-local", "encrypted-local", -468015012);
+var D2a = new C(null, "encrypted-local", "encrypted-local", -468015012);
 var W = new C(null, "got", "got", -1674745710);
-var O1a = new C("matrix-settings", "rename-device", "matrix-settings/rename-device", -1591551518);
+var E2a = new C("matrix-settings", "rename-device", "matrix-settings/rename-device", -1591551518);
 var W7 = new C("auth-challenge-input", "label", "auth-challenge-input/label", -722502161);
 var X7 = new C("timeline", "reactions", "timeline/reactions", -548135971);
-var W1a = new C(
-  "navigation.actions",
-  "mark-read",
-  "navigation.actions/mark-read",
-  1136340830
-);
+var K2a = new C("navigation.actions", "mark-read", "navigation.actions/mark-read", 1136340830);
 var Y7 = new C("dm-pop", "id", "dm-pop/id", 478507815);
-var DGa = new C(null, "messagePreview", "messagePreview", -312672248);
+var GGa = new C(null, "messagePreview", "messagePreview", -312672248);
 var uFa = new C(null, "notification-type", "notification-type", -1128323787);
 var Z7 = new C("search-idx", "running?", "search-idx/running?", 1472886845);
 var Ps = new C(null, "trace", "trace", -1082747415);
 var Y_a = new C("cljs.spec.alpha", "pred", "cljs.spec.alpha/pred", -798342594);
 var HK = new C(null, "isSpace", "isSpace", -582636123);
-var Z1a = new C(null, "bridging-context", "bridging-context", -1246734306);
-var Jfa = new Bc(
+var O2a = new C(null, "bridging-context", "bridging-context", -1246734306);
+var Jfa = new Bc(null, "keyword", "keyword", -1843046022, null);
+var dp = new C(
   null,
-  "keyword",
-  "keyword",
-  -1843046022,
-  null
+  "disallow",
+  "disallow",
+  -861898595
 );
-var dp = new C(null, "disallow", "disallow", -861898595);
 var $7 = new C("paradise.shared.utils.helpers", "normalize-keyword", "paradise.shared.utils.helpers/normalize-keyword", -626811568);
 var Opa = new C(null, "backed-up-count", "backed-up-count", 1366686393);
 var Joa = new C(null, "active-members-count", "active-members-count", -995295171);
 var $_a = new Bc("cljs.core", "set?", "cljs.core/set?", -1176684971, null);
 var Una = new C(null, "can-be-replied-to", "can-be-replied-to", -1488179318);
-var gKa = new C(
-  null,
-  "ignored?",
-  "ignored?",
-  1968704707
+var kKa = new C(null, "ignored?", "ignored?", 1968704707);
+var a8 = new C(
+  "paradise.shared.utils.helpers",
+  "slugify-shortcode",
+  "paradise.shared.utils.helpers/slugify-shortcode",
+  -703947890
 );
-var a8 = new C("paradise.shared.utils.helpers", "slugify-shortcode", "paradise.shared.utils.helpers/slugify-shortcode", -703947890);
 var Js = new C(null, "room-id", "room-id", -400380425);
-var B2a = new C("call", "init-widget", "call/init-widget", -1230905615);
+var U2a = new C("call", "init-widget", "call/init-widget", -1230905615);
 var b8 = new C("stream", "rooms", "stream/rooms", 73022560);
-var C2a = new C(null, "empty-states", "empty-states", -463479665);
-var D2a = new C(null, "jr-public-desc", "jr-public-desc", 1885632579);
+var V2a = new C(null, "empty-states", "empty-states", -463479665);
+var W2a = new C(null, "jr-public-desc", "jr-public-desc", 1885632579);
 var ov = new C(null, "merged-utds", "merged-utds", -1708399459);
-var Hha = new C(
+var Hha = new C(null, "sampled", "sampled", -1590460609);
+var Pna = new C(
   null,
-  "sampled",
-  "sampled",
-  -1590460609
+  "history-visibility-override",
+  "history-visibility-override",
+  -1034217570
 );
-var Pna = new C(null, "history-visibility-override", "history-visibility-override", -1034217570);
 var c8 = new Bc(null, "room-id", "room-id", 1240151102, null);
-var BFa = new C(null, "auto-open?", "auto-open?", -1195430036);
+var FFa = new C(null, "auto-open?", "auto-open?", -1195430036);
 var apa = new C(null, "guest-can-join", "guest-can-join", 935258968);
 var xL = new C(null, "action", "action", -811238024);
 var d0a = new C(null, "worker-data", "worker-data", -1211259903);
 var Fu = new C(null, "newest-event-id", "newest-event-id", -292762138);
-var E2a = new C(null, "delay-ms", "delay-ms", -59253516);
-var d8 = new C(
-  "member",
-  "avatar-decoration",
-  "member/avatar-decoration",
-  -41486403
+var X2a = new C(null, "delay-ms", "delay-ms", -59253516);
+var d8 = new C("member", "avatar-decoration", "member/avatar-decoration", -41486403);
+var Eva = new C(
+  null,
+  "unbanned",
+  "unbanned",
+  -1405672394
 );
-var Eva = new C(null, "unbanned", "unbanned", -1405672394);
 var $E = new C(null, "decimals", "decimals", 1715096484);
 var sja = new C(null, "timeline-source", "timeline-source", 476750562);
 var Lha = new C(null, "vol_", "vol_", -461594303);
 var f0a = new C(null, "profile-schema", "profile-schema", -522828557);
-var D2 = new C(null, "lang", "lang", -1819677104);
-var K2a = new C(null, "ungroup", "ungroup", -1629254184);
-var O2a = new C(null, "history-label", "history-label", -1528641373);
+var L2 = new C(null, "lang", "lang", -1819677104);
+var Y2a = new C(null, "ungroup", "ungroup", -1629254184);
+var Z2a = new C(null, "history-label", "history-label", -1528641373);
 var goa = new C(null, "invite-avatars", "invite-avatars", -537266190);
-var NHa = new C("room-settings.tabs", "permissions", "room-settings.tabs/permissions", -489046804);
+var $Ha = new C(
+  "room-settings.tabs",
+  "permissions",
+  "room-settings.tabs/permissions",
+  -489046804
+);
 var f8 = new C("notif-toggle", "label", "notif-toggle/label", 1261076673);
 var Zt = new C(null, "tok-keys", "tok-keys", -1461428688);
 var g8 = new C("arg", "space-id", "arg/space-id", -1183745410);
@@ -60401,26 +60343,27 @@ var bF = new C(null, "native", "native", -613060878);
 var bw = new C(null, "call-reject", "call-reject", -1374071675);
 var i0a = new C(null, "category-id", "category-id", 1171211503);
 var zI = new C(null, "space-id", "space-id", -1184098216);
-var BL = new C(
-  null,
-  "senderAvatar",
-  "senderAvatar",
-  -1247248248
+var BL = new C(null, "senderAvatar", "senderAvatar", -1247248248);
+var h8 = new C(
+  "paradise.engine.spec",
+  "source",
+  "paradise.engine.spec/source",
+  1196281469
 );
-var h8 = new C("paradise.engine.spec", "source", "paradise.engine.spec/source", 1196281469);
 var j0a = new Bc("cljs.spec.alpha", "conformer", "cljs.spec.alpha/conformer", 2140085535, null);
 var CK = new C(null, "is-space?", "is-space?", 1147141193);
 var BF = new C(null, "login", "login", 55217519);
 var sD = new C(null, "expired", "expired", 917709975);
 var i8 = new Bc("cljs.spec.alpha", "nilable", "cljs.spec.alpha/nilable", 1628308748, null);
-var U2a = new C(null, "is-forum", "is-forum", -1761424072);
-var Noa = new C(
+var c3a = new C(null, "is-forum", "is-forum", -1761424072);
+var Noa = new C(null, "num-unread-mentions", "num-unread-mentions", 339877135);
+var l0a = new Bc(
   null,
-  "num-unread-mentions",
-  "num-unread-mentions",
-  339877135
+  "stream-event-spec",
+  "stream-event-spec",
+  -1050854978,
+  null
 );
-var l0a = new Bc(null, "stream-event-spec", "stream-event-spec", -1050854978, null);
 var vpa = new C(null, "invalid-server-name", "invalid-server-name", -1259931597);
 var m0a = new C(null, "suspend-session", "suspend-session", 999127362);
 var qma = new C(null, "join-existing", "join-existing", -1297852926);
@@ -60428,25 +60371,20 @@ var vna = new C(null, "cache", "cache", -1237023054);
 var Rq = new C(null, "run-form", "run-form", 405647397);
 var yJ = new C(null, "groups", "groups", -136896102);
 var cv = new C(null, "warn", "warn", -436710552);
-var j8 = new C(
-  "paradise.engine.spec",
-  "rpc-ret-base",
-  "paradise.engine.spec/rpc-ret-base",
-  1947316411
+var j8 = new C("paradise.engine.spec", "rpc-ret-base", "paradise.engine.spec/rpc-ret-base", 1947316411);
+var d3a = new C(
+  null,
+  "mention-room",
+  "mention-room",
+  317749994
 );
-var V2a = new C(null, "mention-room", "mention-room", 317749994);
 var o0a = new C(null, "ban-member", "ban-member", 1374156967);
 var Dqa = new C(null, "too-large", "too-large", 998181450);
 var QL = new C(null, "delay-id", "delay-id", -1255803259);
-var W2a = new C("container.member-actions", "kick", "container.member-actions/kick", 2054753981);
+var h3a = new C("container.member-actions", "kick", "container.member-actions/kick", 2054753981);
 var D0a = new Bc(null, "integer", "integer", 1035809817, null);
-var WEa = new C(null, "oauth-config", "oauth-config", -1111879249);
-var k8 = new C(
-  "auth-challenge",
-  "expires-at",
-  "auth-challenge/expires-at",
-  1341322180
-);
+var $Ea = new C(null, "oauth-config", "oauth-config", -1111879249);
+var k8 = new C("auth-challenge", "expires-at", "auth-challenge/expires-at", 1341322180);
 var Yz = new C(null, "highlight-count", "highlight-count", -1134070777);
 var MHa = new C(null, "is-voice?", "is-voice?", -2092828895);
 var lG = new C(null, "gfn", "gfn", 791517474);
@@ -60454,60 +60392,60 @@ var l8 = new C("stream", "removals", "stream/removals", 769102260);
 var q0a = new C(null, "hidden?", "hidden?", 1339691380);
 var r0a = new C(null, "send-attachments", "send-attachments", 187151418);
 var m8 = new C(null, "web-worker", "web-worker", 1992695369);
-var $Fa = new C(null, "sskSeed", "sskSeed", -515204701);
-var X2a = new C(null, "container", "container", -1736937707);
-var qA = new C(
-  null,
-  "root-event",
-  "root-event",
-  -1910319581
+var eGa = new C(null, "sskSeed", "sskSeed", -515204701);
+var j3a = new C(null, "container", "container", -1736937707);
+var qA = new C(null, "root-event", "root-event", -1910319581);
+var DG = new C(
+  "cljs.spec.alpha",
+  "cpred",
+  "cljs.spec.alpha/cpred",
+  -693471218
 );
-var DG = new C("cljs.spec.alpha", "cpred", "cljs.spec.alpha/cpred", -693471218);
 var n8 = new C("timeline", "is-own?", "timeline/is-own?", 25660262);
 var t0a = new C(null, "fetch-room-membership", "fetch-room-membership", -84978039);
 var o8 = new C("room-config", "can-edit?", "room-config/can-edit?", -1006052092);
 var Yu = new C(null, "gen", "gen", 142575302);
 var mE = new C(null, "read-private", "read-private", -2053490997);
 var p8 = new C("paradise.engine.spec", "events", "paradise.engine.spec/events", -650393831);
-var u0a = new C(
+var u0a = new C(null, "session-config", "session-config", 1703331433);
+var qIa = new C(
   null,
-  "session-config",
-  "session-config",
-  1703331433
+  "emoji-target-id",
+  "emoji-target-id",
+  958876789
 );
-var nIa = new C(null, "emoji-target-id", "emoji-target-id", 958876789);
 var yoa = new C(null, "cached-user-defined-notification-mode", "cached-user-defined-notification-mode", 1595801194);
 var fv = new C(null, "room-cooldowns", "room-cooldowns", -47094336);
-var L2 = new C("paradise.shared.client.session-store", "clear-session!", "paradise.shared.client.session-store/clear-session!", 619098796);
+var O2 = new C("paradise.shared.client.session-store", "clear-session!", "paradise.shared.client.session-store/clear-session!", 619098796);
 var OF = new C(null, "transport", "transport", -649001056);
 var v0a = new C(null, "qr-data", "qr-data", -504970292);
-var Wx = new C(
+var Wx = new C(null, "leave", "leave", 1022579443);
+var Eoa = new C(
   null,
-  "leave",
-  "leave",
-  1022579443
+  "active-room-call-participants",
+  "active-room-call-participants",
+  1109211697
 );
-var Eoa = new C(null, "active-room-call-participants", "active-room-call-participants", 1109211697);
 var KA = new C(null, "video-info", "video-info", 55010532);
 var w0a = new C(null, "portable-only?", "portable-only?", -439765223);
 var Mr = new C(null, "color", "color", 1011675173);
 var cpa = new C(null, "latest-event", "latest-event", -1279229590);
 var gha = new C(null, "xfn", "xfn", 538978120);
 var r8 = new C(null, "get-permissions-panel", "get-permissions-panel", -1768471172);
-var UGa = new C(
-  "room-settings",
-  "overview-space-desc",
-  "room-settings/overview-space-desc",
-  -1241290544
-);
+var ZGa = new C("room-settings", "overview-space-desc", "room-settings/overview-space-desc", -1241290544);
 var s8 = new C("member", "nameplate", "member/nameplate", 408260970);
-var Lz = new C(null, "users-default", "users-default", 1035920704);
+var Lz = new C(
+  null,
+  "users-default",
+  "users-default",
+  1035920704
+);
 var zDa = new C(null, "namespaced-handlers", "namespaced-handlers", 55631923);
-var sMa = new C(null, "stages", "stages", -442109532);
+var GMa = new C(null, "stages", "stages", -442109532);
 var WE = new C(null, "mute", "mute", 1151223646);
 var hma = new C(null, "per-participant-keys", "per-participant-keys", -770221306);
-var TLa = new C(null, "my-power-level", "my-power-level", -679698150);
-var Y2a = new C("matrix-settings", "sync-status", "matrix-settings/sync-status", 1630087087);
+var cMa = new C(null, "my-power-level", "my-power-level", -679698150);
+var k3a = new C("matrix-settings", "sync-status", "matrix-settings/sync-status", 1630087087);
 var y0a = new C(null, "spoiler?", "spoiler?", -1657038115);
 var Xu = new C(null, "sleep", "sleep", -1932665860);
 var eP = new C(null, "m.in_reply_to", "m.in_reply_to", -726495862);
@@ -60518,80 +60456,75 @@ var u8 = new C("room-config", "can-edit-avatar?", "room-config/can-edit-avatar?"
 var uEa = new C(null, "qr-bytes", "qr-bytes", -948517101);
 var xpa = new C(null, "server-unreachable", "server-unreachable", -2110436302);
 var z0a = new C(null, "toggle-pin", "toggle-pin", -2052793827);
-var mra = new C(null, "syncing-secrets", "syncing-secrets", 1185820496);
+var mra = new C(
+  null,
+  "syncing-secrets",
+  "syncing-secrets",
+  1185820496
+);
 var Aia = new C(null, "preamble-fn", "preamble-fn", -900320209);
 var v8 = new C("manifest", "shadow-module", "manifest/shadow-module", 1757296701);
 var A0a = new C("paradise.engine.spec", "ret-search-directory", "paradise.engine.spec/ret-search-directory", -284238038);
 var vN = new C(null, "roles", "roles", 143379530);
 var OI = new C(null, "username", "username", 1605666410);
-var UG = new C(
-  "cljs.spec.alpha",
-  "accept",
-  "cljs.spec.alpha/accept",
-  370988198
-);
+var UG = new C("cljs.spec.alpha", "accept", "cljs.spec.alpha/accept", 370988198);
 var w8 = new Bc("cljs.core", "keyword?", "cljs.core/keyword?", 713156450, null);
 var xia = new C(null, "time", "time", 1385887882);
 var XBa = new C(null, "read-marker", "read-marker", -894785870);
-var Z2a = new C(null, "gap", "gap", 80255254);
-var sJa = new C(null, "search_categories", "search_categories", 1887737049);
-var uJa = new C(null, "result", "result", 1415092211);
+var m3a = new C(null, "gap", "gap", 80255254);
+var vJa = new C(null, "search_categories", "search_categories", 1887737049);
+var xJa = new C(null, "result", "result", 1415092211);
 var una = new C(null, "pagination", "pagination", -1553654604);
 var Zaa = new C(null, "factory", "factory", 63933746);
 var lra = new C(null, "user-code", "user-code", -1844358222);
-var rp = new C(
-  "default",
-  "console",
-  "default/console",
-  -1389954628
+var rp = new C("default", "console", "default/console", -1389954628);
+var C0a = new C(
+  "paradise.engine.spec",
+  "ret-room-notifications",
+  "paradise.engine.spec/ret-room-notifications",
+  2102222145
 );
-var C0a = new C("paradise.engine.spec", "ret-room-notifications", "paradise.engine.spec/ret-room-notifications", 2102222145);
 var Kx = new C(null, "space-parent", "space-parent", -608047569);
 var gG = new C(null, "opt", "opt", -794706369);
 var HA = new C(null, "details", "details", 1956795411);
 var ofa = new C(null, "msecs", "msecs", 1711980553);
 var R0a = new C("paradise.shared.utils.helpers", "set-html-attr!", "paradise.shared.utils.helpers/set-html-attr!", -1969350583);
 var aDa = new C(null, "wasm", "wasm", -969992002);
-var iNa = new C(
-  null,
-  "nick-changed?",
-  "nick-changed?",
-  1176994545
-);
-var jKa = new C(null, "everyone?", "everyone?", 2052946261);
+var tNa = new C(null, "nick-changed?", "nick-changed?", 1176994545);
+var nKa = new C(null, "everyone?", "everyone?", 2052946261);
 var qda = new Bc("cljs.core", "ExceptionInfo", "cljs.core/ExceptionInfo", 701839050, null);
 var SQ = new C(null, "homeserverUrl", "homeserverUrl", 1490673264);
 var Nk = new C(null, "adapters", "adapters", -1589387507);
 var x8 = new C("profile-schema", "live-url-preview?", "profile-schema/live-url-preview?", -119778840);
 var y8 = new C(null, "update-room-permissions", "update-room-permissions", 1899726584);
-var E0a = new C(
+var E0a = new C(null, "clear-all-pushers", "clear-all-pushers", -718587937);
+var n3a = new C(null, "preset-coadmin", "preset-coadmin", 1496556620);
+var Rga = new C(
   null,
-  "clear-all-pushers",
-  "clear-all-pushers",
-  -718587937
+  "last",
+  "last",
+  1105735132
 );
-var c3a = new C(null, "preset-coadmin", "preset-coadmin", 1496556620);
-var Rga = new C(null, "last", "last", 1105735132);
-var FIa = new C(null, "grid-row", "grid-row", -1737175087);
+var IIa = new C(null, "grid-row", "grid-row", -1737175087);
 var G0a = new C(null, "servers", "servers", 1881102005);
 var z8 = new C("member", "clan-tag", "member/clan-tag", -1358915204);
 var lE = new C(null, "undisclosed", "undisclosed", -535496822);
 var V0a = new Bc("taoensso.telemere.utils", "uid-fn", "taoensso.telemere.utils/uid-fn", 790130699, null);
-var A8 = new C(
-  "paradise.shared.client.session-store",
-  "slim-timeline-snapshot",
-  "paradise.shared.client.session-store/slim-timeline-snapshot",
-  2055367794
+var A8 = new C("paradise.shared.client.session-store", "slim-timeline-snapshot", "paradise.shared.client.session-store/slim-timeline-snapshot", 2055367794);
+var XP = new C(
+  null,
+  "animal-need",
+  "animal-need",
+  1163176027
 );
-var XP = new C(null, "animal-need", "animal-need", 1163176027);
 var SGa = new C(null, "tabs", "tabs", -779855354);
-var d3a = new C(null, "permissions-desc", "permissions-desc", -1505485063);
+var o3a = new C(null, "permissions-desc", "permissions-desc", -1505485063);
 var Wu = new C(null, "updated-at", "updated-at", -1592622336);
 var Kma = new C(null, "mcs-malformed-json", "mcs-malformed-json", -1036852096);
-var h3a = new C(null, "doorbell", "doorbell", -649029634);
+var p3a = new C(null, "doorbell", "doorbell", -649029634);
 var GK = new C(null, "isMarkedUnread", "isMarkedUnread", 77825428);
 var B8 = new C("member", "is-owner?", "member/is-owner?", -1715031091);
-var j3a = new C(
+var q3a = new C(
   "room-settings.matrix",
   "manage-space-desc",
   "room-settings.matrix/manage-space-desc",
@@ -60600,112 +60533,108 @@ var j3a = new C(
 var K0a = new C("notif-ev", "avatar-url", "notif-ev/avatar-url", 634820443);
 var L0a = new C(null, "chat", "chat", -518268339);
 var C8 = new C(null, "encrypted?", "encrypted?", 491110927);
-var rKa = new C("room-settings.matrix", "jr-knock-desc", "room-settings.matrix/jr-knock-desc", 2001772067);
+var vKa = new C("room-settings.matrix", "jr-knock-desc", "room-settings.matrix/jr-knock-desc", 2001772067);
 var a1a = new C(null, "data-pill", "data-pill", 623162784);
 var Mu = new C(null, "dirty-rooms", "dirty-rooms", -147639608);
 var CBa = new C(null, "paginating", "paginating", 1767523377);
-var opa = new C(
+var opa = new C(null, "requires-client", "requires-client", -186963445);
+var M0a = new C(
   null,
-  "requires-client",
-  "requires-client",
-  -186963445
+  "get-client-context",
+  "get-client-context",
+  -477395803
 );
-var M0a = new C(null, "get-client-context", "get-client-context", -477395803);
 var N0a = new C(null, "create-poll", "create-poll", 478713308);
 var lfa = new C(null, "formatter", "formatter", -483008823);
 var Fha = new C(null, "rate-limited", "rate-limited", 1069945372);
 var O0a = new C(null, "mobile", "mobile", 1403078170);
 var e1a = new C(null, "display-name-style", "display-name-style", -807113489);
 var D8 = new C("stream", "payload", "stream/payload", -717356092);
-var k3a = new C(
-  "container.header",
-  "pinned-messages",
-  "container.header/pinned-messages",
-  772348144
+var s3a = new C("container.header", "pinned-messages", "container.header/pinned-messages", 772348144);
+var Q0a = new C(
+  null,
+  "room-profile-schema-edn",
+  "room-profile-schema-edn",
+  1576734177
 );
-var Q0a = new C(null, "room-profile-schema-edn", "room-profile-schema-edn", 1576734177);
 var My = new C(null, "formatted", "formatted", 370157929);
-var aJa = new C(null, "root-sender", "root-sender", 1348258605);
-var WJa = new C(null, "proxy?", "proxy?", -462626792);
-var m3a = new C(null, "send-messages", "send-messages", 2076180917);
+var fJa = new C(null, "root-sender", "root-sender", 1348258605);
+var $Ja = new C(null, "proxy?", "proxy?", -462626792);
+var v3a = new C(null, "send-messages", "send-messages", 2076180917);
 var Daa = new C(null, "alt-impl", "alt-impl", 670969595);
-var n3a = new C(null, "power-prefix", "power-prefix", -1689876924);
-var eGa = new C(null, "queued", "queued", 1701634607);
-var O2 = new C(
+var w3a = new C(null, "power-prefix", "power-prefix", -1689876924);
+var qGa = new C(null, "queued", "queued", 1701634607);
+var f4 = new C(
   "paradise.shared.client.session-store",
   "load-sessions",
   "paradise.shared.client.session-store/load-sessions",
   1859284863
 );
 var F8 = new C("notif-toggle", "disabled?", "notif-toggle/disabled?", -2115327508);
-var o3a = new C(null, "send_attempt", "send_attempt", 1298581704);
+var x3a = new C(null, "send_attempt", "send_attempt", 1298581704);
 var G8 = new C("thread", "root-event-id", "thread/root-event-id", -1571977977);
-var p3a = new C(null, "extract-raw", "extract-raw", 1824319671);
-var s3a = new C(null, "address", "address", 559499426);
+var z3a = new C(null, "extract-raw", "extract-raw", 1824319671);
+var A3a = new C(null, "address", "address", 559499426);
 var bha = new C(null, "okay", "okay", 675029136);
-var H8 = new C(
-  "paradise.shared.utils.helpers",
-  "trigger-text-download!",
-  "paradise.shared.utils.helpers/trigger-text-download!",
-  1459685902
+var H8 = new C("paradise.shared.utils.helpers", "trigger-text-download!", "paradise.shared.utils.helpers/trigger-text-download!", 1459685902);
+var Wsa = new C(
+  null,
+  "knock-restricted",
+  "knock-restricted",
+  -188407107
 );
-var Wsa = new C(null, "knock-restricted", "knock-restricted", -188407107);
 var I8 = new C("profile", "sub-id", "profile/sub-id", -430986489);
-var TGa = new C("room-settings.tabs", "overview", "room-settings.tabs/overview", 1149388860);
-var xJa = new C(null, "data-b64", "data-b64", 1208670554);
+var XGa = new C("room-settings.tabs", "overview", "room-settings.tabs/overview", 1149388860);
+var BJa = new C(null, "data-b64", "data-b64", 1208670554);
 var Mz = new C(null, "users", "users", -713552705);
 var Oy = new C(null, "avatar", "avatar", -1607499307);
 var ffa = new C(null, "pnum!", "pnum!", 837651383);
 var zra = new C(null, "unsupported-qr-code-type", "unsupported-qr-code-type", -990806261);
-var iha = new C(
-  null,
-  "error-fn",
-  "error-fn",
-  -171437615
-);
-var w3a = new C(null, "account-management-uri", "account-management-uri", -1522502336);
+var iha = new C(null, "error-fn", "error-fn", -171437615);
+var C3a = new C(null, "account-management-uri", "account-management-uri", -1522502336);
 var Z0a = new C("paradise.engine.spec", "ret-session-auth", "paradise.engine.spec/ret-session-auth", -1312617713);
 var $0a = new C("stream", "policy", "stream/policy", 1089583599);
 var GM = new C(null, "isBold", "isBold", -1151764210);
 var NA = new C(null, "total-count", "total-count", -1999441386);
 var nG = new C(null, "pred-exprs", "pred-exprs", 1792271395);
-var F3a = new C("room-settings.matrix", "preset-member", "room-settings.matrix/preset-member", 460491204);
-var J8 = new Bc(null, "any?", "any?", -318999933, null);
+var E3a = new C("room-settings.matrix", "preset-member", "room-settings.matrix/preset-member", 460491204);
+var J8 = new Bc(
+  null,
+  "any?",
+  "any?",
+  -318999933,
+  null
+);
 var oo = new C(null, "string", "string", -1989541586);
 var K8 = new C("arg", "url", "arg/url", 276381740);
 var tu = new C(null, "done?", "done?", -1847001718);
 var Yha = new C(null, "hex-lowercase", "hex-lowercase", 1090135664);
-var eKa = new C(null, "download?", "download?", 1297744651);
+var iKa = new C(null, "download?", "download?", 1297744651);
 var c1a = new C("stream", "preview", "stream/preview", 1219587218);
 var L8 = new C("auth-challenge", "qr-image", "auth-challenge/qr-image", -1292151678);
 var ZCa = new C(null, "wasm-url", "wasm-url", 1526403604);
-var G3a = new C(
+var F3a = new C(null, "accounts", "accounts", -935308676);
+var Xz = new C(
   null,
-  "accounts",
-  "accounts",
-  -935308676
+  "power-levels",
+  "power-levels",
+  -862736583
 );
-var Xz = new C(null, "power-levels", "power-levels", -862736583);
-var LKa = new C(null, "role-rank-config", "role-rank-config", -1835859319);
+var PKa = new C(null, "role-rank-config", "role-rank-config", -1835859319);
 var lu = new C(null, "enabled?", "enabled?", -1376075057);
 var kra = new C(null, "waiting-for-token", "waiting-for-token", -373400381);
 var M8 = new C(null, "preview", "preview", 451279890);
 var f1a = new Bc(null, "p1__28572#", "p1__28572#", -621378459, null);
 var Vu = new C(null, "utd-forced-at", "utd-forced-at", -1008607550);
 var pH = new C("cljs.spec.alpha", "nil", "cljs.spec.alpha/nil", 1733813950);
-var t1a = new C(
-  null,
-  "strike",
-  "strike",
-  -1173815471
-);
+var t1a = new C(null, "strike", "strike", -1173815471);
 var g1a = new C(null, "author", "author", 2111686192);
 var Jga = new C(null, "mean", "mean", -1359234715);
 var h1a = new Bc(null, "p1__29640#", "p1__29640#", -1856525660, null);
 var Ama = new C(null, "administrator", "administrator", -25780926);
 var i1a = new C("stream", "filters", "stream/filters", 1056208775);
 var x1a = new C(null, "lowercase?", "lowercase?", 1885200790);
-var MEa = new C(null, "last-id", "last-id", -1231616450);
+var UEa = new C(null, "last-id", "last-id", -1231616450);
 var KM = new C(null, "favourite", "favourite", -821216663);
 var N8 = new C("room", "is-direct?", "room/is-direct?", -907657866);
 var sI = new C(
@@ -60717,16 +60646,11 @@ var sI = new C(
 var y1a = new C(null, "uuid", "uuid", -2145095719);
 var uAa = new C(null, "thread-mode", "thread-mode", 2019288219);
 var j1a = new C(null, "voice-messages", "voice-messages", -1770168523);
-var H3a = new C(null, "state-default-desc", "state-default-desc", 479358069);
-var I3a = new C("room-settings.matrix", "preset-mod", "room-settings.matrix/preset-mod", -1323441377);
+var G3a = new C(null, "state-default-desc", "state-default-desc", 479358069);
+var H3a = new C("room-settings.matrix", "preset-mod", "room-settings.matrix/preset-mod", -1323441377);
 var gda = new C("net", "open-auth-url!", "net/open-auth-url!", 567365025);
 var m1a = new C(null, "discord-voice", "discord-voice", 1360458029);
-var LHa = new C(
-  null,
-  "shield",
-  "shield",
-  668895336
-);
+var QHa = new C(null, "shield", "shield", 668895336);
 var Lka = new C(null, "other-users", "other-users", 1073979007);
 var rz = new C(null, "width", "width", -384071477);
 var FP = new C(null, "stickers", "stickers", 679928454);
@@ -60736,8 +60660,13 @@ var $w = new C(null, "policy-rule-server", "policy-rule-server", -49547938);
 var O8 = new C("poll", "answer-ids", "poll/answer-ids", -151377560);
 var RH = new C(null, "filters", "filters", 974726919);
 var $u = new C(null, "slice-counts", "slice-counts", 906472509);
-var P8 = new C("dm-pop", "msg-count", "dm-pop/msg-count", -1385997212);
-var mLa = new C("room-settings.perms", "lead", "room-settings.perms/lead", -106735107);
+var P8 = new C(
+  "dm-pop",
+  "msg-count",
+  "dm-pop/msg-count",
+  -1385997212
+);
+var vLa = new C("room-settings.perms", "lead", "room-settings.perms/lead", -106735107);
 var mBa = new C(null, "prev-avatar-url", "prev-avatar-url", -1981925243);
 var Q8 = new C("room", "is-call?", "room/is-call?", 1972796290);
 var it = new C(null, "success", "success", 1890645906);
@@ -60758,39 +60687,39 @@ var Gpa = new C(null, "content-scanner", "content-scanner", -1772984121);
 var eea = new C(null, "extract-index-tokens", "extract-index-tokens", 1322170721);
 var gza = new C(null, "room-not-found", "room-not-found", -1663400870);
 var E1a = new C(null, "option", "option", 65132272);
-var pfa = new C(null, "months", "months", -45571637);
-var J3a = new C(null, "device_keys", "device_keys", -1565816574);
-var U3a = new C(null, "add-by-alias-rooms", "add-by-alias-rooms", 1238034295);
+var pfa = new C(
+  null,
+  "months",
+  "months",
+  -45571637
+);
+var I3a = new C(null, "device_keys", "device_keys", -1565816574);
+var J3a = new C(null, "add-by-alias-rooms", "add-by-alias-rooms", 1238034295);
 var T8 = new C("room", "canSendReason", "room/canSendReason", 1731118176);
 var Bla = new C(null, "all-removes", "all-removes", -812198764);
 var U8 = new C("member", "avatar-mxc", "member/avatar-mxc", -751003513);
 var bu = new C(null, "sender-id", "sender-id", -1032660135);
 var hqa = new C(null, "forbidden", "forbidden", -1979448146);
-var cqa = new C(
-  null,
-  "connection-failed",
-  "connection-failed",
-  -1910345930
-);
+var cqa = new C(null, "connection-failed", "connection-failed", -1910345930);
 var V8 = new C(null, "roles-permissions", "roles-permissions", 868660707);
-var V3a = new C(null, "country", "country", 312965309);
+var K3a = new C(null, "country", "country", 312965309);
 var $L = new C(null, "deduplicate-versions", "deduplicate-versions", 354823663);
 var r1a = new C("paradise.engine.spec", "ret-i18n", "paradise.engine.spec/ret-i18n", 1431002424);
-var kJa = new C(null, "decrypted", "decrypted", -1181105980);
+var nJa = new C(null, "decrypted", "decrypted", -1181105980);
 var W8 = new C("engine-config", "capabilities", "engine-config/capabilities", -577903082);
-var W3a = new C(null, "hv-joined-desc", "hv-joined-desc", -50491482);
-var X3a = new C(
+var L3a = new C(null, "hv-joined-desc", "hv-joined-desc", -50491482);
+var N3a = new C(
   null,
   "hv-invited",
   "hv-invited",
   -169492124
 );
-var Y3a = new C(null, "invite-desc", "invite-desc", -600701353);
-var $3a = new C(null, "manage-emotes-desc", "manage-emotes-desc", -144464536);
+var U3a = new C(null, "invite-desc", "invite-desc", -600701353);
+var V3a = new C(null, "manage-emotes-desc", "manage-emotes-desc", -144464536);
 var N1a = new C("net", "close-auth-url!", "net/close-auth-url!", -1082291737);
 var X8 = new Bc(null, "session-config", "session-config", -951104336, null);
-var KGa = new C(null, "power_level_content_override", "power_level_content_override", 177358410);
-var pNa = new C(null, "avatar-buffer-b64", "avatar-buffer-b64", 1381042397);
+var NGa = new C(null, "power_level_content_override", "power_level_content_override", 177358410);
+var CNa = new C(null, "avatar-buffer-b64", "avatar-buffer-b64", 1381042397);
 var Nv = new C(null, "intent", "intent", -390846953);
 var z1a = new C(
   null,
@@ -60801,11 +60730,11 @@ var z1a = new C(
 var Y8 = new C("auth-challenge-input", "submit-label", "auth-challenge-input/submit-label", 52204865);
 var A1a = new C(null, "tags", "tags", 1771418977);
 var Z8 = new Bc(null, "action-id", "action-id", -87427051, null);
-var a4a = new C(null, "window-props", "window-props", -1179393877);
+var W3a = new C(null, "window-props", "window-props", -1179393877);
 var Yv = new C(null, "encrypted", "encrypted", 2138306779);
-var nHa = new C(null, "bell", "bell", 419679286);
+var HHa = new C(null, "bell", "bell", 419679286);
 var Wya = new C(null, "invalid-thumbnail-data", "invalid-thumbnail-data", 1745767135);
-var b4a = new C(null, "is-call", "is-call", -2116992247);
+var X3a = new C(null, "is-call", "is-call", -2116992247);
 var $8 = new Bc(
   "cljs.core",
   "string?",
@@ -60814,14 +60743,14 @@ var $8 = new Bc(
   null
 );
 var D1a = new C(null, "toggle-reaction", "toggle-reaction", 1368365763);
-var c4a = new C(null, "creation", "creation", -309318976);
+var Y3a = new C(null, "creation", "creation", -309318976);
 var a9 = new C("stream", "all-spaces", "stream/all-spaces", -1071831377);
 var As = new C(null, "inner", "inner", -1383171215);
 var b9 = new C("login-field", "input-mode", "login-field/input-mode", 1706280258);
 var c9 = new C("timeline", "tag", "timeline/tag", 1187899962);
 var kga = new Bc(null, "map", "map", -1282745308, null);
 var BHa = new C(null, "default-mode", "default-mode", 120209994);
-var UJa = new C(
+var YJa = new C(
   null,
   "credentials",
   "credentials",
@@ -60843,19 +60772,14 @@ var sP = new C(
 );
 var tpa = new C(null, "rtc-transports", "rtc-transports", -73252300);
 var bv = new C(null, "list-rooms-fn", "list-rooms-fn", 962674885);
-var d4a = new C(null, "overview-room-desc", "overview-room-desc", -1765927579);
+var $3a = new C(null, "overview-room-desc", "overview-room-desc", -1765927579);
 var Iv = new C(null, "crawl-step-fn", "crawl-step-fn", 136810768);
 var J1a = new C("call", "leave-sfu", "call/leave-sfu", 422059412);
 var g9 = new C("login-register", "label", "login-register/label", 726063291);
 var M1a = new C(null, "on-click", "on-click", 1632826543);
-var Mna = new C(
-  null,
-  "message-like-events",
-  "message-like-events",
-  485240170
-);
+var Mna = new C(null, "message-like-events", "message-like-events", 485240170);
 var Qna = new C(null, "event-type-raw", "event-type-raw", 160377792);
-var g4a = new C("settings.profile", "bio-placeholder", "settings.profile/bio-placeholder", -1410817497);
+var a4a = new C("settings.profile", "bio-placeholder", "settings.profile/bio-placeholder", -1410817497);
 var $1a = new C("paradise.shared.utils.helpers", "parse-edn-map", "paradise.shared.utils.helpers/parse-edn-map", 1878880817);
 var Axa = new C(null, "previous-thresholds", "previous-thresholds", -820801262);
 var mxa = new C(null, "metadata-invalid", "metadata-invalid", -189188267);
@@ -60868,10 +60792,10 @@ var h9 = new C(
 );
 var i9 = new C("member", "display-name", "member/display-name", 1796725597);
 var aqa = new C(null, "captcha-invalid", "captcha-invalid", -140959130);
-var HJa = new C(null, "norm-html", "norm-html", -407886527);
-var JIa = new C(null, "video?", "video?", 1029887787);
-var h4a = new C("room-settings.matrix", "preset-vip", "room-settings.matrix/preset-vip", 1824059491);
-var i4a = new C(null, "force-rotate?", "force-rotate?", 1157260935);
+var MJa = new C(null, "norm-html", "norm-html", -407886527);
+var MIa = new C(null, "video?", "video?", 1029887787);
+var b4a = new C("room-settings.matrix", "preset-vip", "room-settings.matrix/preset-vip", 1824059491);
+var c4a = new C(null, "force-rotate?", "force-rotate?", 1157260935);
 var c2a = new C(
   "paradise.shared.utils.helpers",
   "safe-lower-trim",
@@ -60890,8 +60814,8 @@ var Zn = new C(null, "file", "file", -1269645878);
 var Gu = new C(null, "latest-ts", "latest-ts", -167891076);
 var S1a = new C(null, "fetch-user-mutuals", "fetch-user-mutuals", 1001079949);
 var Bga = new C("rl", "peek", "rl/peek", -291391771);
-var oJ = new C(null, "is-public?", "is-public?", -408761045);
-var TKa = new C(null, "heading-key", "heading-key", -1207622471);
+var tp = new C(null, "is-public?", "is-public?", -408761045);
+var XKa = new C(null, "heading-key", "heading-key", -1207622471);
 var BO = new C(null, "!booting?", "!booting?", -423558699);
 var k9 = new C(null, "textarea", "textarea", -650375824);
 var Lr = new C(null, "data-mx-color", "data-mx-color", -1894133522);
@@ -60904,9 +60828,9 @@ var Gna = new C(
 var T1a = new C("arg", "enabled?", "arg/enabled?", -1376109131);
 var U1a = new C(null, "is-call-room?", "is-call-room?", -1341806035);
 var d2a = new C(null, "dl-frame", "dl-frame", -1500057060);
-var DIa = new C(null, "thread-root-id", "thread-root-id", -17191647);
+var HIa = new C(null, "thread-root-id", "thread-root-id", -17191647);
 var vz = new C(null, "in-reply-to", "in-reply-to", -777887494);
-var cKa = new C(null, "decrypt", "decrypt", -1537514569);
+var gKa = new C(null, "decrypt", "decrypt", -1537514569);
 var Gy = new C(null, "topic", "topic", -1960480691);
 var spa = new C(null, "download-files", "download-files", 43904724);
 var JN = new C(null, "thread-id", "thread-id", 895608538);
@@ -60922,7 +60846,7 @@ var j2a = new Bc(null, "queue", "queue", -1198599890, null);
 var Ola = new C(null, "skip-lobby", "skip-lobby", 877537381);
 var Vx = new C(null, "mentions", "mentions", -1355741087);
 var V1a = new Bc("s", "or", "s/or", 1876282981, null);
-var j4a = new C("rooms", "copy-link", "rooms/copy-link", -1742008234);
+var d4a = new C("rooms", "copy-link", "rooms/copy-link", -1742008234);
 var pra = new C(null, "waiting-for-auth", "waiting-for-auth", -1409596611);
 var X1a = new C(
   "stream",
@@ -60935,20 +60859,20 @@ var m9 = new Bc("cljs.core", "type", "cljs.core/type", -821761154, null);
 var Y1a = new C("stream", "root-event", "stream/root-event", -1303115869);
 var moa = new C(null, "static-registrations", "static-registrations", -461165060);
 var wa = new C(null, "meta", "meta", 1499536964);
-var k4a = new C(null, "group-name-label", "group-name-label", 1531303348);
-var sya = new C(null, "set-host-on-cannot-be-a-base-url", "set-host-on-cannot-be-a-base-url", -1363459766);
-var a2a = new Bc(
-  "cljs.core",
-  "cond",
-  "cljs.core/cond",
-  2005388338,
-  null
+var g4a = new C(null, "group-name-label", "group-name-label", 1531303348);
+var h4a = new C(null, "og:title", "og:title", -877549447);
+var sya = new C(
+  null,
+  "set-host-on-cannot-be-a-base-url",
+  "set-host-on-cannot-be-a-base-url",
+  -1363459766
 );
+var a2a = new Bc("cljs.core", "cond", "cljs.core/cond", 2005388338, null);
 var q2a = new C("paradise.shared.utils.helpers", "click-element-by-id!", "paradise.shared.utils.helpers/click-element-by-id!", -275283373);
 var n9 = new Bc("paradise.engine.spec", "non-blank-string?", "paradise.engine.spec/non-blank-string?", 640971536, null);
 var Km = new C(null, "kv-store", "kv-store", 869032614);
 var b2a = new C("paradise.engine.spec", "space-layout", "paradise.engine.spec/space-layout", 1860524041);
-var f4 = new C(
+var A4 = new C(
   "paradise.shared.client.session-store",
   "slim-room-security",
   "paradise.shared.client.session-store/slim-room-security",
@@ -60963,58 +60887,54 @@ var u2a = new C(null, "u", "u", -1156634785);
 var kp = new C(null, "n", "n", 562130025);
 var v2a = new C(null, "p", "p", 151049309);
 var tv = new C(null, "nxt-old-ts", "nxt-old-ts", 621486722);
-var p9 = new C("room", "recipient-avatars", "room/recipient-avatars", 329313028);
-var Wq = new C(null, "run-val", "run-val", -304326520);
-var q9 = new C(
-  "profile",
-  "bio",
-  "profile/bio",
-  456048111
+var p9 = new C(
+  "room",
+  "recipient-avatars",
+  "room/recipient-avatars",
+  329313028
 );
-var n4a = new C(null, "banner-buffer", "banner-buffer", -927931588);
+var Wq = new C(null, "run-val", "run-val", -304326520);
+var q9 = new C("profile", "bio", "profile/bio", 456048111);
+var i4a = new C(null, "banner-buffer", "banner-buffer", -927931588);
 var e2a = new C(null, "non-low-priority", "non-low-priority", 1852962785);
 var r9 = new C("auth-challenge-input", "placeholder", "auth-challenge-input/placeholder", -2089671870);
 var f2a = new C(null, "Q", "Q", 663320520);
 var s9 = new C("calling", "driver-script", "calling/driver-script", -1042028949);
 var cJa = new C(null, "k", "k", -2146297393);
-var ZEa = new C(null, "m", "m", 1632677161);
+var hFa = new C(null, "m", "m", 1632677161);
 var z2a = new C(null, "i", "i", -1386841315);
-var HGa = new C(
-  null,
-  "history_visibility",
-  "history_visibility",
-  1492393933
-);
+var KGa = new C(null, "history_visibility", "history_visibility", 1492393933);
 var XN = new C(null, "h", "h", 1109658740);
 var A2a = new C(null, "b", "b", 1482224470);
 var fQ = new C(null, "can-assign-roles?", "can-assign-roles?", 1478275);
 var zla = new C(null, "d", "d", 1972142424);
 var t9 = new C("manifest", "plugins", "manifest/plugins", 2036855080);
 var TCa = new C(null, "_", "_", 1453416199);
-var hFa = new C(null, "qr-scan-progress", "qr-scan-progress", 946950769);
+var vFa = new C(null, "qr-scan-progress", "qr-scan-progress", 946950769);
 var ks = new C(null, "a", "a", -2123407586);
-var Ft = new C(null, "posting-adds", "posting-adds", 325911863);
-var qna = new C(null, "member-hints", "member-hints", -1370815662);
-var vwa = new C(
+var Ft = new C(
   null,
-  "invitation-rejected",
-  "invitation-rejected",
-  -2103499543
+  "posting-adds",
+  "posting-adds",
+  325911863
 );
+var qna = new C(null, "member-hints", "member-hints", -1370815662);
+var vwa = new C(null, "invitation-rejected", "invitation-rejected", -2103499543);
 var u9 = new C(null, "reorder-roles", "reorder-roles", -948757342);
 var tG = new C(null, "opt-specs", "opt-specs", -384905450);
 var v9 = new C(null, "config-edn", "config-edn", 86769108);
 var ll = new C(null, "host", "host", -1558485167);
+var j4a = new C(null, "og:site_name", "og:site_name", -1090946526);
 var g2a = new C(null, "M", "M", -1755742206);
 var h2a = new C(null, "L", "L", -1038307519);
-var i2a = new C("paradise.engine.spec", "recovery-state", "paradise.engine.spec/recovery-state", 1246669989);
-var Xna = new C(null, "local-send-state", "local-send-state", 1498165081);
-var k2a = new C(
-  null,
-  "H",
-  "H",
-  -938148327
+var i2a = new C(
+  "paradise.engine.spec",
+  "recovery-state",
+  "paradise.engine.spec/recovery-state",
+  1246669989
 );
+var Xna = new C(null, "local-send-state", "local-send-state", 1498165081);
+var k2a = new C(null, "H", "H", -938148327);
 var F2a = new C(null, "data-user-id", "data-user-id", -1584934409);
 var l2a = new C(null, "direct", "direct", -1775717856);
 var Rna = new C(null, "is-editable", "is-editable", 269018020);
@@ -61026,29 +60946,24 @@ var o2a = new Bc(null, "p1__28800#", "p1__28800#", 1650659168, null);
 var fz = new C(null, "format", "format", -1306924766);
 var jE = new C(null, "thresholds", "thresholds", -1092760139);
 var EF = new C(null, "after-decryption-failure", "after-decryption-failure", -1219680326);
-var MMa = new C(null, "sas-ready", "sas-ready", -661678149);
+var TMa = new C(null, "sas-ready", "sas-ready", -661678149);
 var w9 = new C(null, "email", "email", 1415816706);
-var p2a = new C(null, "show-encryption?", "show-encryption?", -155868941);
-var r2a = new C(null, "autocomplete", "autocomplete", 1041133913);
-var w2a = new C(
+var p2a = new C(
   null,
-  "cleanup-thread",
-  "cleanup-thread",
-  -1583976828
+  "show-encryption?",
+  "show-encryption?",
+  -155868941
 );
+var r2a = new C(null, "autocomplete", "autocomplete", 1041133913);
+var w2a = new C(null, "cleanup-thread", "cleanup-thread", -1583976828);
 var x2a = new C(null, "recover-session", "recover-session", 1786790937);
 var x9 = new C("arg", "child-id", "arg/child-id", 1315679863);
 var P2a = new Bc("taoensso.encore", "subvec", "taoensso.encore/subvec", -995330198, null);
 var qv = new C(null, "resolved-utd-ids", "resolved-utd-ids", -187426620);
 var y2a = new C("paradise.engine.spec", "args-end-poll", "paradise.engine.spec/args-end-poll", 392066801);
 var R2a = new C(null, "gradient", "gradient", -1983908971);
-var lIa = new C(null, "overview-lead-key", "overview-lead-key", -812569809);
-var jQ = new C(
-  null,
-  "supports-dummy?",
-  "supports-dummy?",
-  678416206
-);
+var oIa = new C(null, "overview-lead-key", "overview-lead-key", -812569809);
+var jQ = new C(null, "supports-dummy?", "supports-dummy?", 678416206);
 var lA = new C(null, "sliding-sync-version", "sliding-sync-version", -1376162104);
 var AAa = new C(null, "pinned-events", "pinned-events", -333615478);
 var OD = new C(null, "private", "private", -558947994);
@@ -61056,79 +60971,79 @@ var tw = new C(null, "poll-end", "poll-end", -84713312);
 var noa = new C(null, "poll-kind", "poll-kind", -1093346419);
 var IM = new C(null, "is-call?", "is-call?", 1967128677);
 var YF = new C("cljs.spec.alpha", "op", "cljs.spec.alpha/op", -1269055252);
-var y9 = new C(
-  "paradise.engine.spec",
-  "space-unread-stats",
-  "paradise.engine.spec/space-unread-stats",
-  1817043504
-);
+var y9 = new C("paradise.engine.spec", "space-unread-stats", "paradise.engine.spec/space-unread-stats", 1817043504);
 var z9 = new C("timeline", "sender-avatar-border", "timeline/sender-avatar-border", 42512175);
-var IGa = new C(null, "creation_content", "creation_content", -1128641921);
+var LGa = new C(null, "creation_content", "creation_content", -1128641921);
 var A9 = new Bc(null, "<root-len>", "<root-len>", -540063912, null);
 var xI = new C(null, "bootstrap", "bootstrap", -462579128);
 var S2a = new C(null, "banner", "banner", 177448281);
-var B9 = new C("calling", "encoder-script", "calling/encoder-script", -1050633998);
-var A4 = new C(null, "verification", "verification", 1045765741);
-var o4a = new C(
-  null,
-  "backup-count",
-  "backup-count",
-  1249607485
+var B9 = new C(
+  "calling",
+  "encoder-script",
+  "calling/encoder-script",
+  -1050633998
 );
-var YIa = new C(null, "i-handle", "i-handle", -573527023);
+var e5 = new C(null, "verification", "verification", 1045765741);
+var k4a = new C(null, "backup-count", "backup-count", 1249607485);
+var aJa = new C(null, "i-handle", "i-handle", -573527023);
 var oK = new C(null, "input-mode", "input-mode", 1777008412);
 var D9 = new Bc("paradise.engine.spec", "kw-enum", "paradise.engine.spec/kw-enum", 1940103489, null);
 var cu = new C(null, "payload", "payload", -383036092);
 var Dva = new C(null, "banned", "banned", -432176702);
-var p4a = new C(null, "overview-space-desc", "overview-space-desc", 828042243);
+var m4a = new C(
+  null,
+  "overview-space-desc",
+  "overview-space-desc",
+  828042243
+);
 var woa = new C(null, "successor-room", "successor-room", 213524809);
 var EE = new C(null, "values", "values", 372645556);
-var E9 = new C(
-  "room",
-  "parent-id",
-  "room/parent-id",
-  -1405545742
-);
+var E9 = new C("room", "parent-id", "room/parent-id", -1405545742);
 var Ky = new C(null, "is-space", "is-space", -1914822416);
 var F9 = new C("engine-def", "i18n", "engine-def/i18n", -1800019737);
 var Ifa = new Bc(null, "string", "string", -349010059, null);
 var Yla = new C(null, "font-scale", "font-scale", 1496075293);
 var EK = new C(null, "unreadMentionsCount", "unreadMentionsCount", -351520652);
 var Ul = new C(null, "abort!", "abort!", -220883953);
-var q4a = new C("matrix-settings", "fetch-threepids", "matrix-settings/fetch-threepids", -1373043571);
-var SJa = new C(null, "last_used", "last_used", -1703730764);
-var PJa = new C(
-  null,
-  "formatted_body",
-  "formatted_body",
-  1610095921
-);
+var n4a = new C("matrix-settings", "fetch-threepids", "matrix-settings/fetch-threepids", -1373043571);
+var WJa = new C(null, "last_used", "last_used", -1703730764);
+var TJa = new C(null, "formatted_body", "formatted_body", 1610095921);
 var cH = new C(null, "forms", "forms", 2045992350);
-var QJa = new C(null, "m.mentions", "m.mentions", 1857028509);
-var r4a = new C(null, "self-signing?", "self-signing?", 921347851);
+var UJa = new C(null, "m.mentions", "m.mentions", 1857028509);
+var o4a = new C(null, "self-signing?", "self-signing?", 921347851);
 var iqa = new C(null, "guest-access-forbidden", "guest-access-forbidden", 599223458);
 var G9 = new C("room", "name", "room/name", 1848754454);
-var fq = new C(null, "child-len", "child-len", 1548141543);
+var fq = new C(
+  null,
+  "child-len",
+  "child-len",
+  1548141543
+);
 var dy = new C(null, "geo-uri", "geo-uri", -28922538);
 var G2a = new C("paradise.engine.spec", "emote-capabilities", "paradise.engine.spec/emote-capabilities", 736238825);
 var nO = new C(null, "track-receipts", "track-receipts", 1820683540);
 var H9 = new C("room", "is-spam?", "room/is-spam?", -1875993619);
 var I2a = new C(null, "is-category?", "is-category?", -1916216239);
 var J2a = new C("paradise.engine.spec", "ret-call-session", "paradise.engine.spec/ret-call-session", 873415969);
-var s4a = new C("room-settings.matrix", "events-default-desc", "room-settings.matrix/events-default-desc", 464290696);
+var p4a = new C(
+  "room-settings.matrix",
+  "events-default-desc",
+  "room-settings.matrix/events-default-desc",
+  464290696
+);
 var I9 = new C(null, "child-id", "child-id", 1325542429);
 var loa = new C(null, "timeout-ms", "timeout-ms", 754221406);
-var Cq = new C(
-  null,
-  "parent",
-  "parent",
-  -878878779
-);
+var Cq = new C(null, "parent", "parent", -878878779);
 var Bra = new C(null, "declined", "declined", 165178741);
 var LA = new C(null, "unavailable", "unavailable", 1529915531);
 var J9 = new C("paradise.shared.utils.helpers", "clamp", "paradise.shared.utils.helpers/clamp", 1971936430);
 var HP = new C(null, "room-notify", "room-notify", -1736737672);
-var K9 = new C(null, "notifications-edn", "notifications-edn", -504609342);
+var K9 = new C(
+  null,
+  "notifications-edn",
+  "notifications-edn",
+  -504609342
+);
 var a3a = new C(null, "room_type", "room_type", 982096346);
 var Fw = new C(null, "room-encrypted", "room-encrypted", -1874858988);
 var L9 = new C("directory", "name", "directory/name", 528768668);
@@ -61137,30 +61052,30 @@ var Qfa = new C(null, "blacklist", "blacklist", 1248093170);
 var M9 = new C("notif", "note-key", "notif/note-key", 727229265);
 var eoa = new C(null, "zoom-level", "zoom-level", -91022225);
 var L2a = new Bc("cljs.core", "boolean", "cljs.core/boolean", -1222483266, null);
-var M2a = new Bc(null, "p1__28806#", "p1__28806#", 516475586, null);
+var M2a = new Bc(
+  null,
+  "p1__28806#",
+  "p1__28806#",
+  516475586,
+  null
+);
 var wya = new C(null, "insecure-devices", "insecure-devices", -1613997900);
 var N2a = new C(null, "patch?", "patch?", 487421727);
 var xF = new C(null, "pushkey", "pushkey", 280598998);
-var JCa = new C(
-  null,
-  "maybe",
-  "maybe",
-  -314397560
-);
+var JCa = new C(null, "maybe", "maybe", -314397560);
 var VP = new C(null, "animal-is", "animal-is", -830287758);
 var yea = new C(null, "character", "character", 380652989);
 var eA = new C(null, "access-token", "access-token", -654201199);
 var f3a = new C("paradise.shared.utils.helpers", "clean-user-id", "paradise.shared.utils.helpers/clean-user-id", 185298543);
-var pza = new C(null, "terminated", "terminated", -1954638860);
-var t4a = new C(null, "empty-hint", "empty-hint", -488793391);
-var gE = new C(null, "votes", "votes", -1161459422);
-var vG = new Bc(
-  "cljs.core",
-  "=",
-  "cljs.core/=",
-  -1891498332,
-  null
+var pza = new C(
+  null,
+  "terminated",
+  "terminated",
+  -1954638860
 );
+var q4a = new C(null, "empty-hint", "empty-hint", -488793391);
+var gE = new C(null, "votes", "votes", -1161459422);
+var vG = new Bc("cljs.core", "=", "cljs.core/=", -1891498332, null);
 var rI = new C(null, "on-bootstrap", "on-bootstrap", -579655613);
 var Q2a = new C(null, "native-driver", "native-driver", 1737092620);
 var N9 = new Bc(null, "dictionary", "dictionary", -373112338, null);
@@ -61172,82 +61087,82 @@ var O9 = new C("profile", "pronouns", "profile/pronouns", -897940239);
 var P9 = new C("paradise.shared.client.session-store", "generate-uuid", "paradise.shared.client.session-store/generate-uuid", -1725258800);
 var Qw = new C(null, "rtc-notification", "rtc-notification", -1545483512);
 var Q9 = new C("login-register", "url", "login-register/url", 1437986237);
-var u4a = new C("room-settings.matrix", "redact-messages", "room-settings.matrix/redact-messages", 1871761206);
-var cI = new C(null, "engine", "engine", 1459054265);
-var v4a = new C(null, "advanced", "advanced", -451287892);
-var l3a = new C(null, "pre", "pre", 2118456869);
-var w4a = new C(
-  null,
-  "phone_number",
-  "phone_number",
-  -2143096925
+var r4a = new C(
+  "room-settings.matrix",
+  "redact-messages",
+  "room-settings.matrix/redact-messages",
+  1871761206
 );
-var x4a = new C("matrix-settings", "verification-approve", "matrix-settings/verification-approve", -1663679118);
+var cI = new C(null, "engine", "engine", 1459054265);
+var s4a = new C(null, "advanced", "advanced", -451287892);
+var l3a = new C(null, "pre", "pre", 2118456869);
+var t4a = new C(null, "phone_number", "phone_number", -2143096925);
+var u4a = new C("matrix-settings", "verification-approve", "matrix-settings/verification-approve", -1663679118);
 var ama = new C(null, "posthog-api-host", "posthog-api-host", 1083389234);
 var Xha = new C(null, "trapped", "trapped", -1135045162);
 var Hia = new C(null, "fetched-at", "fetched-at", 1252416344);
-var Cxa = new C(null, "idna-error", "idna-error", 279457354);
-var y4a = new C(null, "new_password", "new_password", 1661232730);
-var z4a = new C(null, "composer", "composer", -1616081356);
+var Cxa = new C(
+  null,
+  "idna-error",
+  "idna-error",
+  279457354
+);
+var v4a = new C(null, "new_password", "new_password", 1661232730);
+var w4a = new C(null, "composer", "composer", -1616081356);
 var qQ = new C(null, "nick", "nick", 1903283010);
 var R9 = new C("paradise.shared.client.session-store", "set-setting!", "paradise.shared.client.session-store/set-setting!", -248953672);
 var Wpa = new C(null, "bad-state", "bad-state", -44596388);
 var $2a = new C("notif-ev", "event-id", "notif-ev/event-id", -528595692);
 var S9 = new C("login-mode", "label", "login-mode/label", 54279099);
-var RJa = new C(null, "recent_emoji", "recent_emoji", 707969890);
-var r3a = new C(null, "pop", "pop", -1734778776);
-var A4a = new C(null, "updated_at", "updated_at", -460224592);
-var uda = new C(null, "pos", "pos", -864607220);
-var t3a = new C(
-  "paradise.shared.utils.helpers",
-  "normalize-string-list",
-  "paradise.shared.utils.helpers/normalize-string-list",
-  1336537184
+var VJa = new C(
+  null,
+  "recent_emoji",
+  "recent_emoji",
+  707969890
 );
+var r3a = new C(null, "pop", "pop", -1734778776);
+var x4a = new C(null, "updated_at", "updated_at", -460224592);
+var uda = new C(null, "pos", "pos", -864607220);
+var t3a = new C("paradise.shared.utils.helpers", "normalize-string-list", "paradise.shared.utils.helpers/normalize-string-list", 1336537184);
 var u3a = new C(null, "span", "span", 1394872991);
-var B4a = new C(null, "perms", "perms", -1384176260);
+var y4a = new C(null, "perms", "perms", -1384176260);
 var T9 = new C("room", "isMarkedUnread", "room/isMarkedUnread", 74526319);
 var Qqa = new C(null, "user-in-use", "user-in-use", -1143150099);
-var Voa = new C(null, "is-history-world-readable", "is-history-world-readable", 813928865);
-var e3a = new C(null, "manifest-url", "manifest-url", 1746066944);
-var Boa = new C(
+var Voa = new C(
   null,
-  "active-room-call-consensus-intent",
-  "active-room-call-consensus-intent",
-  718938542
+  "is-history-world-readable",
+  "is-history-world-readable",
+  813928865
 );
+var e3a = new C(null, "manifest-url", "manifest-url", 1746066944);
+var Boa = new C(null, "active-room-call-consensus-intent", "active-room-call-consensus-intent", 718938542);
 var zp = new C(null, "limit", "limit", -1355822363);
 var g3a = new Bc("cljs.core", "zipmap", "cljs.core/zipmap", -1902130674, null);
 var ut = new C(null, "is-group-dm?", "is-group-dm?", 1450987463);
 var y3a = new C(null, "is-spam?", "is-spam?", -1878698292);
-var C4a = new C(null, "parent-ids", "parent-ids", 142478183);
-var Tu = new C(null, "utd-retry-at", "utd-retry-at", -692039599);
-var U9 = new C("notifications", "notification-script", "notifications/notification-script", -631212138);
-var RIa = new C(null, "anchor-id", "anchor-id", 1455403118);
-var zqa = new C(
+var z4a = new C(null, "parent-ids", "parent-ids", 142478183);
+var Tu = new C(
   null,
-  "threepid-denied",
-  "threepid-denied",
-  1308031778
+  "utd-retry-at",
+  "utd-retry-at",
+  -692039599
 );
+var U9 = new C("notifications", "notification-script", "notifications/notification-script", -631212138);
+var UIa = new C(null, "anchor-id", "anchor-id", 1455403118);
+var zqa = new C(null, "threepid-denied", "threepid-denied", 1308031778);
 var i3a = new C(null, "low-priority", "low-priority", -942049932);
 var Mya = new C(null, "timeline-unavailable", "timeline-unavailable", -880978830);
 var B3a = new C(null, "end-line", "end-line", 1837326455);
-var D4a = new C("matrix-settings", "verification-start", "matrix-settings/verification-start", -2005884522);
+var A4a = new C("matrix-settings", "verification-start", "matrix-settings/verification-start", -2005884522);
 var D3a = new C(null, "data-mx-user", "data-mx-user", 727857273);
 var bA = new C(null, "is-public", "is-public", -21753154);
-var E4a = new C(null, "no-spaces", "no-spaces", 1147418944);
-var EMa = new C(
-  null,
-  "incoming",
-  "incoming",
-  -1710131427
-);
+var B4a = new C(null, "no-spaces", "no-spaces", 1147418944);
+var NMa = new C(null, "incoming", "incoming", -1710131427);
 var gpa = new C(null, "date-divider-mode", "date-divider-mode", 1809985356);
 var Iya = new C(null, "import", "import", -1399500709);
 var qt = new C(null, "desc-key", "desc-key", -1058272446);
 var tha = new C(null, "handling-nsecs", "handling-nsecs", 1811247246);
-var F4a = new C(null, "banner-buffer-b64", "banner-buffer-b64", -1112135979);
+var C4a = new C(null, "banner-buffer-b64", "banner-buffer-b64", -1112135979);
 var KTa = (function() {
   function a(d, e, f) {
     var l = qk[aa(null == d ? null : d)];
@@ -61617,18 +61532,18 @@ Dk.K = 3;
 var QTa = Ah([pJa, jJa, SLa, zRa, xNa, PNa, eJa, DLa, WPa, EIa, tOa, CD, GPa, fQa, gRa, EKa, qQa], [false, false, false, false, false, false, false, false, false, null, false, Ru, Ru, false, "unknown", false, false]);
 var Uk = Dj.g(new k(null, 3, [Mk, QTa, Nk, hf, Ok, hf], null));
 var RTa;
-var q3a = new ArrayBuffer(4);
-var x3a = new Uint32Array(q3a);
-var v3a = new Uint8Array(q3a);
-x3a[0] = 857870592;
-var vl = (RTa = 0 === v3a[0]) ? 1 : 0;
+var D4a = new ArrayBuffer(4);
+var E4a = new Uint32Array(D4a);
+var F4a = new Uint8Array(D4a);
+E4a[0] = 857870592;
+var vl = (RTa = 0 === F4a[0]) ? 1 : 0;
 var lba = 1 - vl;
-var z3a = new ArrayBuffer(16);
-var A3a = new Float64Array(z3a);
-var C3a = new Uint8Array(z3a);
-A3a[0] = 0;
-A3a[1] = 0;
-C3a[RTa ? 15 : 8] = -128;
+var G4a = new ArrayBuffer(16);
+var H4a = new Float64Array(G4a);
+var I4a = new Uint8Array(G4a);
+H4a[0] = 0;
+H4a[1] = 0;
+I4a[RTa ? 15 : 8] = -128;
 wl(512);
 wl(-512);
 var M3a = new Intl.RelativeTimeFormat(void 0, { numeric: "auto" });
@@ -61641,8 +61556,8 @@ la(oa().toLowerCase(), "webkit") && !pa("Edge") && pa("Mobile");
 pa("Macintosh");
 pa("Windows");
 pa("Linux") || pa("CrOS");
-var E3a = na.navigator || null;
-E3a && la(E3a.appVersion || "", "X11");
+var J4a = na.navigator || null;
+J4a && la(J4a.appVersion || "", "X11");
 pa("Android");
 yl();
 pa("iPad");
@@ -61932,14 +61847,14 @@ Vp.prototype.Ie = function(a, b) {
   return null;
 };
 var Xp;
-var G4a = Dj.g(hf);
-var H4a = Dj.g(hf);
-var I4a = Dj.g(hf);
-var J4a = Dj.g(hf);
-var K4a = vd(hf, PYa, Qi.j ? Qi.j() : Qi.call(null));
+var K4a = Dj.g(hf);
+var L4a = Dj.g(hf);
+var M4a = Dj.g(hf);
+var N4a = Dj.g(hf);
+var O4a = vd(hf, PYa, Qi.j ? Qi.j() : Qi.call(null));
 Xp = new $i(vi.h("cljs.tools.reader.impl.inspect", "inspect*"), function(a, b) {
   return null == b ? VUa : "string" === typeof b ? oo : b instanceof C ? M1 : "number" === typeof b ? M1 : b instanceof Bc ? M1 : Ld(b) ? qo : xe(b) ? po : Jd(b) ? so : Hd(b) ? Ao : z.h(b, true) ? M1 : z.h(b, false) ? M1 : Na(b);
-}, K4a, G4a, H4a, I4a, J4a);
+}, O4a, K4a, L4a, M4a, N4a);
 aj(Xp, oo, function(a, b) {
   a = p(a) ? 5 : 20;
   var c = b.length > a ? '..."' : '"', d = b.length;
@@ -62117,10 +62032,10 @@ z.h("default", "nodejs");
 var Z3a;
 if (z.h("default", "react-native")) Z3a = null;
 else {
-  K3a = "undefined" !== typeof crypto ? crypto : null;
-  Z3a = p(K3a) ? K3a : "undefined" !== typeof window ? h(window, "crypto") : null;
+  P4a = "undefined" !== typeof crypto ? crypto : null;
+  Z3a = p(P4a) ? P4a : "undefined" !== typeof window ? h(window, "crypto") : null;
 }
-var K3a;
+var P4a;
 var Jr = Z3a;
 var uea = Number.MAX_SAFE_INTEGER;
 var vea = Number.MIN_SAFE_INTEGER;
@@ -62215,10 +62130,10 @@ yf.o = function(a, b, c, d) {
   }, d, Uq(c));
 };
 yf.K = 4;
-var L3a = "undefined" !== typeof globalThis ? globalThis.TextEncoder : null;
-p(L3a) && new L3a();
-var N3a = "undefined" !== typeof globalThis ? globalThis.TextDecoder : null;
-p(N3a) && new N3a("utf-8");
+var Q4a = "undefined" !== typeof globalThis ? globalThis.TextEncoder : null;
+p(Q4a) && new Q4a();
+var R4a = "undefined" !== typeof globalThis ? globalThis.TextDecoder : null;
+p(R4a) && new R4a("utf-8");
 var es = (function() {
   var a = "undefined" !== typeof performance ? performance : null;
   if (p(a)) {
@@ -63027,14 +62942,14 @@ g.S = function(a, b) {
   return Ob(b, ["#taoensso.telemere.Signal", q.g(Hr(Vg.h(hf, this)))].join(""));
 };
 var gUa = new Lh(null, new k(null, 2, [ZRa, null, cPa, null], null), null);
-var L4a = Ro.h;
-var M4a;
-var e5 = new k(null, 1, [H3, 0], null);
-var N4a;
-var O4a = Wo.A(e5, H3, od([Jo, zq, Ep, Do, Bp, vq, wq, mp, Pq, Cq, Fq, Jp, Bq, xq, vk, Rq, Wq, P0, Sq]));
-N4a = Kd(e5) ? Vg.h(hf, O4a) : O4a;
-M4a = new Fs(H3.g(e5), Jo.g(e5), zq.g(e5), Ep.g(e5), Do.g(e5), Bp.g(e5), vq.g(e5), wq.g(e5), mp.g(e5), Pq.g(e5), Cq.g(e5), Fq.g(e5), Jp.g(e5), Bq.g(e5), xq.g(e5), vk.g(e5), Rq.g(e5), Wq.g(e5), P0.g(e5), Sq.g(e5), null, kf(N4a), null);
-L4a.call(Ro, Ph(Eh(M4a)), gUa);
+var S4a = Ro.h;
+var T4a;
+var e8 = new k(null, 1, [H3, 0], null);
+var U4a;
+var V4a = Wo.A(e8, H3, od([Jo, zq, Ep, Do, Bp, vq, wq, mp, Pq, Cq, Fq, Jp, Bq, xq, vk, Rq, Wq, P0, Sq]));
+U4a = Kd(e8) ? Vg.h(hf, V4a) : V4a;
+T4a = new Fs(H3.g(e8), Jo.g(e8), zq.g(e8), Ep.g(e8), Do.g(e8), Bp.g(e8), vq.g(e8), wq.g(e8), mp.g(e8), Pq.g(e8), Cq.g(e8), Fq.g(e8), Jp.g(e8), Bq.g(e8), xq.g(e8), vk.g(e8), Rq.g(e8), Wq.g(e8), P0.g(e8), Sq.g(e8), null, kf(U4a), null);
+S4a.call(Ro, Ph(Eh(T4a)), gUa);
 Gs.prototype.qf = function(a, b) {
   return b.o ? b.o(this.kind, this.ea, this.id, this.level) : b.call(null, this.kind, this.ea, this.id, this.level);
 };
@@ -63114,23 +63029,23 @@ Uga = function(a) {
     return null;
   })();
 };
-var e8 = et ? et() : Kha.call(null);
-var P4a = new k(null, 1, [VQa, null], null);
-var Q4a = Kf(null);
-var R4a;
-var tp = Ai;
-if (Ha(e8)) R4a = tp;
+var q8 = et ? et() : Kha.call(null);
+var W4a = new k(null, 1, [VQa, null], null);
+var X4a = Kf(null);
+var Y4a;
+var aha = Ai;
+if (Ha(q8)) Y4a = aha;
 else {
-  S4a = zga();
-  hc(Q4a, S4a);
-  aha = tp;
-  R4a = Ha(e8) ? aha : p(A(P4a, KVa)) ? Dga(e8) : Dga(Ds.o ? Ds.o(rp, e8, lUa, P4a) : Ds.call(null, rp, e8, lUa, P4a));
+  Z4a = zga();
+  hc(X4a, Z4a);
+  GDa = aha;
+  Y4a = Ha(q8) ? GDa : p(A(W4a, KVa)) ? Dga(q8) : Dga(Ds.o ? Ds.o(rp, q8, lUa, W4a) : Ds.call(null, rp, q8, lUa, W4a));
 }
-var S4a;
-var aha;
-var T4a = Ai = R4a;
-var q8 = t(Q4a);
-p(q8) && (q8.j ? q8.j() : q8.call(null));
+var Z4a;
+var GDa;
+var $4a = Ai = Y4a;
+var a5a = t(X4a);
+p(a5a) && (a5a.j ? a5a.j() : a5a.call(null));
 (function(a) {
   p(a) && Ra.l(function(b, c) {
     var d = Bd(c);
@@ -63141,7 +63056,7 @@ p(q8) && (q8.j ? q8.j() : q8.call(null));
       })) : e;
     })());
   }, null, a);
-})(T4a);
+})($4a);
 Dj.g(hf);
 var l4a = Dj.g(Yf);
 Dj.g(Yf);
@@ -63396,14 +63311,14 @@ ws.$cw_override_atom = L$;
 ws.$cw_fqn = N6;
 var Jia;
 var E8 = jf(new k(null, 1, [Xq, 300], null));
-var U4a = A(E8, fr);
-var V4a = A(E8, Xq);
-var W4a = vd(E8, ESa, Dj);
-var X4a = vd(E8, GTa, false);
-var Y4a = A(E8, Zq);
-var Z4a = new k(null, 6, [er, W4a.g ? W4a.g(hf) : W4a.call(null, hf), bXa, Dj.g(hf), Gia, Dj.g(0), fr, U4a, Xq, V4a, Zq, Y4a], null);
-p(X4a) && Ki.l(l4a, ze, Z4a);
-Jia = Z4a;
+var b5a = A(E8, fr);
+var c5a = A(E8, Xq);
+var d5a = vd(E8, ESa, Dj);
+var e5a = vd(E8, GTa, false);
+var f5a = A(E8, Zq);
+var g5a = new k(null, 6, [er, d5a.g ? d5a.g(hf) : d5a.call(null, hf), bXa, Dj.g(hf), Gia, Dj.g(0), fr, b5a, Xq, c5a, Zq, f5a], null);
+p(e5a) && Ki.l(l4a, ze, g5a);
+Jia = g5a;
 kja.$fn_ptr = fTa;
 Ki.h(K$, function(a) {
   return B(a, fTa) ? a : Ih.l(a, fTa, kja);
@@ -71539,10 +71454,10 @@ aj(I$, "auth-challenge", function() {
 });
 var e4a = Q(BQa, WMa, Hp);
 var f4a;
-var m4a = new Ec(function() {
+var h5a = new Ec(function() {
   return I$;
 }, WMa, Ah([Ep, Ln, Zn, aNa, Co, ko, B3a, LMa, GSa, NSa], [Ad(APa, new k(null, 1, [NZa, true], null)), l0a, "paradise/engine/spec.cljc", 28, 1, 1777, 1777, Jc, null, p(I$) ? I$.fh : null]));
-f4a = Awa(WMa, m4a, Hp, null);
+f4a = Awa(WMa, h5a, Hp, null);
 $D(oDa, e4a, f4a);
 $D(V0, w8, Fe);
 $D(v4, M3, M3);
@@ -71997,9 +71912,33 @@ SK.$fn_ptr = f1;
 SK.$cw_default = nJ;
 SK.$cw_override_atom = L$;
 SK.$cw_fqn = f1;
-FDa.$fn_ptr = f4;
+var HDa = new H(null, 4, 5, J, [h4a, uWa, ARa, j4a], null);
+PDa.$fn_ptr = I0;
 Ki.h(K$, function(a) {
-  return B(a, f4) ? a : Ih.l(a, f4, FDa);
+  return B(a, I0) ? a : Ih.l(a, I0, PDa);
+});
+var KK = function KK2(a) {
+  for (var c = [], d = arguments.length, e = 0; ; ) if (e < d) c.push(arguments[e]), e += 1;
+  else break;
+  c = 0 < c.length ? new Gc(c.slice(0), 0, null) : null;
+  return KK2.A(c);
+};
+KK.A = function(a) {
+  var b = A(t(L$), I0);
+  b = p(b) ? s5.g(b) : A(t(K$), I0);
+  return Ze(b, a);
+};
+KK.K = 0;
+KK.O = function(a) {
+  return this.A(w(a));
+};
+KK.$fn_ptr = I0;
+KK.$cw_default = PDa;
+KK.$cw_override_atom = L$;
+KK.$cw_fqn = I0;
+FDa.$fn_ptr = A4;
+Ki.h(K$, function(a) {
+  return B(a, A4) ? a : Ih.l(a, A4, FDa);
 });
 var UK = function UK2(a) {
   for (var c = [], d = arguments.length, e = 0; ; ) if (e < d) c.push(arguments[e]), e += 1;
@@ -72008,18 +71947,18 @@ var UK = function UK2(a) {
   return UK2.A(c);
 };
 UK.A = function(a) {
-  var b = A(t(L$), f4);
-  b = p(b) ? s5.g(b) : A(t(K$), f4);
+  var b = A(t(L$), A4);
+  b = p(b) ? s5.g(b) : A(t(K$), A4);
   return Ze(b, a);
 };
 UK.K = 0;
 UK.O = function(a) {
   return this.A(w(a));
 };
-UK.$fn_ptr = f4;
+UK.$fn_ptr = A4;
 UK.$cw_default = FDa;
 UK.$cw_override_atom = L$;
-UK.$cw_fqn = f4;
+UK.$cw_fqn = A4;
 bH.$fn_ptr = GQ;
 Ki.h(K$, function(a) {
   return B(a, GQ) ? a : Ih.l(a, GQ, bH);
@@ -72089,9 +72028,9 @@ X9.$fn_ptr = bR;
 X9.$cw_default = zEa;
 X9.$cw_override_atom = L$;
 X9.$cw_fqn = bR;
-Oya.$fn_ptr = vTa;
+Oya.$fn_ptr = YTa;
 Ki.h(K$, function(a) {
-  return B(a, vTa) ? a : Ih.l(a, vTa, Oya);
+  return B(a, YTa) ? a : Ih.l(a, YTa, Oya);
 });
 var O$ = function O$2(a) {
   switch (arguments.length) {
@@ -72128,18 +72067,18 @@ O$.g = function(a) {
             e,
             zP,
             f,
-            KEa,
+            OEa,
             c.abiVersion,
             NA,
             c.totalCount,
-            LEa,
+            PEa,
             c.firstId,
-            MEa,
+            UEa,
             c.lastId
           ], null) : null;
         } else c = null;
         e = yN.g(d);
-        return p(p(c) ? Jd(e) && z.h(Js.g(c), Js.g(e)) : c) ? iG(d, new H(null, 2, 5, J, [yN, OEa], null), c) : d;
+        return p(p(c) ? Jd(e) && z.h(Js.g(c), Js.g(e)) : c) ? iG(d, new H(null, 2, 5, J, [yN, WEa], null), c) : d;
       }
       return null;
     }), wf(null));
@@ -72151,9 +72090,9 @@ O$.h = function(a, b) {
   return P$.g ? P$.g(a) : P$.call(null, a);
 };
 O$.K = 2;
-O$.$fn_ptr = I0;
+O$.$fn_ptr = e2;
 Ki.h(K$, function(a) {
-  return B(a, I0) ? a : Ih.l(a, I0, O$);
+  return B(a, e2) ? a : Ih.l(a, e2, O$);
 });
 var P$ = function P$2(a) {
   for (var c = [], d = arguments.length, e = 0; ; ) if (e < d) c.push(arguments[e]), e += 1;
@@ -72162,18 +72101,18 @@ var P$ = function P$2(a) {
   return P$2.A(c);
 };
 P$.A = function(a) {
-  var b = A(t(L$), I0);
-  b = p(b) ? s5.g(b) : A(t(K$), I0);
+  var b = A(t(L$), e2);
+  b = p(b) ? s5.g(b) : A(t(K$), e2);
   return Ze(b, a);
 };
 P$.K = 0;
 P$.O = function(a) {
   return this.A(w(a));
 };
-P$.$fn_ptr = I0;
+P$.$fn_ptr = e2;
 P$.$cw_default = O$;
 P$.$cw_override_atom = L$;
-P$.$cw_fqn = I0;
+P$.$cw_fqn = e2;
 var Y9 = function Y92(a) {
   switch (arguments.length) {
     case 1:
@@ -72204,9 +72143,9 @@ Y9.h = function(a, b) {
   });
 };
 Y9.K = 2;
-Y9.$fn_ptr = e2;
+Y9.$fn_ptr = D2;
 Ki.h(K$, function(a) {
-  return B(a, e2) ? a : Ih.l(a, e2, Y9);
+  return B(a, D2) ? a : Ih.l(a, D2, Y9);
 });
 var a$ = function a$2(a) {
   for (var c = [], d = arguments.length, e = 0; ; ) if (e < d) c.push(arguments[e]), e += 1;
@@ -72215,18 +72154,18 @@ var a$ = function a$2(a) {
   return a$2.A(c);
 };
 a$.A = function(a) {
-  var b = A(t(L$), e2);
-  b = p(b) ? s5.g(b) : A(t(K$), e2);
+  var b = A(t(L$), D2);
+  b = p(b) ? s5.g(b) : A(t(K$), D2);
   return Ze(b, a);
 };
 a$.K = 0;
 a$.O = function(a) {
   return this.A(w(a));
 };
-a$.$fn_ptr = e2;
+a$.$fn_ptr = D2;
 a$.$cw_default = Y9;
 a$.$cw_override_atom = L$;
-a$.$cw_fqn = e2;
+a$.$cw_fqn = D2;
 var Q$ = function Q$2(a) {
   switch (arguments.length) {
     case 1:
@@ -72272,13 +72211,13 @@ mH.$fn_ptr = $Q;
 mH.$cw_default = Q$;
 mH.$cw_override_atom = L$;
 mH.$cw_fqn = $Q;
-VEa.$fn_ptr = l1a;
+VEa.$fn_ptr = v1a;
 Ki.h(K$, function(a) {
-  return B(a, l1a) ? a : Ih.l(a, l1a, VEa);
+  return B(a, v1a) ? a : Ih.l(a, v1a, VEa);
 });
-lH.$fn_ptr = O2;
+lH.$fn_ptr = f4;
 Ki.h(K$, function(a) {
-  return B(a, O2) ? a : Ih.l(a, O2, lH);
+  return B(a, f4) ? a : Ih.l(a, f4, lH);
 });
 var iN = function iN2(a) {
   for (var c = [], d = arguments.length, e = 0; ; ) if (e < d) c.push(arguments[e]), e += 1;
@@ -72287,18 +72226,18 @@ var iN = function iN2(a) {
   return iN2.A(c);
 };
 iN.A = function(a) {
-  var b = A(t(L$), O2);
-  b = p(b) ? s5.g(b) : A(t(K$), O2);
+  var b = A(t(L$), f4);
+  b = p(b) ? s5.g(b) : A(t(K$), f4);
   return Ze(b, a);
 };
 iN.K = 0;
 iN.O = function(a) {
   return this.A(w(a));
 };
-iN.$fn_ptr = O2;
+iN.$fn_ptr = f4;
 iN.$cw_default = lH;
 iN.$cw_override_atom = L$;
-iN.$cw_fqn = O2;
+iN.$cw_fqn = f4;
 var R$ = function R$2(a) {
   switch (arguments.length) {
     case 3:
@@ -72339,9 +72278,9 @@ TO.$fn_ptr = tQ;
 TO.$cw_default = R$;
 TO.$cw_override_atom = L$;
 TO.$cw_fqn = tQ;
-nH.$fn_ptr = L2;
+nH.$fn_ptr = O2;
 Ki.h(K$, function(a) {
-  return B(a, L2) ? a : Ih.l(a, L2, nH);
+  return B(a, O2) ? a : Ih.l(a, O2, nH);
 });
 var S$ = function S$2(a) {
   for (var c = [], d = arguments.length, e = 0; ; ) if (e < d) c.push(arguments[e]), e += 1;
@@ -72350,18 +72289,18 @@ var S$ = function S$2(a) {
   return S$2.A(c);
 };
 S$.A = function(a) {
-  var b = A(t(L$), L2);
-  b = p(b) ? s5.g(b) : A(t(K$), L2);
+  var b = A(t(L$), O2);
+  b = p(b) ? s5.g(b) : A(t(K$), O2);
   return Ze(b, a);
 };
 S$.K = 0;
 S$.O = function(a) {
   return this.A(w(a));
 };
-S$.$fn_ptr = L2;
+S$.$fn_ptr = O2;
 S$.$cw_default = nH;
 S$.$cw_override_atom = L$;
-S$.$cw_fqn = L2;
+S$.$cw_fqn = O2;
 var bza = Dj.g(0);
 var vH = Dj.g(null);
 var rza = Dj.g(0);
@@ -72405,7 +72344,7 @@ var aJ = function aJ2() {
   var b = t(YI), c = y(b);
   if (Ha(c)) return Gf(ZI, false);
   Gf(YI, vg(Lc(b)));
-  b = dGa.g(c);
+  b = gGa.g(c);
   var d = dm.g(c), e = cu.g(c);
   if (VI(b, d)) {
     (function() {
@@ -72436,7 +72375,7 @@ var aJ = function aJ2() {
             null,
             null,
             new yi(function() {
-              return dr(new H(null, 2, 5, J, ["[MatrixRTC widget -> Rust]", new k(null, 5, [ANa, A(e, "api"), xL, A(e, "action"), MWa, A(e, "requestId"), Hp, bg(e, new H(null, 2, 5, J, ["data", "type"], null)), H_a, Rd(A(e, "response"))], null)], null));
+              return dr(new H(null, 2, 5, J, ["[MatrixRTC widget -> Rust]", new k(null, 5, [KNa, A(e, "api"), xL, A(e, "action"), ZWa, A(e, "requestId"), Hp, bg(e, new H(null, 2, 5, J, ["data", "type"], null)), V_a, Rd(A(e, "response"))], null)], null));
             }),
             null,
             null,
@@ -72482,7 +72421,7 @@ var vUa = new k(null, 8, [qYa, function(a) {
 }, TQa, function(a) {
   var b = jf(a);
   a = A(b, Js);
-  b = A(b, i4a);
+  b = A(b, c4a);
   return HAa(a, b);
 }, R1a, function(a) {
   a = jf(a);
@@ -72516,7 +72455,7 @@ var vUa = new k(null, 8, [qYa, function(a) {
     if (!B(t(T$), b)) {
       Ki.l(T$, ze, b);
       var G = ["/_matrix/client/v3/rooms/", q.g(gl(q.g(b))), "/state/im.vector.modular.widgets/", q.g(gl(l))].join("");
-      Ek(GI(c, G, new k(null, 2, [Ol, "PUT", El, new k(null, 5, [Ln, "Element Call", Hp, "m.custom", Ql, n, zPa, e, Jp, hf], null)], null)), function(K) {
+      Ek(GI(c, G, new k(null, 2, [Ol, "PUT", El, new k(null, 5, [Ln, "Element Call", Hp, "m.custom", Ql, n, FPa, e, Jp, hf], null)], null)), function(K) {
         Ki.l(T$, qu, b);
         (function() {
           if (p(p(T) ? T.o ? T.o(
@@ -72687,7 +72626,7 @@ var vUa = new k(null, 8, [qYa, function(a) {
                                                                                                   try {
                                                                                                     return O(N(r && z.h(D, t(TI)) ? BAa(b, l, e) : null), function() {
                                                                                                       try {
-                                                                                                        return O(N(z.h(D, t(TI)) ? vJ(b, null, new k(null, 1, [uGa, true], null)) : null), function() {
+                                                                                                        return O(N(z.h(D, t(TI)) ? vJ(b, null, new k(null, 1, [xGa, true], null)) : null), function() {
                                                                                                           try {
                                                                                                             return N(null);
                                                                                                           } catch (Rb) {
@@ -72999,7 +72938,7 @@ var vUa = new k(null, 8, [qYa, function(a) {
   return new k(
     null,
     2,
-    [P, it, ORa, RWa],
+    [P, it, XRa, gXa],
     null
   );
 }, SUa, function() {
@@ -73008,7 +72947,7 @@ var vUa = new k(null, 8, [qYa, function(a) {
   DAa();
   return new k(null, 1, [P, it], null);
 }], null);
-var BJ = Dj.g(new k(null, 4, [$M, false, QM, wGa, wN, true, GN, UL], null));
+var BJ = Dj.g(new k(null, 4, [$M, false, QM, zGa, wN, true, GN, UL], null));
 var PJ = Dj.g(null);
 var QJ = Dj.g(null);
 var RJ = Dj.g(null);
@@ -73123,7 +73062,7 @@ var xK = function xK2(a, b) {
           return p(r) ? r : new k(null, 2, [wq, f, HK, true], null);
         })();
         return Ek(O(Gua(b, f), function(r) {
-          return w(r) ? new k(null, 4, [wq, f, P, it, Oi, r, iu, n], null) : new k(null, 3, [wq, f, P, URa, OQ, l + 1], null);
+          return w(r) ? new k(null, 4, [wq, f, P, it, Oi, r, iu, n], null) : new k(null, 3, [wq, f, P, aSa, OQ, l + 1], null);
         }), function(r) {
           (function() {
             if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.rooms", null, Hv) : T.call(null, U, "paradise.engine.matrix.rooms", null, Hv) : true)) {
@@ -73146,14 +73085,14 @@ var xK = function xK2(a, b) {
             }
             return null;
           })();
-          return new k(null, 3, [wq, f, P, URa, OQ, l + 1], null);
+          return new k(null, 3, [wq, f, P, aSa, OQ, l + 1], null);
         });
       }, d)), function(e) {
         for (var f = Dj.g(Mh), l = Dj.g(hf), n = w(e), r = null, u = 0, v = 0; ; ) if (v < u) {
           var x = r.U(null, v);
           if (z.h(P.g(x), it)) {
             var D = Oi.g(x), F = Vg.l(Yf, Bf(Js), D), G = y(F);
-            Ki.o($J, Ih, wq.g(x), new k(null, 3, [Oi, D, C4a, F, oL, G], null));
+            Ki.o($J, Ih, wq.g(x), new k(null, 3, [Oi, D, z4a, F, oL, G], null));
             Ki.o(l, Ih, wq.g(x), G);
             Dza(wq.g(x), F, Rd(bg(x, new H(null, 2, 5, J, [iu, HK], null))));
             D = w(F);
@@ -73191,7 +73130,7 @@ var xK = function xK2(a, b) {
               v = Oi.g(r);
               x = Vg.l(Yf, Bf(Js), v);
               u = y(x);
-              Ki.o($J, Ih, wq.g(r), new k(null, 3, [Oi, v, C4a, x, oL, u], null));
+              Ki.o($J, Ih, wq.g(r), new k(null, 3, [Oi, v, z4a, x, oL, u], null));
               Ki.o(l, Ih, wq.g(r), u);
               Dza(wq.g(r), x, Rd(bg(r, new H(null, 2, 5, J, [iu, HK], null))));
               v = w(x);
@@ -73236,7 +73175,7 @@ var xK = function xK2(a, b) {
           });
         }
         var Ea = Vg.l(Mh, Mf.g(wq), e), db = Ra.l(function(Nb, lc) {
-          return z.h(P.g(lc), URa) && 6 > OQ.g(lc) ? Ih.l(Nb, wq.g(lc), OQ.g(lc)) : Nb;
+          return z.h(P.g(lc), aSa) && 6 > OQ.g(lc) ? Ih.l(Nb, wq.g(lc), OQ.g(lc)) : Nb;
         }, hf, e), Mb = Ki.h(ZJ, function(Nb) {
           Nb = $e(Wo, Nb, Ea);
           return Ra.l(function(lc, pc) {
@@ -73333,7 +73272,7 @@ var uBa = new H(
   5,
   5,
   J,
-  [new k(null, 3, [wq, "people", nt, kQa, vq, WI], null), new k(null, 3, [wq, "unread", nt, YPa, vq, WI], null), new k(null, 3, [wq, "invites", nt, CNa, vq, WI], null), new k(null, 4, [wq, "blocked", nt, QQa, vq, qXa, x_a, LP], null), new k(null, 3, [wq, "other", nt, zYa, vq, WI], null)],
+  [new k(null, 3, [wq, "people", nt, sQa, vq, WI], null), new k(null, 3, [wq, "unread", nt, nQa, vq, WI], null), new k(null, 3, [wq, "invites", nt, LNa, vq, WI], null), new k(null, 4, [wq, "blocked", nt, $Qa, vq, qXa, x_a, LP], null), new k(null, 3, [wq, "other", nt, hZa, vq, WI], null)],
   null
 );
 var aN = function aN2(a, b) {
@@ -73504,7 +73443,7 @@ var wUa = Ah([SSa, XMa, oXa, H1a, MQa, t0a, v_a, mR, qSa, yPa, HYa, YLa, tVa, kT
   }) : N(new k(null, 2, [P, "error", mk, "No active client"], null));
 }, function(a) {
   a = jf(a);
-  var b = A(a, Js), c = A(a, Ln), d = A(a, Gy), e = A(a, pNa), f = A(a, rNa), l = A(a, tNa), n = FI();
+  var b = A(a, Js), c = A(a, Ln), d = A(a, Gy), e = A(a, CNa), f = A(a, INa), l = A(a, JNa), n = FI();
   if (p(n)) {
     var r = q.g(b), u = oE.g(n);
     return Ek((function() {
@@ -73639,7 +73578,7 @@ var wUa = Ah([SSa, XMa, oXa, H1a, MQa, t0a, v_a, mR, qSa, yPa, HYa, YLa, tVa, kT
   return N(new k(null, 2, [P, "error", mk, "No active client"], null));
 }, function(a) {
   a = jf(a);
-  var b = A(a, Ln), c = A(a, Gy), d = A(a, By), e = A(a, Ay), f = A(a, Oz), l = A(a, Ky), n = A(a, U2a), r = A(a, b4a), u = FI();
+  var b = A(a, Ln), c = A(a, Gy), d = A(a, By), e = A(a, Ay), f = A(a, Oz), l = A(a, Ky), n = A(a, c3a), r = A(a, X3a), u = FI();
   if (p(u)) {
     var v = oE.g(u), x = z.h(d, "Public") ? MD : OD, D = z.h(d, "Public") ? tza : qza, F = (function() {
       switch (f) {
@@ -73795,41 +73734,41 @@ var wUa = Ah([SSa, XMa, oXa, H1a, MQa, t0a, v_a, mR, qSa, yPa, HYa, YLa, tVa, kT
   l = z.h(b, "joined");
   var u = z.h(b, "invited");
   b = z.h(b, "knocked");
-  var v = new k(null, 2, [js, "settings-window", oMa, new k(null, 5, [V_a, "flex", yYa, "column", hTa, "center", UZa, "center", Z2a, "16px"], null)], null), x = J, D = u ? new k(null, 5, [wq, "join", nt, p(d) ? $Oa : AYa, pN, GRa, IQ, "success", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [GWa, a], null)], null)], null) : null, F = u ? new k(null, 5, [wq, "reject", nt, z_a, pN, Wx, IQ, "danger", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [kOa, a], null)], null)], null) : null;
+  var v = new k(null, 2, [js, "settings-window", oMa, new k(null, 5, [e0a, "flex", SYa, "column", vTa, "center", g_a, "center", m3a, "16px"], null)], null), x = J, D = u ? new k(null, 5, [wq, "join", nt, p(d) ? jPa : oZa, pN, NRa, IQ, "success", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [RWa, a], null)], null)], null) : null, F = u ? new k(null, 5, [wq, "reject", nt, O_a, pN, Wx, IQ, "danger", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [qOa, a], null)], null)], null) : null;
   u = l || u || b ? null : new k(
     null,
     4,
-    [wq, "knock", nt, p1a, pN, h3a, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [EWa, a], null)], null)],
+    [wq, "knock", nt, B1a, pN, p3a, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [NWa, a], null)], null)],
     null
   );
-  var G = l && z.h(f, po) ? new k(null, 4, [wq, "mark-read", nt, W1a, pN, xZa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [sXa, a], null)], null)], null) : null, I = l ? new k(null, 4, [wq, "notifications", nt, bYa, pN, nHa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, J, [sZa, a, Qx], null)], null)], null) : null;
-  n = l && Ha(d) && Ha(e) && Ha(r) ? new k(null, 4, [wq, "toggle-forum", nt, p(n) ? kVa : OZa, pN, Xs, WQ, new k(
+  var G = l && z.h(f, po) ? new k(null, 4, [wq, "mark-read", nt, K2a, pN, GZa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [PXa, a], null)], null)], null) : null, I = l ? new k(null, 4, [wq, "notifications", nt, rYa, pN, HHa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, J, [EZa, a, Qx], null)], null)], null) : null;
+  n = l && Ha(d) && Ha(e) && Ha(r) ? new k(null, 4, [wq, "toggle-forum", nt, p(n) ? vVa : YZa, pN, Xs, WQ, new k(
     null,
     2,
-    [Hp, DQ, vF, new H(null, 2, 5, J, [ZNa, a], null)],
+    [Hp, DQ, vF, new H(null, 2, 5, J, [hOa, a], null)],
     null
   )], null) : null;
   if (l) {
-    r = p(d) ? JXa : uSa;
-    var K = J, ba = p(d) ? $Xa : MQa;
-    var Y = new k(null, 2, [zOa, new k(null, 1, [js, "lightbox-backdrop"], null), a4a, new k(null, 1, [oMa, new k(null, 2, [ZWa, "transparent", TVa, "none"], null)], null)], null);
-    Y = p(d) ? Ih.l(Y, iXa, a) : Y;
+    r = p(d) ? ZXa : HSa;
+    var K = J, ba = p(d) ? mYa : MQa;
+    var Y = new k(null, 2, [FOa, new k(null, 1, [js, "lightbox-backdrop"], null), W3a, new k(null, 1, [oMa, new k(null, 2, [lXa, "transparent", iWa, "none"], null)], null)], null);
+    Y = p(d) ? Ih.l(Y, IXa, a) : Y;
     Y = Ha(d) ? Ih.l(Y, lRa, a) : Y;
-    r = new k(null, 4, [wq, "invite", nt, r, pN, OSa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, K, [RYa, ba, Y], null)], null)], null);
+    r = new k(null, 4, [wq, "invite", nt, r, pN, hTa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, K, [yZa, ba, Y], null)], null)], null);
   } else r = null;
-  a = vg(Wf(Da, new H(null, 16, 5, x, [D, F, u, G, I, n, r, l && Ha(e) && z.h(f, Ov) ? new k(null, 4, [wq, "call", nt, fVa, pN, RVa, WQ, new k(
+  a = vg(Wf(Da, new H(null, 16, 5, x, [D, F, u, G, I, n, r, l && Ha(e) && z.h(f, Ov) ? new k(null, 4, [wq, "call", nt, qVa, pN, dWa, WQ, new k(
     null,
     2,
-    [Hp, LYa, Dv, new H(null, 2, 5, J, [new H(null, 2, 5, J, [B2a, a], null), new H(null, 2, 5, J, [RNa, Vz], null)], null)],
+    [Hp, xZa, Dv, new H(null, 2, 5, J, [new H(null, 2, 5, J, [U2a, a], null), new H(null, 2, 5, J, [WNa, Vz], null)], null)],
     null
-  )], null) : null, l && z.h(f, Ov) ? new k(null, 5, [wq, "search", nt, lWa, pN, kl, IQ, "mobile-menu-item", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [vQa, kl], null)], null)], null) : null, l && z.h(f, Ov) ? new k(null, 5, [wq, "pins", nt, k3a, pN, mO, IQ, "mobile-menu-item", WQ, new k(null, 2, [Hp, LYa, Dv, new H(null, 2, 5, J, [new H(null, 2, 5, J, [vQa, mO], null), new H(null, 2, 5, J, [xWa, a], null)], null)], null)], null) : null, p(l ? p(e) ? z.h(f, Ov) : e : l) ? new k(null, 4, [wq, "members", nt, CWa, pN, mL, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [vQa, mL], null)], null)], null) : null, l ? new k(null, 4, [wq, "create-room", nt, gSa, pN, uOa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, J, [RYa, mR, new k(null, 3, [zOa, new k(null, 1, [js, "lightbox-backdrop"], null), a4a, v, iXa, p(d) ? a : c], null)], null)], null)], null) : null, l ? new k(null, 4, [wq, "create-space", nt, HSa, pN, uOa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, J, [RYa, jOa, new k(null, 3, [
-    zOa,
+  )], null) : null, l && z.h(f, Ov) ? new k(null, 5, [wq, "search", nt, wWa, pN, kl, IQ, "mobile-menu-item", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [EQa, kl], null)], null)], null) : null, l && z.h(f, Ov) ? new k(null, 5, [wq, "pins", nt, s3a, pN, mO, IQ, "mobile-menu-item", WQ, new k(null, 2, [Hp, xZa, Dv, new H(null, 2, 5, J, [new H(null, 2, 5, J, [EQa, mO], null), new H(null, 2, 5, J, [KWa, a], null)], null)], null)], null) : null, p(l ? p(e) ? z.h(f, Ov) : e : l) ? new k(null, 4, [wq, "members", nt, MWa, pN, mL, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [EQa, mL], null)], null)], null) : null, l ? new k(null, 4, [wq, "create-room", nt, oSa, pN, DOa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, J, [yZa, mR, new k(null, 3, [FOa, new k(null, 1, [js, "lightbox-backdrop"], null), W3a, v, IXa, p(d) ? a : c], null)], null)], null)], null) : null, l ? new k(null, 4, [wq, "create-space", nt, PSa, pN, DOa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, J, [yZa, pOa, new k(null, 3, [
+    FOa,
     new k(null, 1, [js, "lightbox-backdrop"], null),
-    a4a,
+    W3a,
     v,
-    iXa,
+    IXa,
     p(d) ? a : c
-  ], null)], null)], null)], null) : null, l ? new k(null, 4, [wq, "settings", nt, ySa, pN, XTa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [sZa, a], null)], null)], null) : null, l || b ? new k(null, 5, [wq, "leave", nt, p(d) ? ETa : F_a, pN, Wx, IQ, "danger", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [kOa, a], null)], null)], null) : null, new k(null, 4, [wq, "copy-link", nt, qVa, pN, o7, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [j4a, a], null)], null)], null)], null)));
+  ], null)], null)], null)], null) : null, l ? new k(null, 4, [wq, "settings", nt, KSa, pN, iUa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [EZa, a], null)], null)], null) : null, l || b ? new k(null, 5, [wq, "leave", nt, p(d) ? cUa : U_a, pN, Wx, IQ, "danger", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [qOa, a], null)], null)], null) : null, new k(null, 4, [wq, "copy-link", nt, AVa, pN, o7, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [d4a, a], null)], null)], null)], null)));
   return new k(null, 3, [P, "success", aQ, a, T7, Di.A(od([a]))], null);
 }, function(a) {
   a = jf(a);
@@ -73929,7 +73868,7 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
                   return B(D, G) ? D : Ih.l(D, G, F);
                 }, hf, Sf.h(v, x))))))), function(D) {
                   try {
-                    return N(new k(null, 3, [P, it, vw, u ? L1a : w(x) ? NWa : L1a, bP, D], null));
+                    return N(new k(null, 3, [P, it, vw, u ? D2a : w(x) ? cXa : D2a, bP, D], null));
                   } catch (F) {
                     return bk(F);
                   }
@@ -73993,7 +73932,7 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
             JL(new k(null, 2, [Hp, cF, aO, false], null)),
             nO,
             vv,
-            WIa,
+            ZIa,
             true,
             oO,
             new k(null, 1, [lO, 50], null)
@@ -74083,8 +74022,8 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
   },
   function(a) {
     a = jf(a);
-    var b = A(a, Js), c = A(a, ASa);
-    a = A(a, F0a);
+    var b = A(a, Js), c = A(a, LSa);
+    a = A(a, T0a);
     var d = (function() {
       var l = t(DI);
       return null == l ? null : wB(l, b);
@@ -74419,7 +74358,7 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
     a = jf(a);
     a = A(
       a,
-      TSa
+      pTa
     );
     return Ek(O(uia(Rd(a)), function(b) {
       return Ih.l(b, P, it);
@@ -74443,10 +74382,10 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
   },
   function(a) {
     a = jf(a);
-    var b = A(a, Js), c = A(a, JN), d = A(a, hF), e = A(a, TUa), f = q.g(b), l = q.g(p(d) ? d : c), n = bg(t(bL), new H(null, 2, 5, J, [f, new H(null, 2, 5, J, [Xs, l], null)], null));
+    var b = A(a, Js), c = A(a, JN), d = A(a, hF), e = A(a, dVa), f = q.g(b), l = q.g(p(d) ? d : c), n = bg(t(bL), new H(null, 2, 5, J, [f, new H(null, 2, 5, J, [Xs, l], null)], null));
     return p(n) ? Ek((function() {
       try {
-        return O(N(aEa(n, l, new k(null, 3, [Cv, p(e) ? e : 30, bJa, 1, dJa, 4], null))), function() {
+        return O(N(aEa(n, l, new k(null, 3, [Cv, p(e) ? e : 30, gJa, 1, iJa, 4], null))), function() {
           try {
             return O(N(Ek(t(AO.g(n)), wf(Yf))), function() {
               try {
@@ -74474,7 +74413,7 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
   },
   function(a) {
     var b = jf(a), c = A(b, Js), d = A(b, pm);
-    a = A(b, TUa);
+    a = A(b, dVa);
     b = A(b, vw);
     b = p(b) ? bg(t(bL), new H(null, 3, 5, J, [c, ni.g(b), yN], null)) : (function() {
       var f = bg(t(bL), new H(null, 3, 5, J, [c, cF, yN], null));
@@ -74487,8 +74426,8 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
       return Ek(O(e ? NC(b, a) : fva(b, a), function(f) {
         f = true === f;
         var l = new k(null, 2, [P, it, xO, !f], null);
-        l = e ? Ih.l(l, s1a, f) : l;
-        return e ? l : Ih.l(l, VSa, f);
+        l = e ? Ih.l(l, F1a, f) : l;
+        return e ? l : Ih.l(l, rTa, f);
       }), function(f) {
         return new k(
           null,
@@ -74709,7 +74648,7 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
               try {
                 return O(N(kM(d, e, f, true)), function() {
                   try {
-                    return O(N(aEa(f, e, new k(null, 3, [Cv, 30, bJa, 30, dJa, 6], null))), function() {
+                    return O(N(aEa(f, e, new k(null, 3, [Cv, 30, gJa, 30, iJa, 6], null))), function() {
                       try {
                         return O(N(Ek(t(AO.g(f)), wf(Yf))), function() {
                           try {
@@ -74789,488 +74728,513 @@ var xUa = Ah([jTa, bRa, BWa, D1a, w2a, KOa, TXa, TPa, WQa, RMa, RLa, G1a, E_a, V
 ]);
 var HM = Dj.g(hf);
 var fN = Dj.g(new k(null, 5, [wt, null, vP, false, so, hf, FP, hf, uP, 0], null));
-var yUa = Ah([EYa, y_a, iQa, qPa, iZa, pYa, ePa, $Ma, m2a, M_a, iRa, mNa, $Sa, t_a, r0a, KMa, qMa, N0a, bPa], [
-  function(a) {
-    a = jf(a);
-    var b = A(a, Js), c = A(a, JN), d = A(a, hF), e = A(a, Vl), f = A(a, Bs), l = A(a, yy), n = A(a, Mo), r = q.g(b), u = q.g(p(d) ? d : c), v = zM(f), x = ni.g((function() {
-      var F = av.g(n);
-      return p(F) ? F : "send";
-    })()), D = rs.g(n);
-    return Ek((function() {
-      try {
-        return O(N(rM(r, u)), function(F) {
-          try {
-            return O(N(yN.g(F)), function(G) {
-              try {
-                return O(N(w(l) ? (function() {
-                  var I = t(DI), K = p(I) ? wB(
-                    I,
-                    r
-                  ) : null, ba = id(l);
-                  return Ha(K) ? bk(M("Room not found in worker", new k(null, 1, [Js, r], null))) : Fk(Lk(new H(null, 1, 5, J, [0], null), function(Y) {
-                    if (Y < ba) {
-                      var ka = jd(l, Y), ha = z.h(Y, ba - 1);
-                      return O(UM(I, K, G, ka, new k(null, 8, [Js, r, Is, ha ? e : null, Bs, ha ? f : null, dP, ha ? f : null, LJa, ha && z.h(x, EA) ? D : null, wz, u, RO, Y + 1, OO, ba], null)), function() {
-                        return Gk(od([Y + 1]));
-                      });
-                    }
-                    return null;
-                  }), function() {
-                    yM(K);
-                    return NM(new k(null, 2, [Js, r, LM, "done"], null));
-                  });
-                })() : qj(q.g(p(e) ? e : p(v) ? v : "")) ? null : (function() {
-                  var I = CM(e, f, e, v, null);
-                  return RM(G, I, z.h(
-                    x,
-                    EA
-                  ) ? D : null);
-                })()), function() {
-                  try {
-                    var I = kf(pj(q.g(e)));
-                    var K = p(I) ? I : w(l) ? vy.g(y(l)) : null;
-                    RCa(r, u, K);
-                    return N(new k(null, 2, [P, it, JN, u], null));
-                  } catch (ba) {
-                    return bk(ba);
-                  }
-                });
-              } catch (I) {
-                return bk(I);
-              }
-            });
-          } catch (G) {
-            return bk(G);
-          }
-        });
-      } catch (F) {
-        return bk(F);
-      }
-    })(), function(F) {
-      return new k(null, 2, [P, vk, mk, Hl(F)], null);
-    });
-  },
-  function(a) {
-    var b = jf(a);
-    a = A(b, Js);
-    var c = A(b, JN), d = A(b, hF), e = A(b, DP), f = A(b, vy), l = A(b, WXa), n = A(b, sA), r = q.g(a), u = (function() {
-      var v = p(d) ? d : c;
-      v = null == v ? null : q.g(v);
-      return null == v ? null : kf(v);
-    })();
-    return Ek((function() {
-      try {
-        return O(N(p(u) ? O(rM(r, u), yN) : VM(r)), function(v) {
-          try {
-            return O(N(AP(b)), function(x) {
-              try {
-                return O(N(rl(x)), function(D) {
-                  try {
-                    if (0 === D) throw M("Empty voice audio buffer", hf);
-                    return O(N(null), function() {
-                      try {
-                        return O(N((function() {
-                          var F = kf(f);
-                          return p(F) ? F : "voice-message.ogg";
-                        })()), function(F) {
-                          try {
-                            return O(N((function() {
-                              var G = null == e ? null : q.g(e);
-                              G = null == G ? null : oj(G, /;/);
-                              G = null == G ? null : y(G);
-                              G = null == G ? null : pj(G);
-                              G = null == G ? null : kf(G);
-                              return p(G) ? G : "audio/ogg";
-                            })()), function(G) {
-                              try {
-                                return O(N(new k(null, 6, [vw, new k(null, 3, [
-                                  X,
-                                  Jp,
-                                  Gl,
-                                  x,
-                                  vy,
-                                  F
-                                ], null), Is, null, cy, null, Vx, null, vz, null, lpa, null], null)), function(I) {
-                                  try {
-                                    return O(N(new k(null, 3, [jy, FEa(l), ky, D, uy, G], null)), function(K) {
-                                      try {
-                                        return O(N(Zf(function(ba) {
-                                          ba = 1 < ba ? 1 : ba;
-                                          return 0 > ba ? 0 : ba;
-                                        }, (function() {
-                                          var ba = w(n);
-                                          return ba ? ba : Pf(32, 0.25);
-                                        })())), function(ba) {
-                                          try {
-                                            return O(N(lva(v, I, K, ba)), function(Y) {
-                                              try {
-                                                return N((function() {
-                                                  p(Y) && Fk(Ek(zua(Y), function(ka) {
-                                                    (function() {
-                                                      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, vk) : T.call(null, U, "paradise.engine.matrix.composer", null, vk) : true)) {
-                                                        var ha = /* @__PURE__ */ new Date();
-                                                        y(null);
-                                                        qd(null);
-                                                        Hs(new Gs(U, "paradise.engine.matrix.composer", null, vk, new yi(function() {
-                                                          var Ca = new Fs(1, ha, null, "paradise.engine.matrix.composer", new H(null, 2, 5, J, [1080, 28], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
-                                                            return dr(new H(null, 2, 5, J, ["Matrix sendVoiceMessage upload failed:", Hl(ka)], null));
-                                                          }), null, null, null, null, null, null, null, null);
-                                                          return p(null) ? null.g ? null.g(Ca) : null.call(null, Ca) : Ca;
-                                                        })));
-                                                        return p(null) ? null.j ? null.j() : null.call(null) : true;
-                                                      }
-                                                      return null;
-                                                    })();
-                                                    return null;
-                                                  }), function() {
-                                                    return yM(Y);
-                                                  });
-                                                  p(u) && RCa(r, u, "Voice message");
-                                                  return new k(null, 1, [P, it], null);
-                                                })());
-                                              } catch (ka) {
-                                                return bk(ka);
-                                              }
-                                            });
-                                          } catch (Y) {
-                                            return bk(Y);
-                                          }
-                                        });
-                                      } catch (ba) {
-                                        return bk(ba);
-                                      }
-                                    });
-                                  } catch (K) {
-                                    return bk(K);
-                                  }
-                                });
-                              } catch (I) {
-                                return bk(I);
-                              }
-                            });
-                          } catch (G) {
-                            return bk(G);
-                          }
-                        });
-                      } catch (F) {
-                        return bk(F);
-                      }
-                    });
-                  } catch (F) {
-                    return bk(F);
-                  }
-                });
-              } catch (D) {
-                return bk(D);
-              }
-            });
-          } catch (x) {
-            return bk(x);
-          }
-        });
-      } catch (v) {
-        return bk(v);
-      }
-    })(), function(v) {
-      return new k(null, 2, [P, vk, mk, Hl(v)], null);
-    });
-  },
-  function(a) {
-    var b = jf(a);
-    a = A(b, Js);
-    var c = A(b, Vl), d = A(b, Bs), e = A(b, yy), f = A(b, F1a);
-    b = A(b, dVa);
-    var l = t(DI);
-    if (p(l)) {
-      var n = wB(l, a);
-      if (p(n)) {
-        var r = Rd(p(f) ? f : b), u = q.g(p(c) ? c : ""), v = "string" === typeof d ? d : null, x = qj(u) && qj(q.g(v));
-        return Fk(Ek((function() {
-          try {
-            return O(N(r ? Ek(O(Zta(n), function(D) {
-              D = yy.g(D);
-              return vg(p(D) ? D : Yf);
-            }), wf(Yf)) : Vg.l(Yf, Bf(function(D) {
-              var F = AP(D), G = rl(F);
-              if (0 < G) {
-                var I = (function() {
-                  var ka = uy.g(D);
-                  if (p(ka)) return ka;
-                  ka = DP.g(D);
-                  return p(ka) ? ka : "application/octet-stream";
-                })(), K = qe((function() {
-                  var ka = ky.g(D);
-                  return p(ka) ? ka : p(G) ? G : 0;
-                })()), ba = 0 < (function() {
-                  var ka = pz.g(D);
-                  return p(ka) ? ka : 0;
-                })() ? qe(pz.g(D)) : null, Y = 0 < (function() {
-                  var ka = rz.g(D);
-                  return p(ka) ? ka : 0;
-                })() ? qe(rz.g(D)) : null;
-                F = new k(null, 3, [X, Jp, Gl, F, vy, (function() {
-                  var ka = vy.g(D);
-                  return p(ka) ? ka : "attachment";
-                })()], null);
-                return ia(I, "image/") ? new k(null, 4, [X, fw, JA, new k(null, 8, [uy, I, ky, K, pz, ba, rz, Y, Xy, null, Zy, null, hz, null, iz, null], null), vw, F, Zy, null], null) : ia(I, "video/") ? new k(null, 4, [X, Nw, KA, new k(null, 8, [uy, I, ky, K, pz, ba, rz, Y, jy, null, Xy, null, Zy, null, hz, null], null), vw, F, Zy, null], null) : ia(I, "audio/") ? new k(
-                  null,
-                  3,
-                  [X, Tv, GA, new k(null, 3, [uy, I, ky, K, jy, null], null), vw, F],
-                  null
-                ) : new k(null, 3, [X, Zn, ir, new k(null, 4, [uy, I, ky, K, Xy, null, Zy, null], null), vw, F], null);
-              }
-              return null;
-            }), p(e) ? e : Yf)), function(D) {
-              try {
-                return O(N(x && Fd(D) ? Pta(n) : cua(n, new k(null, 4, [hy, x ? "" : u, iy, x || qj(v) ? null : v, wy, new k(null, 1, [X, DA], null), yy, D], null))), function() {
-                  try {
-                    return N(new k(null, 1, [P, it], null));
-                  } catch (F) {
-                    return bk(F);
-                  }
-                });
-              } catch (F) {
-                return bk(F);
-              }
-            });
-          } catch (D) {
-            return bk(D);
-          }
-        })(), function(D) {
-          return new k(null, 2, [P, vk, mk, Hl(D)], null);
-        }), function() {
-          return yM(n);
-        });
-      }
-      return N(new k(
-        null,
-        2,
-        [P, vk, mk, "Room not found"],
-        null
-      ));
-    }
-    return N(new k(null, 2, [P, vk, mk, "No active client"], null));
-  },
-  function(a) {
-    a = jf(a);
-    var b = A(a, LO), c = A(a, Js);
-    a = Gh(t(HM));
-    a = w(b) ? (function() {
-      var x = A(t(HM), b);
-      return p(x) ? new H(null, 1, 5, J, [x], null) : null;
-    })() : w(c) ? Vf(function(x) {
-      return z.h(Js.g(x), c);
-    }, a) : a;
-    for (var d = w(a), e = null, f = 0, l = 0; ; ) if (l < f) {
-      var n = e.U(null, l), r = jf(n);
-      n = A(r, Js);
-      var u = A(r, LO), v = A(r, Tl);
-      r = A(r, Ul);
-      Gf(v, true);
-      v = t(r);
-      if (p(v)) try {
-        v.j ? v.j() : v.call(null);
-      } catch (x) {
-      }
-      NM(new k(null, 3, [LO, u, Js, n, LM, "done"], null));
-      l += 1;
-    } else if (d = w(d)) {
-      if (Nd(d)) f = cc(d), d = dc(d), e = f, f = id(f);
-      else {
-        e = y(d);
-        n = jf(e);
-        e = A(n, Js);
-        f = A(n, LO);
-        l = A(n, Tl);
-        n = A(n, Ul);
-        Gf(l, true);
-        l = t(n);
-        if (p(l)) try {
-          l.j ? l.j() : l.call(null);
-        } catch (x) {
-        }
-        NM(new k(null, 3, [LO, f, Js, e, LM, "done"], null));
-        d = Mc(d);
-        e = null;
-        f = 0;
-      }
-      l = 0;
-    } else break;
-    return N(new k(null, 2, [P, it, mD, id(a)], null));
-  },
-  function(a) {
-    var b = jf(a), c = A(b, DP), d = A(b, vy), e = A(b, Js);
-    a = A(b, LO);
-    var f = GEa(a, e);
-    return Fk(Ek((function() {
-      var l = t(DI);
-      if (p(l)) {
-        var n = AP(b), r = rl(n);
-        return 0 === r ? N(new k(null, 2, [P, vk, mk, ["Empty media buffer for ", q.g((function() {
-          var u = kf(d);
-          return p(u) ? u : "upload";
-        })())].join("")], null)) : O(OM(l, n, c, d, function(u, v) {
-          if (DM(f)) return null;
-          v = p(v) ? v : r;
-          v = 1 > v ? 1 : v;
-          return NM(new k(null, 7, [LO, LO.g(f), Js, e, wP, u, rB, v, aP, "number" === typeof u ? (u < v ? u : v) / v * 100 : null, vy, d, LM, "uploading"], null));
-        }, f), function(u) {
-          return new k(null, 2, [P, it, Ql, u], null);
-        });
-      }
-      return N(new k(null, 2, [P, vk, mk, "No active client"], null));
-    })(), function(l) {
-      if (FM(l)) return new k(null, 1, [P, mD], null);
-      var n = Hl(l);
-      (function() {
-        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, vk) : T.call(
-          null,
-          U,
-          "paradise.engine.matrix.composer",
-          null,
-          vk
-        ) : true)) {
-          var r = /* @__PURE__ */ new Date();
-          y(null);
-          qd(null);
-          Hs(new Gs(U, "paradise.engine.matrix.composer", null, vk, new yi(function() {
-            var u = new Fs(1, r, null, "paradise.engine.matrix.composer", new H(null, 2, 5, J, [543, 24], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
-              return dr(new H(null, 2, 5, J, ["Matrix upload-media failed:", n], null));
-            }), null, null, null, null, null, null, null, null);
-            return p(null) ? null.g ? null.g(u) : null.call(null, u) : u;
-          })));
-          return p(null) ? null.j ? null.j() : null.call(null) : true;
-        }
-        return null;
-      })();
-      return new k(null, 2, [P, vk, mk, n], null);
-    }), function() {
-      HEa(f);
-      return NM(new k(null, 3, [LO, LO.g(f), Js, e, LM, "done"], null));
-    });
-  },
-  function(a) {
-    a = jf(a);
-    var b = A(a, Js), c = A(a, NN), d = A(a, Vl), e = q.g(b), f = q.g(c);
-    return Ek(
-      (function() {
+var yUa = Ah([EYa, y_a, iQa, qPa, iZa, pYa, ePa, $Ma, m2a, M_a, iRa, mNa, $Sa, t_a, r0a, KMa, qMa, N0a, bPa], [function(a) {
+  a = jf(a);
+  var b = A(a, Js), c = A(a, JN), d = A(a, hF), e = A(a, Vl), f = A(a, Bs), l = A(a, yy), n = A(a, Mo), r = q.g(b), u = q.g(p(d) ? d : c), v = zM(f), x = ni.g((function() {
+    var F = av.g(n);
+    return p(F) ? F : "send";
+  })()), D = rs.g(n);
+  return Ek((function() {
+    try {
+      return O(N(rM(r, u)), function(F) {
         try {
-          return O(N((function() {
-            var l = XL(e, f);
-            return p(l) ? l : VM(e);
-          })()), function(l) {
+          return O(N(yN.g(F)), function(G) {
             try {
-              return O(N(dva(l, f, q.g((function() {
-                var n = kf(d);
-                return p(n) ? n : "The poll has ended.";
-              })()))), function() {
+              return O(N(w(l) ? (function() {
+                var I = t(DI), K = p(I) ? wB(
+                  I,
+                  r
+                ) : null, ba = id(l);
+                return Ha(K) ? bk(M("Room not found in worker", new k(null, 1, [Js, r], null))) : Fk(Lk(new H(null, 1, 5, J, [0], null), function(Y) {
+                  if (Y < ba) {
+                    var ka = jd(l, Y), ha = z.h(Y, ba - 1);
+                    return O(UM(I, K, G, ka, new k(null, 8, [Js, r, Is, ha ? e : null, Bs, ha ? f : null, dP, ha ? f : null, PJa, ha && z.h(x, EA) ? D : null, wz, u, RO, Y + 1, OO, ba], null)), function() {
+                      return Gk(od([Y + 1]));
+                    });
+                  }
+                  return null;
+                }), function() {
+                  yM(K);
+                  return NM(new k(null, 2, [Js, r, LM, "done"], null));
+                });
+              })() : qj(q.g(p(e) ? e : p(v) ? v : "")) ? null : (function() {
+                var I = CM(e, f, e, v, null);
+                return RM(G, I, z.h(
+                  x,
+                  EA
+                ) ? D : null);
+              })()), function() {
                 try {
-                  return N(new k(null, 1, [P, it], null));
-                } catch (n) {
-                  return bk(n);
+                  var I = kf(pj(q.g(e)));
+                  var K = p(I) ? I : w(l) ? vy.g(y(l)) : null;
+                  RCa(r, u, K);
+                  return N(new k(null, 2, [P, it, JN, u], null));
+                } catch (ba) {
+                  return bk(ba);
                 }
               });
-            } catch (n) {
-              return bk(n);
+            } catch (I) {
+              return bk(I);
             }
           });
-        } catch (l) {
-          return bk(l);
+        } catch (G) {
+          return bk(G);
         }
-      })(),
-      function(l) {
-        return new k(null, 2, [P, vk, mk, Hl(l)], null);
-      }
-    );
-  },
-  function(a) {
-    var b = jf(a), c = A(b, c0a), d = A(b, Js), e = FI();
-    if (p(e)) {
-      var f = oE.g(e), l = function(r, u, v) {
-        v = qj(v) ? "" : ["/", q.g(gl(v))].join("");
-        r = ["/_matrix/client/v3/rooms/", q.g(gl(q.g(r))), "/state/", q.g(gl(u)), v].join("");
-        return Ek(GI(e, r, new k(null, 2, [Ol, "GET", al, true], null)), wf(null));
-      }, n = function(r) {
-        var u = ["/_matrix/client/v3/rooms/", q.g(gl(q.g(r))), "/state"].join("");
-        return Ek(O(GI(e, u, new k(null, 2, [Ol, "GET", al, true], null)), function(v) {
-          return Id(v) ? vg(Df(function(x) {
-            var D = (function() {
-              var I = KN.g(x);
-              return p(I) ? I : "";
-            })(), F = hx.g(x), G = uS.g(F);
-            return Jd(F) ? new k(null, 2, [i2, (function() {
-              var I = kf(D);
-              return p(I) ? I : r;
-            })(), Jp, Ih.l(iG(iG(F, new H(null, 2, 5, J, [ZQ, KN], null), D), new H(null, 2, 5, J, [ZQ, bQ], null), true), uS, p(G) ? G : hf)], null) : null;
-          }, Vf(function(x) {
-            return z.h(Hp.g(x), "im.ponies.room_emotes");
-          }, v))) : null;
-        }), wf(Yf));
-      };
-      return Ek(z.h(c, "account") ? (function() {
+      });
+    } catch (F) {
+      return bk(F);
+    }
+  })(), function(F) {
+    return new k(null, 2, [P, vk, mk, Hl(F)], null);
+  });
+}, function(a) {
+  var b = jf(a);
+  a = A(b, Js);
+  var c = A(b, JN), d = A(b, hF), e = A(b, DP), f = A(b, vy), l = A(b, jYa), n = A(b, sA), r = q.g(a), u = (function() {
+    var v = p(d) ? d : c;
+    v = null == v ? null : q.g(v);
+    return null == v ? null : kf(v);
+  })();
+  return Ek((function() {
+    try {
+      return O(N(p(u) ? O(rM(r, u), yN) : VM(r)), function(v) {
         try {
-          return O(N(Ek(pB(f, "im.ponies.emote_rooms"), wf(null))), function(r) {
+          return O(N(AP(b)), function(x) {
             try {
-              if (p(r)) try {
-                var u = bl(r, new k(null, 1, [al, true], null));
-              } catch (v) {
-                u = null;
-              }
-              else u = null;
-              return O(N(u), function(v) {
+              return O(N(rl(x)), function(D) {
                 try {
-                  return O(N(Jd(v) ? (function() {
+                  if (0 === D) throw M("Empty voice audio buffer", hf);
+                  return O(N(null), function() {
+                    try {
+                      return O(N((function() {
+                        var F = kf(f);
+                        return p(F) ? F : "voice-message.ogg";
+                      })()), function(F) {
+                        try {
+                          return O(N((function() {
+                            var G = null == e ? null : q.g(e);
+                            G = null == G ? null : oj(G, /;/);
+                            G = null == G ? null : y(G);
+                            G = null == G ? null : pj(G);
+                            G = null == G ? null : kf(G);
+                            return p(G) ? G : "audio/ogg";
+                          })()), function(G) {
+                            try {
+                              return O(N(new k(null, 6, [vw, new k(null, 3, [
+                                X,
+                                Jp,
+                                Gl,
+                                x,
+                                vy,
+                                F
+                              ], null), Is, null, cy, null, Vx, null, vz, null, lpa, null], null)), function(I) {
+                                try {
+                                  return O(N(new k(null, 3, [jy, FEa(l), ky, D, uy, G], null)), function(K) {
+                                    try {
+                                      return O(N(Zf(function(ba) {
+                                        ba = 1 < ba ? 1 : ba;
+                                        return 0 > ba ? 0 : ba;
+                                      }, (function() {
+                                        var ba = w(n);
+                                        return ba ? ba : Pf(32, 0.25);
+                                      })())), function(ba) {
+                                        try {
+                                          return O(N(lva(v, I, K, ba)), function(Y) {
+                                            try {
+                                              return N((function() {
+                                                p(Y) && Fk(Ek(zua(Y), function(ka) {
+                                                  (function() {
+                                                    if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, vk) : T.call(null, U, "paradise.engine.matrix.composer", null, vk) : true)) {
+                                                      var ha = /* @__PURE__ */ new Date();
+                                                      y(null);
+                                                      qd(null);
+                                                      Hs(new Gs(U, "paradise.engine.matrix.composer", null, vk, new yi(function() {
+                                                        var Ca = new Fs(1, ha, null, "paradise.engine.matrix.composer", new H(null, 2, 5, J, [1100, 28], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+                                                          return dr(new H(null, 2, 5, J, ["Matrix sendVoiceMessage upload failed:", Hl(ka)], null));
+                                                        }), null, null, null, null, null, null, null, null);
+                                                        return p(null) ? null.g ? null.g(Ca) : null.call(null, Ca) : Ca;
+                                                      })));
+                                                      return p(null) ? null.j ? null.j() : null.call(null) : true;
+                                                    }
+                                                    return null;
+                                                  })();
+                                                  return null;
+                                                }), function() {
+                                                  return yM(Y);
+                                                });
+                                                p(u) && RCa(r, u, "Voice message");
+                                                return new k(null, 1, [P, it], null);
+                                              })());
+                                            } catch (ka) {
+                                              return bk(ka);
+                                            }
+                                          });
+                                        } catch (Y) {
+                                          return bk(Y);
+                                        }
+                                      });
+                                    } catch (ba) {
+                                      return bk(ba);
+                                    }
+                                  });
+                                } catch (K) {
+                                  return bk(K);
+                                }
+                              });
+                            } catch (I) {
+                              return bk(I);
+                            }
+                          });
+                        } catch (G) {
+                          return bk(G);
+                        }
+                      });
+                    } catch (F) {
+                      return bk(F);
+                    }
+                  });
+                } catch (F) {
+                  return bk(F);
+                }
+              });
+            } catch (D) {
+              return bk(D);
+            }
+          });
+        } catch (x) {
+          return bk(x);
+        }
+      });
+    } catch (v) {
+      return bk(v);
+    }
+  })(), function(v) {
+    return new k(null, 2, [P, vk, mk, Hl(v)], null);
+  });
+}, function(a) {
+  var b = jf(a);
+  a = A(b, Js);
+  var c = A(b, Vl), d = A(b, Bs), e = A(b, yy), f = A(b, Z1a);
+  b = A(b, mVa);
+  var l = t(DI);
+  if (p(l)) {
+    var n = wB(l, a);
+    if (p(n)) {
+      var r = Rd(p(f) ? f : b), u = q.g(p(c) ? c : ""), v = "string" === typeof d ? d : null, x = qj(u) && qj(q.g(v));
+      return Fk(Ek((function() {
+        try {
+          return O(N(r ? Ek(O(Zta(n), function(D) {
+            D = yy.g(D);
+            return vg(p(D) ? D : Yf);
+          }), wf(Yf)) : Vg.l(Yf, Bf(function(D) {
+            var F = AP(D), G = rl(F);
+            if (0 < G) {
+              var I = (function() {
+                var ka = uy.g(D);
+                if (p(ka)) return ka;
+                ka = DP.g(D);
+                return p(ka) ? ka : "application/octet-stream";
+              })(), K = qe((function() {
+                var ka = ky.g(D);
+                return p(ka) ? ka : p(G) ? G : 0;
+              })()), ba = 0 < (function() {
+                var ka = pz.g(D);
+                return p(ka) ? ka : 0;
+              })() ? qe(pz.g(D)) : null, Y = 0 < (function() {
+                var ka = rz.g(D);
+                return p(ka) ? ka : 0;
+              })() ? qe(rz.g(D)) : null;
+              F = new k(null, 3, [X, Jp, Gl, F, vy, (function() {
+                var ka = vy.g(D);
+                return p(ka) ? ka : "attachment";
+              })()], null);
+              return ia(I, "image/") ? new k(null, 4, [X, fw, JA, new k(null, 8, [uy, I, ky, K, pz, ba, rz, Y, Xy, null, Zy, null, hz, null, iz, null], null), vw, F, Zy, null], null) : ia(I, "video/") ? new k(null, 4, [X, Nw, KA, new k(null, 8, [uy, I, ky, K, pz, ba, rz, Y, jy, null, Xy, null, Zy, null, hz, null], null), vw, F, Zy, null], null) : ia(I, "audio/") ? new k(
+                null,
+                3,
+                [X, Tv, GA, new k(null, 3, [uy, I, ky, K, jy, null], null), vw, F],
+                null
+              ) : new k(null, 3, [X, Zn, ir, new k(null, 4, [uy, I, ky, K, Xy, null, Zy, null], null), vw, F], null);
+            }
+            return null;
+          }), p(e) ? e : Yf)), function(D) {
+            try {
+              return O(N(x && Fd(D) ? Pta(n) : cua(n, new k(null, 4, [hy, x ? "" : u, iy, x || qj(v) ? null : v, wy, new k(null, 1, [X, DA], null), yy, D], null))), function() {
+                try {
+                  return N(new k(null, 1, [P, it], null));
+                } catch (F) {
+                  return bk(F);
+                }
+              });
+            } catch (F) {
+              return bk(F);
+            }
+          });
+        } catch (D) {
+          return bk(D);
+        }
+      })(), function(D) {
+        return new k(null, 2, [P, vk, mk, Hl(D)], null);
+      }), function() {
+        return yM(n);
+      });
+    }
+    return N(new k(
+      null,
+      2,
+      [P, vk, mk, "Room not found"],
+      null
+    ));
+  }
+  return N(new k(null, 2, [P, vk, mk, "No active client"], null));
+}, function(a) {
+  a = jf(a);
+  var b = A(a, LO), c = A(a, Js);
+  a = Gh(t(HM));
+  a = w(b) ? (function() {
+    var x = A(t(HM), b);
+    return p(x) ? new H(null, 1, 5, J, [x], null) : null;
+  })() : w(c) ? Vf(function(x) {
+    return z.h(Js.g(x), c);
+  }, a) : a;
+  for (var d = w(a), e = null, f = 0, l = 0; ; ) if (l < f) {
+    var n = e.U(null, l), r = jf(n);
+    n = A(r, Js);
+    var u = A(r, LO), v = A(r, Tl);
+    r = A(r, Ul);
+    Gf(v, true);
+    v = t(r);
+    if (p(v)) try {
+      v.j ? v.j() : v.call(null);
+    } catch (x) {
+    }
+    NM(new k(null, 3, [LO, u, Js, n, LM, "done"], null));
+    l += 1;
+  } else if (d = w(d)) {
+    if (Nd(d)) f = cc(d), d = dc(d), e = f, f = id(f);
+    else {
+      e = y(d);
+      n = jf(e);
+      e = A(n, Js);
+      f = A(n, LO);
+      l = A(n, Tl);
+      n = A(n, Ul);
+      Gf(l, true);
+      l = t(n);
+      if (p(l)) try {
+        l.j ? l.j() : l.call(null);
+      } catch (x) {
+      }
+      NM(new k(null, 3, [LO, f, Js, e, LM, "done"], null));
+      d = Mc(d);
+      e = null;
+      f = 0;
+    }
+    l = 0;
+  } else break;
+  return N(new k(null, 2, [P, it, mD, id(a)], null));
+}, function(a) {
+  var b = jf(a), c = A(b, DP), d = A(b, vy), e = A(b, Js);
+  a = A(b, LO);
+  var f = GEa(a, e);
+  return Fk(Ek((function() {
+    var l = t(DI);
+    if (p(l)) {
+      var n = AP(b), r = rl(n);
+      return 0 === r ? N(new k(null, 2, [P, vk, mk, ["Empty media buffer for ", q.g((function() {
+        var u = kf(d);
+        return p(u) ? u : "upload";
+      })())].join("")], null)) : O(OM(l, n, c, d, function(u, v) {
+        if (DM(f)) return null;
+        v = p(v) ? v : r;
+        v = 1 > v ? 1 : v;
+        return NM(new k(null, 7, [LO, LO.g(f), Js, e, wP, u, rB, v, aP, "number" === typeof u ? (u < v ? u : v) / v * 100 : null, vy, d, LM, "uploading"], null));
+      }, f), function(u) {
+        return new k(null, 2, [P, it, Ql, u], null);
+      });
+    }
+    return N(new k(null, 2, [P, vk, mk, "No active client"], null));
+  })(), function(l) {
+    if (FM(l)) return new k(null, 1, [P, mD], null);
+    var n = Hl(l);
+    (function() {
+      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, vk) : T.call(
+        null,
+        U,
+        "paradise.engine.matrix.composer",
+        null,
+        vk
+      ) : true)) {
+        var r = /* @__PURE__ */ new Date();
+        y(null);
+        qd(null);
+        Hs(new Gs(U, "paradise.engine.matrix.composer", null, vk, new yi(function() {
+          var u = new Fs(1, r, null, "paradise.engine.matrix.composer", new H(null, 2, 5, J, [543, 24], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+            return dr(new H(null, 2, 5, J, ["Matrix upload-media failed:", n], null));
+          }), null, null, null, null, null, null, null, null);
+          return p(null) ? null.g ? null.g(u) : null.call(null, u) : u;
+        })));
+        return p(null) ? null.j ? null.j() : null.call(null) : true;
+      }
+      return null;
+    })();
+    return new k(null, 2, [P, vk, mk, n], null);
+  }), function() {
+    HEa(f);
+    return NM(new k(null, 3, [LO, LO.g(f), Js, e, LM, "done"], null));
+  });
+}, function(a) {
+  a = jf(a);
+  var b = A(a, Js), c = A(a, NN), d = A(a, Vl), e = q.g(b), f = q.g(c);
+  return Ek(
+    (function() {
+      try {
+        return O(N((function() {
+          var l = XL(e, f);
+          return p(l) ? l : VM(e);
+        })()), function(l) {
+          try {
+            return O(N(dva(l, f, q.g((function() {
+              var n = kf(d);
+              return p(n) ? n : "The poll has ended.";
+            })()))), function() {
+              try {
+                return N(new k(null, 1, [P, it], null));
+              } catch (n) {
+                return bk(n);
+              }
+            });
+          } catch (n) {
+            return bk(n);
+          }
+        });
+      } catch (l) {
+        return bk(l);
+      }
+    })(),
+    function(l) {
+      return new k(null, 2, [P, vk, mk, Hl(l)], null);
+    }
+  );
+}, function(a) {
+  var b = jf(a), c = A(b, p0a), d = A(b, Js), e = FI();
+  if (p(e)) {
+    var f = oE.g(e), l = function(v, x, D) {
+      D = qj(D) ? "" : ["/", q.g(gl(D))].join("");
+      v = ["/_matrix/client/v3/rooms/", q.g(gl(q.g(v))), "/state/", q.g(gl(x)), D].join("");
+      return Ek(GI(e, v, new k(null, 2, [Ol, "GET", al, true], null)), wf(null));
+    }, n = function(v) {
+      var x = ["/_matrix/client/v3/rooms/", q.g(gl(q.g(v))), "/state"].join("");
+      return Ek(O(GI(e, x, new k(null, 2, [Ol, "GET", al, true], null)), function(D) {
+        return Id(D) ? vg(Df(function(F) {
+          var G = (function() {
+            var ba = KN.g(F);
+            return p(ba) ? ba : "";
+          })(), I = hx.g(F), K = uS.g(I);
+          return Jd(I) ? new k(null, 2, [i2, (function() {
+            var ba = kf(G);
+            return p(ba) ? ba : v;
+          })(), Jp, Ih.l(iG(iG(I, new H(null, 2, 5, J, [ZQ, KN], null), G), new H(null, 2, 5, J, [ZQ, bQ], null), true), uS, p(K) ? K : hf)], null) : null;
+        }, Vf(function(F) {
+          return z.h(Hp.g(F), "im.ponies.room_emotes");
+        }, D))) : null;
+      }), wf(Yf));
+    }, r = function(v) {
+      if (!Jd(v)) {
+        if ("string" === typeof v) try {
+          var x = bl(v, new k(null, 1, [al, true], null));
+        } catch (D) {
+          x = null;
+        }
+        else x = null;
+        v = x;
+      }
+      return Jd(v) ? !Jd(hx.g(v)) || B(v, uS) || B(v, WI) ? v : hx.g(v) : null;
+    }, u = function(v) {
+      var x = ["/_matrix/client/v3/user/", q.g(gl(zq.g(e))), "/account_data/", q.g(gl(v))].join("");
+      try {
+        return O(N(Ek(GI(e, x, new k(null, 2, [Ol, "GET", al, true], null)), wf(null))), function(D) {
+          try {
+            return O(N(r(D)), function(F) {
+              try {
+                return N(Jd(F) ? F : (function() {
+                  try {
+                    return O(N(Ek(pB(f, v), wf(null))), function(G) {
+                      try {
+                        return N(r(G));
+                      } catch (I) {
+                        return bk(I);
+                      }
+                    });
+                  } catch (G) {
+                    return bk(G);
+                  }
+                })());
+              } catch (G) {
+                return bk(G);
+              }
+            });
+          } catch (F) {
+            return bk(F);
+          }
+        });
+      } catch (D) {
+        return bk(D);
+      }
+    };
+    return Ek(
+      z.h(c, "account") ? (function() {
+        try {
+          return O(
+            N(u("im.ponies.emote_rooms")),
+            function(v) {
+              try {
+                return O(
+                  N(Jd(v) ? (function() {
                     return (function F(D) {
                       return new Je(null, function() {
                         for (var G = D; ; ) {
                           var I = w(G);
                           if (I) {
                             var K = I, ba = y(K), Y = ud(ba, 0, null), ka = ud(ba, 1, null);
-                            if (I = w((/* @__PURE__ */ (function(ha, Ca, Ea, db, Mb, Nb, lc, pc, ad, Yc, Vc, Wc, Rb, wc, tc) {
-                              return function bc(zc) {
-                                return new Je(null, /* @__PURE__ */ (function(Oc, Md, Cd) {
+                            if (I = w((/* @__PURE__ */ (function(ha, Ca, Ea, db, Mb, Nb, lc, pc, ad, Yc, Vc, Wc, Rb, wc, tc, Kc, zc) {
+                              return function Md(Oc) {
+                                return new Je(null, /* @__PURE__ */ (function(Cd, ac, de) {
                                   return function() {
                                     for (; ; ) {
-                                      var ac = w(zc);
-                                      if (ac) {
-                                        if (Nd(ac)) {
-                                          var de = cc(ac), lf = id(de), pe = Me(lf);
-                                          a: for (var Cf = 0; ; ) if (Cf < lf) {
-                                            var df = td(de, Cf), mf = ud(df, 0, null);
-                                            ud(df, 1, null);
-                                            df = new H(
-                                              null,
-                                              2,
-                                              5,
-                                              J,
-                                              [Cd instanceof C ? Sh(Cd) : q.g(Cd), mf instanceof C ? Sh(mf) : q.g(mf)],
-                                              null
-                                            );
-                                            pe.add(df);
-                                            Cf += 1;
+                                      var lf = w(Oc);
+                                      if (lf) {
+                                        if (Nd(lf)) {
+                                          var pe = cc(lf), Cf = id(pe), df = Me(Cf);
+                                          a: for (var mf = 0; ; ) if (mf < Cf) {
+                                            var zg = td(pe, mf), eb = ud(zg, 0, null);
+                                            ud(zg, 1, null);
+                                            zg = new H(null, 2, 5, J, [de instanceof C ? Sh(de) : q.g(de), eb instanceof C ? Sh(eb) : q.g(eb)], null);
+                                            df.add(zg);
+                                            mf += 1;
                                           } else {
-                                            de = true;
+                                            pe = true;
                                             break a;
                                           }
-                                          return de ? Pe(pe.ra(), bc(dc(ac))) : Pe(pe.ra(), null);
+                                          return pe ? Pe(df.ra(), Md(dc(lf))) : Pe(df.ra(), null);
                                         }
-                                        pe = y(ac);
-                                        de = ud(pe, 0, null);
-                                        ud(pe, 1, null);
-                                        return De(new H(null, 2, 5, J, [Cd instanceof C ? Sh(Cd) : q.g(Cd), de instanceof C ? Sh(de) : q.g(de)], null), bc(Lc(ac)));
+                                        df = y(lf);
+                                        pe = ud(df, 0, null);
+                                        ud(df, 1, null);
+                                        return De(new H(null, 2, 5, J, [de instanceof C ? Sh(de) : q.g(de), pe instanceof C ? Sh(pe) : q.g(pe)], null), Md(Lc(lf)));
                                       }
                                       return null;
                                     }
                                   };
-                                })(ha, Ca, Ea, db, Mb, Nb, lc, pc, ad, Yc, Vc, Wc, Rb, wc, tc), null, null);
+                                })(ha, Ca, Ea, db, Mb, Nb, lc, pc, ad, Yc, Vc, Wc, Rb, wc, tc, Kc, zc), null, null);
                               };
-                            })(G, ba, Y, ka, K, I, f, l, n, e, e, a, b, c, d))(Jd(ka) ? ka : null))) return Sf.h(I, F(Lc(G)));
+                            })(G, ba, Y, ka, K, I, r, u, f, l, n, e, e, a, b, c, d))(Jd(ka) ? ka : null))) return Sf.h(I, F(Lc(G)));
                             G = Lc(G);
                           } else return null;
                         }
                       }, null, null);
                     })(WI.g(v));
-                  })() : Yf), function(x) {
+                  })() : Yf),
+                  function(x) {
                     try {
                       return O(N(rk(Mf.h(function(D) {
                         var F = ud(D, 0, null), G = ud(D, 1, null);
@@ -75279,19 +75243,12 @@ var yUa = Ah([EYa, y_a, iQa, qPa, iZa, pYa, ePa, $Ma, m2a, M_a, iRa, mNa, $Sa, t
                         });
                       }, x))), function(D) {
                         try {
-                          return O(N(Ek(pB(f, "im.ponies.user_emotes"), wf(null))), function(F) {
+                          return O(N(u("im.ponies.user_emotes")), function(F) {
                             try {
-                              return O(N(p(F) ? (function() {
-                                try {
-                                  var G = bl(F, new k(null, 1, [al, true], null));
-                                } catch (I) {
-                                  G = null;
-                                }
-                                return p(G) ? new k(null, 2, [i2, "user-emotes", Jp, iG(mP.l(G, new H(null, 2, 5, J, [ZQ, P7], null), function(I) {
-                                  I = kf(I);
-                                  return p(I) ? I : "Personal Emotes";
-                                }), new H(null, 2, 5, J, [ZQ, bQ], null), true)], null) : null;
-                              })() : null), function(G) {
+                              return O(N(Jd(F) ? new k(null, 2, [i2, "user-emotes", Jp, iG(mP.l(F, new H(null, 2, 5, J, [ZQ, P7], null), function(G) {
+                                G = kf(G);
+                                return p(G) ? G : "Personal Emotes";
+                              }), new H(null, 2, 5, J, [ZQ, bQ], null), true)], null) : null), function(G) {
                                 try {
                                   return O(N((function() {
                                     var I = vg(Wf(Da, D));
@@ -75318,305 +75275,292 @@ var yUa = Ah([EYa, y_a, iQa, qPa, iZa, pYa, ePa, $Ma, m2a, M_a, iRa, mNa, $Sa, t
                     } catch (D) {
                       return bk(D);
                     }
-                  });
-                } catch (x) {
-                  return bk(x);
-                }
-              });
-            } catch (v) {
-              return bk(v);
-            }
-          });
-        } catch (r) {
-          return bk(r);
-        }
-      })() : (function() {
-        try {
-          return O(
-            N(n(d)),
-            function(r) {
-              try {
-                return N(new k(null, 3, [P, it, m2, vg(p(r) ? r : Yf), FH, new k(null, 3, [q4, true, c5, true, E1, false], null)], null));
-              } catch (u) {
-                return bk(u);
+                  }
+                );
+              } catch (x) {
+                return bk(x);
               }
             }
           );
-        } catch (r) {
-          return bk(r);
+        } catch (v) {
+          return bk(v);
         }
-      })(), function(r) {
-        return new k(null, 2, [P, vk, mk, Hl(r)], null);
+      })() : (function() {
+        try {
+          return O(N(n(d)), function(v) {
+            try {
+              return N(new k(null, 3, [P, it, m2, vg(p(v) ? v : Yf), FH, new k(null, 3, [q4, true, c5, true, E1, false], null)], null));
+            } catch (x) {
+              return bk(x);
+            }
+          });
+        } catch (v) {
+          return bk(v);
+        }
+      })(),
+      function(v) {
+        return new k(null, 2, [P, vk, mk, Hl(v)], null);
+      }
+    );
+  }
+  return N(new k(null, 2, [P, vk, mk, "No active client"], null));
+}, function(a) {
+  var b = jf(a);
+  a = A(b, Js);
+  var c = A(b, Vl), d = A(b, Bs), e = A(b, Mo), f = A(b, fE);
+  b = ni.g((function() {
+    var x = av.g(e);
+    return p(x) ? x : "send";
+  })());
+  var l = rs.g(e), n = z.h(b, FA) ? XL(a, l) : bg(t(bL), new H(null, 3, 5, J, [a, cF, yN], null));
+  if (Ha(n)) return N(new k(null, 2, [P, vk, mk, "Timeline not found in worker"], null));
+  try {
+    var r = zM(d), u = (function() {
+      var x = $t.g(e);
+      return p(x) ? x : "Text";
+    })(), v = qj(q.g(r)) ? null : new k(
+      null,
+      2,
+      [fz, Bs, El, r],
+      null
+    );
+    return Ek(O(z.h(b, FA) && B(new Lh(null, new k(null, 4, ["Video", null, "Audio", null, "File", null, "Image", null], null), null), u) ? (function() {
+      var x = BM(c, d), D = jf(x);
+      x = A(D, nz);
+      D = A(D, DO);
+      var F = qj(q.g(c)) ? null : q.g(c), G = w(x);
+      x = new k(null, 4, [X, Jpa, Is, F, cy, v, Vx, p(G ? G : D) ? new k(null, 2, [nz, x, iu, Rd(D)], null) : null], null);
+      return cva(n, VL(l), x);
+    })() : z.h(b, FA) ? (function() {
+      var x = CM(c, d, c, r, f);
+      return Fk(cva(n, VL(l), new k(null, 2, [X, Gw, hx, x], null)), function() {
+        return yM(x);
+      });
+    })() : z.h(b, EA) ? (function() {
+      var x = CM(
+        c,
+        d,
+        c,
+        r,
+        f
+      );
+      return RM(n, x, l);
+    })() : (function() {
+      var x = CM(c, d, c, r, f);
+      return RM(n, x, null);
+    })(), function() {
+      return new k(null, 1, [P, it], null);
+    }), function(x) {
+      return new k(null, 2, [P, vk, mk, Hl(x)], null);
+    });
+  } catch (x) {
+    return N(new k(null, 2, [P, vk, mk, Hl(x)], null));
+  }
+}, function(a) {
+  var b = jf(a), c = A(b, hu), d = A(b, Js);
+  a = A(b, i2);
+  b = A(b, IP);
+  var e = FI();
+  if (p(e)) {
+    var f = eFa(b), l = (function() {
+      var u = kf(q.g(c));
+      return p(u) ? u : p(d) ? "room" : "account";
+    })(), n = null == d ? null : q.g(d), r = WM(n, a);
+    return Ek((function() {
+      try {
+        return O(N(XM(e, l, n, r)), function(u) {
+          try {
+            return O(N(Vk.l(Jd(u) ? u : hf, uS, function(v) {
+              return Wo.A(p(v) ? v : hf, ni.g(f), od([f, ni.g([":", f, ":"].join(""))]));
+            })), function(v) {
+              try {
+                return O(N(YM(e, l, n, r, v)), function() {
+                  try {
+                    return N(new k(null, 1, [P, it], null));
+                  } catch (x) {
+                    return bk(x);
+                  }
+                });
+              } catch (x) {
+                return bk(x);
+              }
+            });
+          } catch (v) {
+            return bk(v);
+          }
+        });
+      } catch (u) {
+        return bk(u);
+      }
+    })(), function(u) {
+      return new k(null, 2, [P, vk, mk, Hl(u)], null);
+    });
+  }
+  return N(new k(null, 2, [P, vk, mk, "No active Matrix client"], null));
+}, function() {
+  var a = FI();
+  return p(a) ? Ek(O(oFa(a), function(b) {
+    return new k(null, 3, [
+      P,
+      it,
+      MI,
+      dN(so.g(b)),
+      FP,
+      dN(FP.g(b))
+    ], null);
+  }), function(b) {
+    return new k(null, 2, [P, vk, mk, Hl(b)], null);
+  }) : N(new k(null, 3, [P, it, MI, Yf, FP, Yf], null));
+}, function(a) {
+  var b = FI();
+  return p(b) ? Ek(O(oFa(b), function() {
+    pFa(a);
+    var c = t(fN);
+    return new k(null, 3, [P, it, MI, dN(so.g(c)), FP, dN(FP.g(c))], null);
+  }), function(c) {
+    return new k(null, 2, [P, vk, mk, Hl(c)], null);
+  }) : N(new k(null, 3, [P, it, MI, Yf, FP, Yf], null));
+}, function(a) {
+  function b() {
+    var D = FI();
+    if (p(D)) {
+      var F = ["stk-", q.g(xl()), "-", q.g(Mi(1e4))].join("");
+      F = [
+        "/_matrix/client/v3/rooms/",
+        q.g(gl(q.g(c))),
+        "/send/m.sticker/",
+        F
+      ].join("");
+      return Ek(O(GI(D, F, new k(null, 3, [Ol, "PUT", El, v, al, true], null)), function() {
+        return new k(null, 1, [P, it], null);
+      }), function(G) {
+        return new k(null, 2, [P, vk, mk, Hl(G)], null);
       });
     }
     return N(new k(null, 2, [P, vk, mk, "No active client"], null));
-  },
-  function(a) {
-    var b = jf(a);
-    a = A(b, Js);
-    var c = A(b, Vl), d = A(b, Bs), e = A(b, Mo), f = A(b, fE);
-    b = ni.g((function() {
-      var x = av.g(e);
-      return p(x) ? x : "send";
-    })());
-    var l = rs.g(e), n = z.h(b, FA) ? XL(a, l) : bg(t(bL), new H(null, 3, 5, J, [a, cF, yN], null));
-    if (Ha(n)) return N(new k(
-      null,
-      2,
-      [P, vk, mk, "Timeline not found in worker"],
-      null
-    ));
-    try {
-      var r = zM(d), u = (function() {
-        var x = $t.g(e);
-        return p(x) ? x : "Text";
-      })(), v = qj(q.g(r)) ? null : new k(null, 2, [fz, Bs, El, r], null);
-      return Ek(O(z.h(b, FA) && B(new Lh(null, new k(null, 4, ["Video", null, "Audio", null, "File", null, "Image", null], null), null), u) ? (function() {
-        var x = BM(c, d), D = jf(x);
-        x = A(D, nz);
-        D = A(D, DO);
-        var F = qj(q.g(c)) ? null : q.g(c), G = w(x);
-        x = new k(null, 4, [X, Jpa, Is, F, cy, v, Vx, p(G ? G : D) ? new k(null, 2, [nz, x, iu, Rd(D)], null) : null], null);
-        return cva(n, VL(l), x);
-      })() : z.h(b, FA) ? (function() {
-        var x = CM(c, d, c, r, f);
-        return Fk(cva(n, VL(l), new k(null, 2, [X, Gw, hx, x], null)), function() {
-          return yM(x);
-        });
-      })() : z.h(b, EA) ? (function() {
-        var x = CM(c, d, c, r, f);
-        return RM(n, x, l);
-      })() : (function() {
-        var x = CM(c, d, c, r, f);
-        return RM(n, x, null);
-      })(), function() {
-        return new k(null, 1, [P, it], null);
-      }), function(x) {
-        return new k(null, 2, [P, vk, mk, Hl(x)], null);
-      });
-    } catch (x) {
-      return N(new k(null, 2, [P, vk, mk, Hl(x)], null));
-    }
-  },
-  function(a) {
-    var b = jf(a), c = A(b, hu), d = A(b, Js);
-    a = A(b, i2);
-    b = A(b, IP);
-    var e = FI();
-    if (p(e)) {
-      var f = eFa(b), l = (function() {
-        var u = kf(q.g(c));
-        return p(u) ? u : p(d) ? "room" : "account";
-      })(), n = null == d ? null : q.g(d), r = WM(n, a);
-      return Ek((function() {
-        try {
-          return O(N(XM(e, l, n, r)), function(u) {
-            try {
-              return O(N(Vk.l(Jd(u) ? u : hf, uS, function(v) {
-                return Wo.A(p(v) ? v : hf, ni.g(f), od([f, ni.g([":", f, ":"].join(""))]));
-              })), function(v) {
-                try {
-                  return O(N(YM(e, l, n, r, v)), function() {
-                    try {
-                      return N(new k(null, 1, [P, it], null));
-                    } catch (x) {
-                      return bk(x);
-                    }
-                  });
-                } catch (x) {
-                  return bk(x);
-                }
-              });
-            } catch (v) {
-              return bk(v);
-            }
-          });
-        } catch (u) {
-          return bk(u);
-        }
-      })(), function(u) {
-        return new k(null, 2, [P, vk, mk, Hl(u)], null);
-      });
-    }
-    return N(new k(
-      null,
-      2,
-      [P, vk, mk, "No active Matrix client"],
-      null
-    ));
-  },
-  function() {
-    var a = FI();
-    return p(a) ? Ek(O(oFa(a), function(b) {
-      return new k(null, 3, [P, it, MI, dN(so.g(b)), FP, dN(FP.g(b))], null);
-    }), function(b) {
-      return new k(null, 2, [P, vk, mk, Hl(b)], null);
-    }) : N(new k(null, 3, [P, it, MI, Yf, FP, Yf], null));
-  },
-  function(a) {
-    var b = FI();
-    return p(b) ? Ek(O(oFa(b), function() {
-      pFa(a);
-      var c = t(fN);
-      return new k(null, 3, [P, it, MI, dN(so.g(c)), FP, dN(FP.g(c))], null);
-    }), function(c) {
-      return new k(null, 2, [P, vk, mk, Hl(c)], null);
-    }) : N(new k(null, 3, [P, it, MI, Yf, FP, Yf], null));
-  },
-  function(a) {
-    function b() {
-      var D = FI();
-      if (p(D)) {
-        var F = ["stk-", q.g(xl()), "-", q.g(Mi(1e4))].join("");
-        F = ["/_matrix/client/v3/rooms/", q.g(gl(q.g(c))), "/send/m.sticker/", F].join("");
-        return Ek(O(GI(D, F, new k(null, 3, [Ol, "PUT", El, v, al, true], null)), function() {
-          return new k(null, 1, [P, it], null);
-        }), function(G) {
-          return new k(null, 2, [P, vk, mk, Hl(G)], null);
-        });
-      }
-      return N(new k(null, 2, [P, vk, mk, "No active client"], null));
-    }
-    a = jf(a);
-    var c = A(a, Js), d = A(a, hr), e = A(a, IXa), f = A(a, U_a), l = A(a, xy), n = A(a, Mo), r = p(d) ? d : e;
-    a = (function() {
-      var D = av.g(n);
-      return null == D ? null : ni.g(D);
-    })();
-    a = z.h(a, EA) ? (function() {
-      var D = rs.g(n);
-      D = null == D ? null : q.g(D);
-      return null == D ? null : kf(D);
-    })() : null;
-    d = (function() {
-      var D = hF.g(n);
-      D = p(D) ? D : JN.g(n);
-      D = null == D ? null : q.g(D);
-      return null == D ? null : kf(D);
-    })();
-    var u = w(d) ? new k(null, 4, [NJa, "m.thread", RN, d, OJa, true, eP, new k(null, 1, [RN, p(a) ? a : d], null)], null) : w(a) ? new k(null, 1, [eP, new k(null, 1, [RN, a], null)], null) : null, v = (function() {
-      var D = new k(null, 3, [El, f instanceof C ? Sh(f) : p(f) ? f : "Sticker", Ql, r, xy, Wk.A(od([
-        new k(null, 1, [uy, "image/png"], null),
-        l
-      ]))], null);
-      return p(u) ? Ih.l(D, BIa, u) : D;
-    })(), x = (function() {
-      var D = t(DI);
-      return p(D) ? wB(D, c) : null;
-    })();
-    return p(x) ? Fk(Ek(O(dua(x, "m.sticker", dl(v, false)), function() {
+  }
+  a = jf(a);
+  var c = A(a, Js), d = A(a, hr), e = A(a, WXa), f = A(a, c0a), l = A(a, xy), n = A(a, Mo), r = p(d) ? d : e;
+  a = (function() {
+    var D = av.g(n);
+    return null == D ? null : ni.g(D);
+  })();
+  a = z.h(a, EA) ? (function() {
+    var D = rs.g(n);
+    D = null == D ? null : q.g(D);
+    return null == D ? null : kf(D);
+  })() : null;
+  d = (function() {
+    var D = hF.g(n);
+    D = p(D) ? D : JN.g(n);
+    D = null == D ? null : q.g(D);
+    return null == D ? null : kf(D);
+  })();
+  var u = w(d) ? new k(null, 4, [RJa, "m.thread", RN, d, SJa, true, eP, new k(null, 1, [RN, p(a) ? a : d], null)], null) : w(a) ? new k(null, 1, [eP, new k(null, 1, [RN, a], null)], null) : null, v = (function() {
+    var D = new k(null, 3, [El, f instanceof C ? Sh(f) : p(f) ? f : "Sticker", Ql, r, xy, Wk.A(od([new k(null, 1, [uy, "image/png"], null), l]))], null);
+    return p(u) ? Ih.l(D, FIa, u) : D;
+  })(), x = (function() {
+    var D = t(DI);
+    return p(D) ? wB(D, c) : null;
+  })();
+  return p(x) ? Fk(Ek(O(
+    dua(x, "m.sticker", dl(v, false)),
+    function() {
       return new k(null, 1, [P, it], null);
-    }), function(D) {
-      (function() {
-        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, cv) : T.call(null, U, "paradise.engine.matrix.composer", null, cv) : true)) {
-          var F = /* @__PURE__ */ new Date();
-          y(null);
-          qd(null);
-          Hs(new Gs(U, "paradise.engine.matrix.composer", null, cv, new yi(function() {
-            var G = new Fs(1, F, null, "paradise.engine.matrix.composer", new H(
-              null,
-              2,
-              5,
-              J,
-              [809, 22],
-              null
-            ), null, U, null, cv, null, null, null, null, null, new yi(function() {
-              return dr(new H(null, 2, 5, J, ["Matrix room.sendRaw m.sticker failed, falling back to HTTP PUT:", Hl(D)], null));
-            }), null, null, null, null, null, null, null, null);
-            return p(null) ? null.g ? null.g(G) : null.call(null, G) : G;
-          })));
-          return p(null) ? null.j ? null.j() : null.call(null) : true;
-        }
-        return null;
-      })();
-      return b();
-    }), function() {
-      return yM(x);
-    }) : b();
-  },
-  function(a) {
-    a = jf(a);
-    var b = A(a, Js), c = A(a, kt), d = A(a, Vl), e = A(a, Bs), f = A(a, yy), l = q.g(b);
-    hK(l);
-    return Ek(
-      (function() {
-        try {
-          return O(
-            N(VM(l)),
-            function(n) {
+    }
+  ), function(D) {
+    (function() {
+      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, cv) : T.call(null, U, "paradise.engine.matrix.composer", null, cv) : true)) {
+        var F = /* @__PURE__ */ new Date();
+        y(null);
+        qd(null);
+        Hs(new Gs(U, "paradise.engine.matrix.composer", null, cv, new yi(function() {
+          var G = new Fs(1, F, null, "paradise.engine.matrix.composer", new H(null, 2, 5, J, [809, 22], null), null, U, null, cv, null, null, null, null, null, new yi(function() {
+            return dr(new H(null, 2, 5, J, [
+              "Matrix room.sendRaw m.sticker failed, falling back to HTTP PUT:",
+              Hl(D)
+            ], null));
+          }), null, null, null, null, null, null, null, null);
+          return p(null) ? null.g ? null.g(G) : null.call(null, G) : G;
+        })));
+        return p(null) ? null.j ? null.j() : null.call(null) : true;
+      }
+      return null;
+    })();
+    return b();
+  }), function() {
+    return yM(x);
+  }) : b();
+}, function(a) {
+  a = jf(a);
+  var b = A(a, Js), c = A(a, kt), d = A(a, Vl), e = A(a, Bs), f = A(a, yy), l = q.g(b);
+  hK(l);
+  return Ek(
+    (function() {
+      try {
+        return O(N(VM(l)), function(n) {
+          try {
+            return O(N(Vg.l(Mh, Bf(function(r) {
+              return z.h(Hp.g(r), vF) ? wq.g(r) : null;
+            }), vd(t(aL), new H(null, 2, 5, J, [l, cF], null), Yf))), function(r) {
               try {
-                return O(N(Vg.l(Mh, Bf(function(r) {
-                  return z.h(Hp.g(r), vF) ? wq.g(r) : null;
-                }), vd(t(aL), new H(null, 2, 5, J, [l, cF], null), Yf))), function(r) {
+                return O(N((function() {
+                  var u = kf(pj(q.g(c)));
+                  return p(u) ? u : "Post";
+                })()), function(u) {
                   try {
-                    return O(N((function() {
-                      var u = kf(pj(q.g(c)));
-                      return p(u) ? u : "Post";
-                    })()), function(u) {
+                    return O(N(pj(q.g(p(d) ? d : ""))), function(v) {
                       try {
-                        return O(N(pj(q.g(p(d) ? d : ""))), function(v) {
+                        return O(N(zM(e)), function(x) {
                           try {
-                            return O(N(zM(e)), function(x) {
+                            return O(N(qj(v) ? ["**", q.g(u), "**"].join("") : ["**", q.g(u), "**\n\n", q.g(v)].join("")), function(D) {
                               try {
-                                return O(N(qj(v) ? ["**", q.g(u), "**"].join("") : ["**", q.g(u), "**\n\n", q.g(v)].join("")), function(D) {
+                                return O(N(["<h3>", dFa(u), "</h3>", q.g(qj(q.g(x)) ? qj(v) ? "" : ["<p>", dFa(v), "</p>"].join("") : x)].join("")), function(F) {
                                   try {
-                                    return O(N(["<h3>", dFa(u), "</h3>", q.g(qj(q.g(x)) ? qj(v) ? "" : [
-                                      "<p>",
-                                      dFa(v),
-                                      "</p>"
-                                    ].join("") : x)].join("")), function(F) {
+                                    return O(N(CM(D, e, D, F, null)), function(G) {
                                       try {
-                                        return O(N(CM(D, e, D, F, null)), function(G) {
+                                        return O(N(RM(n, G, null)), function() {
                                           try {
-                                            return O(N(RM(n, G, null)), function() {
+                                            return O(N(w(f) ? (function() {
+                                              var I = t(DI);
+                                              if (p(I)) {
+                                                var K = wB(I, l);
+                                                if (p(K)) {
+                                                  var ba = id(f);
+                                                  return Fk(Lk(new H(null, 1, 5, J, [0], null), function(Y) {
+                                                    return Y < ba ? O(UM(I, K, n, jd(f, Y), new k(null, 3, [Js, l, RO, Y + 1, OO, ba], null)), function() {
+                                                      return Gk(od([Y + 1]));
+                                                    }) : null;
+                                                  }), function() {
+                                                    yM(K);
+                                                    return NM(new k(null, 2, [Js, l, LM, "done"], null));
+                                                  });
+                                                }
+                                              }
+                                              return null;
+                                            })() : null), function() {
                                               try {
-                                                return O(N(w(f) ? (function() {
-                                                  var I = t(DI);
-                                                  if (p(I)) {
-                                                    var K = wB(I, l);
-                                                    if (p(K)) {
-                                                      var ba = id(f);
-                                                      return Fk(Lk(new H(null, 1, 5, J, [0], null), function(Y) {
-                                                        return Y < ba ? O(UM(I, K, n, jd(f, Y), new k(null, 3, [Js, l, RO, Y + 1, OO, ba], null)), function() {
-                                                          return Gk(od([Y + 1]));
-                                                        }) : null;
-                                                      }), function() {
-                                                        yM(K);
-                                                        return NM(new k(null, 2, [Js, l, LM, "done"], null));
-                                                      });
-                                                    }
-                                                  }
-                                                  return null;
-                                                })() : null), function() {
+                                                return O(N(Lk(new H(null, 1, 5, J, [0], null), function(I) {
+                                                  var K = tf(function(ba) {
+                                                    var Y;
+                                                    if (Y = z.h(Hp.g(ba), vF)) Y = QN.g(ba), Y = p(Y) ? !B(r, wq.g(ba)) && sj(q.g(wq.g(ba)), "$") : Y;
+                                                    return p(Y) ? ba : null;
+                                                  }, Ae(vd(
+                                                    t(aL),
+                                                    new H(null, 2, 5, J, [l, cF], null),
+                                                    Yf
+                                                  )));
+                                                  return p(p(K) ? K : 20 <= I) ? K : O(yk(80), function() {
+                                                    return Gk(od([I + 1]));
+                                                  });
+                                                })), function(I) {
                                                   try {
-                                                    return O(N(Lk(new H(
-                                                      null,
-                                                      1,
-                                                      5,
-                                                      J,
-                                                      [0],
-                                                      null
-                                                    ), function(I) {
-                                                      var K = tf(function(ba) {
-                                                        var Y;
-                                                        if (Y = z.h(Hp.g(ba), vF)) Y = QN.g(ba), Y = p(Y) ? !B(r, wq.g(ba)) && sj(q.g(wq.g(ba)), "$") : Y;
-                                                        return p(Y) ? ba : null;
-                                                      }, Ae(vd(t(aL), new H(null, 2, 5, J, [l, cF], null), Yf)));
-                                                      return p(p(K) ? K : 20 <= I) ? K : O(yk(80), function() {
-                                                        return Gk(od([I + 1]));
-                                                      });
-                                                    })), function(I) {
-                                                      try {
-                                                        var K = bg(t(SL), new H(null, 2, 5, J, [l, qO], null));
-                                                        p(K) && gM(l, K, true);
-                                                        var ba = p(I) ? new k(null, 5, [P, it, JN, wq.g(I), hF, wq.g(I), kt, u, qA, I], null) : new k(null, 2, [P, it, kt, u], null);
-                                                        return N(ba);
-                                                      } catch (Y) {
-                                                        return bk(Y);
-                                                      }
-                                                    });
-                                                  } catch (I) {
-                                                    return bk(I);
+                                                    var K = bg(t(SL), new H(null, 2, 5, J, [l, qO], null));
+                                                    p(K) && gM(l, K, true);
+                                                    var ba = p(I) ? new k(null, 5, [P, it, JN, wq.g(I), hF, wq.g(I), kt, u, qA, I], null) : new k(null, 2, [P, it, kt, u], null);
+                                                    return N(ba);
+                                                  } catch (Y) {
+                                                    return bk(Y);
                                                   }
                                                 });
                                               } catch (I) {
@@ -75627,379 +75571,375 @@ var yUa = Ah([EYa, y_a, iQa, qPa, iZa, pYa, ePa, $Ma, m2a, M_a, iRa, mNa, $Sa, t
                                             return bk(I);
                                           }
                                         });
-                                      } catch (G) {
-                                        return bk(G);
+                                      } catch (I) {
+                                        return bk(I);
                                       }
                                     });
-                                  } catch (F) {
-                                    return bk(F);
+                                  } catch (G) {
+                                    return bk(G);
                                   }
                                 });
-                              } catch (D) {
-                                return bk(D);
+                              } catch (F) {
+                                return bk(F);
                               }
                             });
-                          } catch (x) {
-                            return bk(x);
+                          } catch (D) {
+                            return bk(D);
                           }
                         });
-                      } catch (v) {
-                        return bk(v);
+                      } catch (x) {
+                        return bk(x);
                       }
                     });
-                  } catch (u) {
-                    return bk(u);
+                  } catch (v) {
+                    return bk(v);
                   }
                 });
-              } catch (r) {
-                return bk(r);
-              }
-            }
-          );
-        } catch (n) {
-          return bk(n);
-        }
-      })(),
-      function(n) {
-        return new k(null, 2, [P, vk, mk, Hl(n)], null);
-      }
-    );
-  },
-  function(a) {
-    a = jf(a);
-    a = A(a, Js);
-    var b = t(DI);
-    if (p(b)) {
-      var c = wB(b, a);
-      return p(c) ? Fk(Ek(O(Zta(c), function(d) {
-        if (p(d)) {
-          var e = Vg.l(Yf, Bf(function(f) {
-            try {
-              var l = vw.g(f), n = Gl.g(l), r = (function() {
-                var D = vy.g(l);
-                return p(D) ? D : "attachment";
-              })(), u = (function() {
-                var D = JA.g(f);
-                if (p(D)) return D;
-                D = KA.g(f);
-                if (p(D)) return D;
-                D = GA.g(f);
-                return p(D) ? D : ir.g(f);
-              })(), v = (function() {
-                var D = uy.g(u);
-                p(D) || (D = lj(q.g(p(r) ? r : "")), D = ja(D, ".png") ? "image/png" : ja(D, ".jpg") ? "image/jpeg" : ja(
-                  D,
-                  ".jpeg"
-                ) ? "image/jpeg" : ja(D, ".gif") ? "image/gif" : ja(D, ".webp") ? "image/webp" : ja(D, ".mp4") ? "video/mp4" : ja(D, ".webm") ? "video/webm" : "application/octet-stream");
-                return D;
-              })(), x = p(n) ? ql(n) : new Uint8Array(0);
-              return new k(null, 3, [zP, x, uy, v, vy, r], null);
-            } catch (D) {
-              return null;
-            }
-          }), (function() {
-            var f = yy.g(d);
-            return p(f) ? f : Yf;
-          })());
-          return new k(null, 2, [P, it, NLa, new k(null, 3, [Vl, hy.g(d), Bs, iy.g(d), yy, e], null)], null);
-        }
-        return new k(null, 2, [P, it, NLa, null], null);
-      }), function(d) {
-        return new k(null, 2, [P, vk, mk, Hl(d)], null);
-      }), function() {
-        return yM(c);
-      }) : N(new k(null, 2, [P, vk, mk, "Room not found"], null));
-    }
-    return N(new k(null, 2, [P, vk, mk, "No active client"], null));
-  },
-  function(a) {
-    a = jf(a);
-    var b = A(a, Js), c = A(a, yy), d = A(a, Vl), e = A(a, Bs), f = A(a, Mo);
-    a = A(a, LO);
-    var l = GEa(a, b);
-    return Fk(Ek((function() {
-      var n = t(DI);
-      if (p(n)) {
-        var r = wB(n, b);
-        if (p(r)) {
-          var u = bg(t(bL), new H(null, 3, 5, J, [b, cF, yN], null)), v = id(c), x = z.h(ni.g(av.g(f)), EA) ? rs.g(f) : null;
-          return Fk(Lk(new H(null, 1, 5, J, [0], null), function(D) {
-            if (D < v) {
-              EM(l);
-              var F = jd(c, D), G = z.h(D, v - 1);
-              return O(UM(n, r, u, F, new k(null, 8, [
-                Js,
-                b,
-                Is,
-                G ? d : null,
-                Bs,
-                G ? e : null,
-                dP,
-                G ? e : null,
-                LJa,
-                G ? x : null,
-                RO,
-                D + 1,
-                OO,
-                v,
-                Rl,
-                l
-              ], null)), function() {
-                return Gk(od([D + 1]));
-              });
-            }
-            return new k(null, 1, [P, it], null);
-          }), function() {
-            return yM(r);
-          });
-        }
-        return N(new k(null, 2, [P, vk, mk, "Room not found in worker"], null));
-      }
-      return N(new k(null, 2, [P, vk, mk, "No active Matrix client"], null));
-    })(), function(n) {
-      if (FM(n)) return new k(null, 1, [P, mD], null);
-      var r = Hl(n);
-      (function() {
-        if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, vk) : T.call(null, U, "paradise.engine.matrix.composer", null, vk) : true)) {
-          var u = /* @__PURE__ */ new Date();
-          y(null);
-          qd(null);
-          Hs(new Gs(U, "paradise.engine.matrix.composer", null, vk, new yi(function() {
-            var v = new Fs(1, u, null, "paradise.engine.matrix.composer", new H(null, 2, 5, J, [764, 24], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
-              return dr(new H(null, 2, 5, J, ["Matrix send-attachments failed:", r], null));
-            }), null, null, null, null, null, null, null, null);
-            return p(null) ? null.g ? null.g(v) : null.call(null, v) : v;
-          })));
-          return p(null) ? null.j ? null.j() : null.call(null) : true;
-        }
-        return null;
-      })();
-      return new k(
-        null,
-        2,
-        [P, vk, mk, r],
-        null
-      );
-    }), function() {
-      HEa(l);
-      return NM(new k(null, 3, [LO, LO.g(l), Js, b, LM, "done"], null));
-    });
-  },
-  function(a) {
-    a = jf(a);
-    var b = A(a, hr), c = A(a, vVa), d = A(a, i2), e = A(a, yP), f = A(a, DP), l = A(a, hu), n = A(a, IP), r = A(a, ct), u = A(a, Js), v = FI();
-    if (p(v)) {
-      var x = eFa(n);
-      if (qj(x)) return N(new k(null, 2, [P, vk, mk, "Shortcode cannot be empty"], null));
-      var D = oE.g(v), F = (function() {
-        var ba = kf(q.g(l));
-        return p(ba) ? ba : p(u) ? "room" : "account";
-      })(), G = null == u ? null : q.g(u), I = WM(G, d), K = (function() {
-        var ba = kf(f);
-        return p(ba) ? ba : "image/png";
-      })();
-      return Ek(
-        (function() {
-          try {
-            return O(N("string" !== typeof e || qj(e) ? qj(q.g(b)) ? null : q.g(b) : FB(D, K, fl(e))), function(ba) {
-              try {
-                return N(qj(q.g(ba)) ? new k(null, 2, [P, vk, mk, "No emoji image provided"], null) : (function() {
-                  try {
-                    return O(N(XM(v, F, G, I)), function(Y) {
-                      try {
-                        return O(N(vg(Rh((function() {
-                          var ka = w(r);
-                          return ka ? ka : new H(null, 1, 5, J, ["emoticon"], null);
-                        })()))), function(ka) {
-                          try {
-                            return O(N((function() {
-                              var ha = kf(pj(q.g(c)));
-                              if (p(ha)) return ha;
-                              ha = bg(Y, new H(null, 2, 5, J, [ZQ, P7], null));
-                              if (p(ha)) return ha;
-                              if (z.h(F, "account")) return "Personal Emotes";
-                              ha = kf(I);
-                              return p(ha) ? ha : "Custom Emotes";
-                            })()), function(ha) {
-                              try {
-                                return O(N(iG(iG(Jd(Y) ? Y : hf, new H(null, 2, 5, J, [ZQ, P7], null), ha), new H(null, 2, 5, J, [uS, ni.g(x)], null), new k(null, 4, [Ql, ba, ct, ka, El, [":", x, ":"].join(""), xy, new k(null, 1, [uy, K], null)], null))), function(Ca) {
-                                  try {
-                                    return O(N(YM(v, F, G, I, Ca)), function() {
-                                      try {
-                                        var Ea = P;
-                                        if (z.h(F, "account")) var db = "user-emotes";
-                                        else {
-                                          var Mb = kf(I);
-                                          db = p(Mb) ? Mb : G;
-                                        }
-                                        return N(new k(null, 4, [Ea, it, IP, x, hr, ba, i2, db], null));
-                                      } catch (Nb) {
-                                        return bk(Nb);
-                                      }
-                                    });
-                                  } catch (Ea) {
-                                    return bk(Ea);
-                                  }
-                                });
-                              } catch (Ca) {
-                                return bk(Ca);
-                              }
-                            });
-                          } catch (ha) {
-                            return bk(ha);
-                          }
-                        });
-                      } catch (ka) {
-                        return bk(ka);
-                      }
-                    });
-                  } catch (Y) {
-                    return bk(Y);
-                  }
-                })());
-              } catch (Y) {
-                return bk(Y);
-              }
-            });
-          } catch (ba) {
-            return bk(ba);
-          }
-        })(),
-        function(ba) {
-          return new k(null, 2, [P, vk, mk, Hl(ba)], null);
-        }
-      );
-    }
-    return N(new k(null, 2, [P, vk, mk, "No active Matrix client"], null));
-  },
-  function(a) {
-    a = jf(a);
-    var b = A(a, Js), c = A(a, NN), d = A(a, K4), e = q.g(b), f = q.g(c);
-    return Ek((function() {
-      try {
-        return O(N((function() {
-          var l = XL(e, f);
-          return p(l) ? l : VM(e);
-        })()), function(l) {
-          try {
-            return O(N(jva(l, f, Zf(q, p(d) ? d : Yf))), function() {
-              try {
-                return N(new k(null, 1, [P, it], null));
-              } catch (n) {
-                return bk(n);
-              }
-            });
-          } catch (n) {
-            return bk(n);
-          }
-        });
-      } catch (l) {
-        return bk(l);
-      }
-    })(), function(l) {
-      return new k(null, 2, [
-        P,
-        vk,
-        mk,
-        Hl(l)
-      ], null);
-    });
-  },
-  function(a) {
-    var b = jf(a);
-    a = A(b, Js);
-    var c = A(b, Bz), d = A(b, Ez), e = A(b, Fz);
-    b = A(b, yQa);
-    var f = q.g(a), l = p(b) ? lE : kE, n = (function() {
-      var r = (p(e) ? e : 1) | 0;
-      r = 255 < r ? 255 : r;
-      return 1 > r ? 1 : r;
-    })();
-    return Ek((function() {
-      try {
-        return O(N(VM(f)), function(r) {
-          try {
-            return O(N(bva(r, q.g(c), Zf(q, d), n, l)), function() {
-              try {
-                return N(new k(null, 1, [P, it], null));
               } catch (u) {
                 return bk(u);
               }
             });
-          } catch (u) {
-            return bk(u);
+          } catch (r) {
+            return bk(r);
           }
         });
-      } catch (r) {
-        return bk(r);
+      } catch (n) {
+        return bk(n);
       }
-    })(), function(r) {
-      return new k(null, 2, [P, vk, mk, Hl(r)], null);
-    });
-  },
-  function(a) {
-    a = jf(a);
-    var b = A(a, hu), c = A(a, Js), d = A(a, i2), e = A(a, vVa);
-    a = A(a, VNa);
-    var f = FI();
-    if (p(f)) {
-      var l = (function() {
-        var u = kf(q.g(b));
-        return p(u) ? u : p(c) ? "room" : "account";
-      })(), n = null == c ? null : q.g(c), r = WM(n, (function() {
-        var u = kf(q.g(d));
-        return p(u) ? u : e;
-      })());
-      return Ek(p(a) ? O(YM(f, l, n, r, hf), function() {
-        return new k(null, 2, [P, it, i2, r], null);
-      }) : (function() {
+    })(),
+    function(n) {
+      return new k(null, 2, [P, vk, mk, Hl(n)], null);
+    }
+  );
+}, function(a) {
+  a = jf(a);
+  a = A(a, Js);
+  var b = t(DI);
+  if (p(b)) {
+    var c = wB(b, a);
+    return p(c) ? Fk(Ek(O(Zta(c), function(d) {
+      if (p(d)) {
+        var e = Vg.l(Yf, Bf(function(f) {
+          try {
+            var l = vw.g(f), n = Gl.g(l), r = (function() {
+              var D = vy.g(l);
+              return p(D) ? D : "attachment";
+            })(), u = (function() {
+              var D = JA.g(f);
+              if (p(D)) return D;
+              D = KA.g(f);
+              if (p(D)) return D;
+              D = GA.g(f);
+              return p(D) ? D : ir.g(f);
+            })(), v = (function() {
+              var D = uy.g(u);
+              p(D) || (D = lj(q.g(p(r) ? r : "")), D = ja(D, ".png") ? "image/png" : ja(D, ".jpg") ? "image/jpeg" : ja(
+                D,
+                ".jpeg"
+              ) ? "image/jpeg" : ja(D, ".gif") ? "image/gif" : ja(D, ".webp") ? "image/webp" : ja(D, ".mp4") ? "video/mp4" : ja(D, ".webm") ? "video/webm" : "application/octet-stream");
+              return D;
+            })(), x = p(n) ? ql(n) : new Uint8Array(0);
+            return new k(null, 3, [zP, x, uy, v, vy, r], null);
+          } catch (D) {
+            return null;
+          }
+        }), (function() {
+          var f = yy.g(d);
+          return p(f) ? f : Yf;
+        })());
+        return new k(null, 2, [P, it, NLa, new k(null, 3, [Vl, hy.g(d), Bs, iy.g(d), yy, e], null)], null);
+      }
+      return new k(null, 2, [P, it, NLa, null], null);
+    }), function(d) {
+      return new k(null, 2, [P, vk, mk, Hl(d)], null);
+    }), function() {
+      return yM(c);
+    }) : N(new k(null, 2, [P, vk, mk, "Room not found"], null));
+  }
+  return N(new k(null, 2, [P, vk, mk, "No active client"], null));
+}, function(a) {
+  a = jf(a);
+  var b = A(a, Js), c = A(a, yy), d = A(a, Vl), e = A(a, Bs), f = A(a, Mo);
+  a = A(a, LO);
+  var l = GEa(a, b);
+  return Fk(Ek((function() {
+    var n = t(DI);
+    if (p(n)) {
+      var r = wB(n, b);
+      if (p(r)) {
+        var u = bg(t(bL), new H(null, 3, 5, J, [b, cF, yN], null)), v = id(c), x = z.h(ni.g(av.g(f)), EA) ? rs.g(f) : null;
+        return Fk(Lk(new H(null, 1, 5, J, [0], null), function(D) {
+          if (D < v) {
+            EM(l);
+            var F = jd(c, D), G = z.h(D, v - 1);
+            return O(UM(n, r, u, F, new k(null, 8, [
+              Js,
+              b,
+              Is,
+              G ? d : null,
+              Bs,
+              G ? e : null,
+              dP,
+              G ? e : null,
+              PJa,
+              G ? x : null,
+              RO,
+              D + 1,
+              OO,
+              v,
+              Rl,
+              l
+            ], null)), function() {
+              return Gk(od([D + 1]));
+            });
+          }
+          return new k(null, 1, [P, it], null);
+        }), function() {
+          return yM(r);
+        });
+      }
+      return N(new k(null, 2, [P, vk, mk, "Room not found in worker"], null));
+    }
+    return N(new k(null, 2, [P, vk, mk, "No active Matrix client"], null));
+  })(), function(n) {
+    if (FM(n)) return new k(null, 1, [P, mD], null);
+    var r = Hl(n);
+    (function() {
+      if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.composer", null, vk) : T.call(null, U, "paradise.engine.matrix.composer", null, vk) : true)) {
+        var u = /* @__PURE__ */ new Date();
+        y(null);
+        qd(null);
+        Hs(new Gs(U, "paradise.engine.matrix.composer", null, vk, new yi(function() {
+          var v = new Fs(1, u, null, "paradise.engine.matrix.composer", new H(null, 2, 5, J, [764, 24], null), null, U, null, vk, null, null, null, null, null, new yi(function() {
+            return dr(new H(null, 2, 5, J, ["Matrix send-attachments failed:", r], null));
+          }), null, null, null, null, null, null, null, null);
+          return p(null) ? null.g ? null.g(v) : null.call(null, v) : v;
+        })));
+        return p(null) ? null.j ? null.j() : null.call(null) : true;
+      }
+      return null;
+    })();
+    return new k(
+      null,
+      2,
+      [P, vk, mk, r],
+      null
+    );
+  }), function() {
+    HEa(l);
+    return NM(new k(null, 3, [LO, LO.g(l), Js, b, LM, "done"], null));
+  });
+}, function(a) {
+  a = jf(a);
+  var b = A(a, hr), c = A(a, PVa), d = A(a, i2), e = A(a, yP), f = A(a, DP), l = A(a, hu), n = A(a, IP), r = A(a, ct), u = A(a, Js), v = FI();
+  if (p(v)) {
+    var x = eFa(n);
+    if (qj(x)) return N(new k(null, 2, [P, vk, mk, "Shortcode cannot be empty"], null));
+    var D = oE.g(v), F = (function() {
+      var ba = kf(q.g(l));
+      return p(ba) ? ba : p(u) ? "room" : "account";
+    })(), G = null == u ? null : q.g(u), I = WM(G, d), K = (function() {
+      var ba = kf(f);
+      return p(ba) ? ba : "image/png";
+    })();
+    return Ek(
+      (function() {
         try {
-          return O(N(XM(f, l, n, r)), function(u) {
+          return O(N("string" !== typeof e || qj(e) ? qj(q.g(b)) ? null : q.g(b) : CJa(D, fl(e), K, x)), function(ba) {
             try {
-              return O(N(Vk.l(
-                iG(Jd(u) ? u : hf, new H(null, 2, 5, J, [ZQ, P7], null), (function() {
-                  var v = kf(pj(q.g(e)));
-                  if (p(v)) return v;
-                  v = kf(r);
-                  return p(v) ? v : "Custom Emotes";
-                })()),
-                uS,
-                function(v) {
-                  return p(v) ? v : hf;
-                }
-              )), function(v) {
+              return N(qj(q.g(ba)) ? new k(null, 2, [P, vk, mk, "No emoji image provided"], null) : (function() {
                 try {
-                  return O(N(YM(f, l, n, r, v)), function() {
+                  return O(N(XM(v, F, G, I)), function(Y) {
                     try {
-                      var x = P;
-                      if (z.h(l, "account")) var D = "user-emotes";
-                      else {
-                        var F = kf(r);
-                        D = p(F) ? F : n;
-                      }
-                      return N(new k(null, 2, [x, it, i2, D], null));
-                    } catch (G) {
-                      return bk(G);
+                      return O(N(vg(Rh((function() {
+                        var ka = w(r);
+                        return ka ? ka : new H(null, 1, 5, J, ["emoticon"], null);
+                      })()))), function(ka) {
+                        try {
+                          return O(N((function() {
+                            var ha = kf(pj(q.g(c)));
+                            if (p(ha)) return ha;
+                            ha = bg(Y, new H(null, 2, 5, J, [ZQ, P7], null));
+                            if (p(ha)) return ha;
+                            if (z.h(F, "account")) return "Personal Emotes";
+                            ha = kf(I);
+                            return p(ha) ? ha : "Custom Emotes";
+                          })()), function(ha) {
+                            try {
+                              return O(N(iG(iG(Jd(Y) ? Y : hf, new H(null, 2, 5, J, [ZQ, P7], null), ha), new H(null, 2, 5, J, [uS, ni.g(x)], null), new k(null, 4, [Ql, ba, ct, ka, El, [":", x, ":"].join(""), xy, new k(null, 1, [uy, K], null)], null))), function(Ca) {
+                                try {
+                                  return O(N(YM(v, F, G, I, Ca)), function() {
+                                    try {
+                                      var Ea = P;
+                                      if (z.h(F, "account")) var db = "user-emotes";
+                                      else {
+                                        var Mb = kf(I);
+                                        db = p(Mb) ? Mb : G;
+                                      }
+                                      return N(new k(null, 4, [Ea, it, IP, x, hr, ba, i2, db], null));
+                                    } catch (Nb) {
+                                      return bk(Nb);
+                                    }
+                                  });
+                                } catch (Ea) {
+                                  return bk(Ea);
+                                }
+                              });
+                            } catch (Ca) {
+                              return bk(Ca);
+                            }
+                          });
+                        } catch (ha) {
+                          return bk(ha);
+                        }
+                      });
+                    } catch (ka) {
+                      return bk(ka);
                     }
                   });
-                } catch (x) {
-                  return bk(x);
+                } catch (Y) {
+                  return bk(Y);
                 }
-              });
-            } catch (v) {
-              return bk(v);
+              })());
+            } catch (Y) {
+              return bk(Y);
+            }
+          });
+        } catch (ba) {
+          return bk(ba);
+        }
+      })(),
+      function(ba) {
+        return new k(null, 2, [P, vk, mk, Hl(ba)], null);
+      }
+    );
+  }
+  return N(new k(null, 2, [P, vk, mk, "No active Matrix client"], null));
+}, function(a) {
+  a = jf(a);
+  var b = A(a, Js), c = A(a, NN), d = A(a, K4), e = q.g(b), f = q.g(c);
+  return Ek((function() {
+    try {
+      return O(N((function() {
+        var l = XL(e, f);
+        return p(l) ? l : VM(e);
+      })()), function(l) {
+        try {
+          return O(N(jva(l, f, Zf(q, p(d) ? d : Yf))), function() {
+            try {
+              return N(new k(null, 1, [P, it], null));
+            } catch (n) {
+              return bk(n);
+            }
+          });
+        } catch (n) {
+          return bk(n);
+        }
+      });
+    } catch (l) {
+      return bk(l);
+    }
+  })(), function(l) {
+    return new k(null, 2, [
+      P,
+      vk,
+      mk,
+      Hl(l)
+    ], null);
+  });
+}, function(a) {
+  var b = jf(a);
+  a = A(b, Js);
+  var c = A(b, Bz), d = A(b, Ez), e = A(b, Fz);
+  b = A(b, HQa);
+  var f = q.g(a), l = p(b) ? lE : kE, n = (function() {
+    var r = (p(e) ? e : 1) | 0;
+    r = 255 < r ? 255 : r;
+    return 1 > r ? 1 : r;
+  })();
+  return Ek((function() {
+    try {
+      return O(N(VM(f)), function(r) {
+        try {
+          return O(N(bva(r, q.g(c), Zf(q, d), n, l)), function() {
+            try {
+              return N(new k(null, 1, [P, it], null));
+            } catch (u) {
+              return bk(u);
             }
           });
         } catch (u) {
           return bk(u);
         }
-      })(), function(u) {
-        return new k(null, 2, [P, vk, mk, Hl(u)], null);
       });
+    } catch (r) {
+      return bk(r);
     }
-    return N(new k(null, 2, [P, vk, mk, "No active Matrix client"], null));
+  })(), function(r) {
+    return new k(null, 2, [P, vk, mk, Hl(r)], null);
+  });
+}, function(a) {
+  a = jf(a);
+  var b = A(a, hu), c = A(a, Js), d = A(a, i2), e = A(a, PVa);
+  a = A(a, cOa);
+  var f = FI();
+  if (p(f)) {
+    var l = (function() {
+      var u = kf(q.g(b));
+      return p(u) ? u : p(c) ? "room" : "account";
+    })(), n = null == c ? null : q.g(c), r = WM(n, (function() {
+      var u = kf(q.g(d));
+      return p(u) ? u : e;
+    })());
+    return Ek(p(a) ? O(YM(f, l, n, r, hf), function() {
+      return new k(null, 2, [P, it, i2, r], null);
+    }) : (function() {
+      try {
+        return O(N(XM(f, l, n, r)), function(u) {
+          try {
+            return O(N(Vk.l(
+              iG(Jd(u) ? u : hf, new H(null, 2, 5, J, [ZQ, P7], null), (function() {
+                var v = kf(pj(q.g(e)));
+                if (p(v)) return v;
+                v = kf(r);
+                return p(v) ? v : "Custom Emotes";
+              })()),
+              uS,
+              function(v) {
+                return p(v) ? v : hf;
+              }
+            )), function(v) {
+              try {
+                return O(N(YM(f, l, n, r, v)), function() {
+                  try {
+                    var x = P;
+                    if (z.h(l, "account")) var D = "user-emotes";
+                    else {
+                      var F = kf(r);
+                      D = p(F) ? F : n;
+                    }
+                    return N(new k(null, 2, [x, it, i2, D], null));
+                  } catch (G) {
+                    return bk(G);
+                  }
+                });
+              } catch (x) {
+                return bk(x);
+              }
+            });
+          } catch (v) {
+            return bk(v);
+          }
+        });
+      } catch (u) {
+        return bk(u);
+      }
+    })(), function(u) {
+      return new k(null, 2, [P, vk, mk, Hl(u)], null);
+    });
   }
-]);
+  return N(new k(null, 2, [P, vk, mk, "No active Matrix client"], null));
+}]);
 var U$ = (function(a) {
   function b(F) {
     var G = null != F;
@@ -76008,7 +75948,7 @@ var U$ = (function(a) {
     if (G) var I = F;
     else I = t(x), I = null == I ? null : q.g(I), I = null == I ? null : pj(I), I = null == I ? null : kf(I);
     var K = p(I) ? A(t(v), I) : null;
-    return p(K) ? (!G && E(t(x), wt.g(K)) && Gf(x, wt.g(K)), N(K)) : rFa(D, p(I) ? I : tWa, c, G ? F : null, r, u);
+    return p(K) ? (!G && E(t(x), wt.g(K)) && Gf(x, wt.g(K)), N(K)) : rFa(D, p(I) ? I : EWa, c, G ? F : null, r, u);
   }
   function c(F) {
     return qFa(f, n, e, F);
@@ -76034,13 +75974,13 @@ var U$ = (function(a) {
     return null;
   }
   a = jf(a);
-  var f = A(a, RQa), l = A(a, hZa), n = A(a, p3a), r = vd(a, BP, 4), u = vd(a, E2a, 200), v = Dj.g(hf), x = Dj.g(null), D = Dj.g(hf);
-  return new k(null, 7, [Z_a, v, u1a, x, GQa, e, j_a, d, NNa, b, VXa, function(F) {
+  var f = A(a, cRa), l = A(a, CZa), n = A(a, z3a), r = vd(a, BP, 4), u = vd(a, X2a, 200), v = Dj.g(hf), x = Dj.g(null), D = Dj.g(hf);
+  return new k(null, 7, [h0a, v, I1a, x, LQa, e, C_a, d, UNa, b, hYa, function(F) {
     var G = jf(F);
     F = A(G, wt);
-    var I = A(G, PI), K = A(G, Yl), ba = A(G, e0a), Y = A(G, VRa);
+    var I = A(G, PI), K = A(G, Yl), ba = A(G, s0a), Y = A(G, bSa);
     G = A(G, Xl);
-    I = e(new k(null, 6, [wt, F, PI, I, Yl, K, e0a, ba, VRa, Y, Xl, G], null));
+    I = e(new k(null, 6, [wt, F, PI, I, Yl, K, s0a, ba, bSa, Y, Xl, G], null));
     return p(I) ? N(new k(null, 3, [
       P,
       "success",
@@ -76051,40 +75991,40 @@ var U$ = (function(a) {
     ], null)) : p(F) ? O(b(F), function(ka) {
       return p(ka) ? new k(null, 3, [P, "success", wt, wt.g(ka), Yl, Yl.g(ka)], null) : new k(null, 1, [P, "empty"], null);
     }) : N(new k(null, 1, [P, "ignored"], null));
-  }, UQa, function(F) {
+  }, hRa, function(F) {
     d(p(F) ? F : hf);
     return N(new k(null, 1, [P, "success"], null));
   }], null);
-})(new k(null, 5, [RQa, eu, BP, 6, E2a, 250, hZa, function(a) {
+})(new k(null, 5, [cRa, eu, BP, 6, X2a, 250, CZa, function(a) {
   var b = jf(a);
   a = A(b, wt);
   var c = A(b, PI), d = A(b, Yl);
   b = A(b, Xl);
   c = tFa(p(c) ? c : d);
   return p(p(a) ? !qj(c) && !qj(q.g(b)) : a) ? new k(null, 3, [wt, q.g(a), Yl, c, Xl, b], null) : null;
-}, p3a, function(a) {
+}, z3a, function(a) {
   return new k(
     null,
     2,
     [Yl, (function() {
       var b = SQ.g(a);
       if (p(b)) return b;
-      b = gOa.g(a);
+      b = kOa.g(a);
       return p(b) ? b : TQ.g(a);
     })(), Xl, (function() {
       var b = XQ.g(a);
       if (p(b)) return b;
-      b = dYa.g(a);
+      b = xYa.g(a);
       return p(b) ? b : Xl.g(a);
     })()],
     null
   );
 }], null));
-var V$ = j_a.g(U$);
-var W$ = NNa.g(U$);
-var zUa = VXa.g(U$);
-var AUa = UQa.g(U$);
-var BUa = new k(null, 4, [jVa, zUa, SNa, AUa, STa, KJa, b1a, KJa], null);
+var V$ = C_a.g(U$);
+var W$ = UNa.g(U$);
+var zUa = hYa.g(U$);
+var AUa = hRa.g(U$);
+var BUa = new k(null, 4, [jVa, zUa, SNa, AUa, STa, KJa, s1a, KJa], null);
 var sN = Dj.g(null);
 var rN = Dj.g(0);
 var CUa = new k(null, 2, [Q1a, function(a) {
@@ -76153,10 +76093,10 @@ var DUa = new k(null, 7, [S1a, function(a) {
 }, uYa, function(a) {
   var b = jf(a);
   a = A(b, gu);
-  var c = A(b, NI), d = A(b, zp), e = A(b, fRa);
+  var c = A(b, NI), d = A(b, zp), e = A(b, vRa);
   b = FI();
   if (p(b)) {
-    var f = jf(b), l = A(f, JFa), n = (function() {
+    var f = jf(b), l = A(f, UFa), n = (function() {
       var v = null == c ? null : q.g(c);
       v = null == v ? null : pj(v);
       return null == v ? null : kf(v);
@@ -76167,13 +76107,13 @@ var DUa = new k(null, 7, [S1a, function(a) {
     })();
     a = p(p(n) ? E(n, l) : n) ? ["?server=", q.g(gl(n))].join("") : null;
     b = (function() {
-      var v = new k(null, 2, [zp, u, AVa, false], null);
-      v = qj(q.g(p(e) ? e : "")) ? v : Ih.l(v, fRa, q.g(e));
-      return qj(r) ? v : Ih.l(v, rA, new k(null, 1, [ZZa, r], null));
+      var v = new k(null, 2, [zp, u, UVa, false], null);
+      v = qj(q.g(p(e) ? e : "")) ? v : Ih.l(v, vRa, q.g(e));
+      return qj(r) ? v : Ih.l(v, rA, new k(null, 1, [l_a, r], null));
     })();
     return Ek(O(GI(f, ["/_matrix/client/v3/publicRooms", p(a) ? a : ""].join(""), new k(null, 2, [Ol, "POST", El, b], null)), function(v) {
       var x = p(n) ? n : l, D = vg(Rh(Wf(qj, Sf.h(p(l) ? new H(null, 1, 5, J, [l], null) : null, new H(null, 3, 5, J, ["matrix.org", "mozilla.org", "kde.org"], null))))), F = Zf(function(G) {
-        var I = q.g(hN.g(G)), K = YTa.g(G), ba = z.h(a3a.g(G), "m.space"), Y = [
+        var I = q.g(hN.g(G)), K = nUa.g(G), ba = z.h(a3a.g(G), "m.space"), Y = [
           $Wa,
           Ty,
           NI,
@@ -76187,12 +76127,12 @@ var DUa = new k(null, 7, [S1a, function(a) {
           Oy
         ], ka = hMa.g(G), ha = p(x) ? new H(null, 1, 5, J, [x], null) : null, Ca = q, Ea = Ca.g, db = Ln.g(G);
         Ca = kf(Ea.call(Ca, p(db) ? db : ""));
-        return Ah(Y, [ka, ha, x, p(Ca) ? Ca : p(K) ? K : I, ba, Gy.g(G), Tza(f, I), K, I, FPa.g(G), aR.g(G)]);
+        return Ah(Y, [ka, ha, x, p(Ca) ? Ca : p(K) ? K : I, ba, Gy.g(G), Tza(f, I), K, I, NPa.g(G), aR.g(G)]);
       }, (function() {
-        var G = FSa.g(v);
+        var G = OSa.g(v);
         return p(G) ? G : Yf;
       })());
-      return new k(null, 8, [P, "success", MI, F, aYa, hSa.g(v), NA, cXa.g(v), u_a, true, G0a, D, VZa, x, oRa, Yf], null);
+      return new k(null, 8, [P, "success", MI, F, aYa, sSa.g(v), NA, mXa.g(v), u_a, true, G0a, D, h_a, x, oRa, Yf], null);
     }), function(v) {
       (function() {
         if (p(p(T) ? T.o ? T.o(U, "paradise.engine.matrix.social", null, cv) : T.call(null, U, "paradise.engine.matrix.social", null, cv) : true)) {
@@ -76244,7 +76184,7 @@ var DUa = new k(null, 7, [S1a, function(a) {
                     return Ih.l(v, x, new k(null, 6, [wt, x, xt, p(G) ? G : x, dm, x, vt, Oy.g(F), I4, true, eOa, D], null));
                   }, hf, r)), function(v) {
                     try {
-                      return O(N(qj(f) ? N(null) : Ek(GI(d, "/_matrix/client/v3/user_directory/search", new k(null, 2, [Ol, "POST", El, new k(null, 2, [mJa, f, zp, n], null)], null)), function() {
+                      return O(N(qj(f) ? N(null) : Ek(GI(d, "/_matrix/client/v3/user_directory/search", new k(null, 2, [Ol, "POST", El, new k(null, 2, [qJa, f, zp, n], null)], null)), function() {
                         return null;
                       })), function(x) {
                         try {
@@ -76386,16 +76326,16 @@ var DUa = new k(null, 7, [S1a, function(a) {
               return Tza(e, v) ? v : null;
             }, A(u, r)) : null), function(v) {
               try {
-                return N(p(v) ? new k(null, 3, [P, "success", Js, v, TZa, true], null) : (function() {
+                return N(p(v) ? new k(null, 3, [P, "success", Js, v, c_a, true], null) : (function() {
                   var x = (null != d ? Rd(d) : 1) ? new H(null, 1, 5, J, [new k(null, 3, [Hp, "m.room.encryption", KN, "", hx, new k(null, 1, [SM, "m.megolm.v1.aes-sha2"], null)], null)], null) : Yf, D = (function() {
                     var F = new k(null, 4, [
-                      rPa,
+                      CPa,
                       true,
                       Cy,
                       "trusted_private_chat",
                       Xx,
                       l,
-                      JGa,
+                      MGa,
                       x
                     ], null);
                     return n || qj(q.g(p(c) ? c : "")) ? F : Ih.l(F, Ln, pj(q.g(c)));
@@ -76415,7 +76355,7 @@ var DUa = new k(null, 7, [S1a, function(a) {
                               return SFa(e, I);
                             })() : N(null)), function() {
                               try {
-                                return N(p(G) ? new k(null, 3, [P, "success", Js, G, TZa, false], null) : new k(
+                                return N(p(G) ? new k(null, 3, [P, "success", Js, G, c_a, false], null) : new k(
                                   null,
                                   2,
                                   [P, "error", mk, "Matrix homeserver did not return a room_id"],
@@ -76689,13 +76629,13 @@ var DUa = new k(null, 7, [S1a, function(a) {
   }) : N(new k(null, 2, [P, "error", mk, "No active Matrix client or missing user ID."], null));
 }], null);
 var XFa = new H(null, 3, 5, J, [new k(null, 3, [CP, 100, Ln, "Admin", Mr, "#f59e0b"], null), new k(null, 3, [CP, 50, Ln, "Moderator", Mr, "#10b981"], null), new k(null, 3, [CP, 0, Ln, "Member", Mr, "#949ba4"], null)], null);
-var BGa = new H(null, 5, 5, J, [new k(null, 2, [nt, F3a, qm, 0], null), new k(null, 2, [nt, h4a, qm, 25], null), new k(null, 2, [nt, I3a, qm, 50], null), new k(null, 2, [nt, IPa, qm, 75], null), new k(null, 2, [nt, AOa, qm, 100], null)], null);
-var tGa = new H(null, 11, 5, J, [new k(null, 3, [Sn, Hz, lt, bWa, qt, s4a], null), new k(null, 3, [Sn, HP, lt, ISa, qt, hPa], null), new k(
+var BGa = new H(null, 5, 5, J, [new k(null, 2, [nt, E3a, qm, 0], null), new k(null, 2, [nt, b4a, qm, 25], null), new k(null, 2, [nt, H3a, qm, 50], null), new k(null, 2, [nt, OPa, qm, 75], null), new k(null, 2, [nt, IOa, qm, 100], null)], null);
+var tGa = new H(null, 11, 5, J, [new k(null, 3, [Sn, Hz, lt, nWa, qt, p4a], null), new k(null, 3, [Sn, HP, lt, TSa, qt, lPa], null), new k(
   null,
   3,
-  [Sn, Xx, lt, MXa, qt, yZa],
+  [Sn, Xx, lt, $Xa, qt, JZa],
   null
-), new k(null, 3, [Sn, Gz, lt, iPa, qt, xSa], null), new k(null, 3, [Sn, Zx, lt, uWa, qt, oSa], null), new k(null, 3, [Sn, Iz, lt, u4a, qt, d1a], null), new k(null, 3, [Sn, JP, lt, OPa, qt, C_a], null), new k(null, 3, [Sn, EP, lt, nUa, qt, pQa], null), new k(null, 3, [Sn, OP, lt, KSa, qt, j3a], null), new k(null, 3, [Sn, Jz, lt, PUa, qt, i_a], null), new k(null, 3, [Sn, GP, lt, DPa, qt, aVa], null)], null);
+), new k(null, 3, [Sn, Gz, lt, rPa, qt, ISa], null), new k(null, 3, [Sn, Zx, lt, FWa, qt, ASa], null), new k(null, 3, [Sn, Iz, lt, r4a, qt, u1a], null), new k(null, 3, [Sn, JP, lt, VPa, qt, Q_a], null), new k(null, 3, [Sn, EP, lt, ZUa, qt, xQa], null), new k(null, 3, [Sn, OP, lt, VSa, qt, q3a], null), new k(null, 3, [Sn, Jz, lt, bVa, qt, z_a], null), new k(null, 3, [Sn, GP, lt, LPa, qt, gVa], null)], null);
 var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [function(a) {
   a = jf(a);
   a = A(a, Js);
@@ -76815,7 +76755,7 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
   return p(b) ? Ek(O(II(b, a, "in.cinny.room.power_level_tags"), function(c) {
     c = je(function(d, e, f) {
       return Ih.l(d, ni.g(BN(e)), aHa(f));
-    }, new k(null, 2, [BPa, new k(null, 2, [Ln, "Admin", Mr, "#f59e0b"], null), UVa, new k(null, 2, [Ln, "Moderator", Mr, "#10b981"], null)], null), p(c) ? c : hf);
+    }, new k(null, 2, [IPa, new k(null, 2, [Ln, "Admin", Mr, "#f59e0b"], null), kWa, new k(null, 2, [Ln, "Moderator", Mr, "#10b981"], null)], null), p(c) ? c : hf);
     return new k(null, 2, [P, it, A1a, c], null);
   }), function(c) {
     return new k(
@@ -76829,7 +76769,7 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
   var b = jf(a);
   a = A(b, wt);
   var c = A(b, Js), d = A(b, hA), e = A(b, fUa);
-  b = A(b, a0a);
+  b = A(b, k0a);
   var f = q.g(a), l = FI(), n = wt.g(l), r = Rd(p(b) ? b : p(n) ? z.h(f, n) : n), u = (function() {
     var v = null == c ? null : q.g(c);
     return null == v ? null : kf(v);
@@ -76860,25 +76800,25 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
             F = Rd(p(u) ? p(I) ? !r && Ha(e) && K && F >= Zx.g(I) : I : u);
             I = G || ba || F;
             K = r ? null : PFa(f);
-            G = vg(Wf(Da, new H(null, 8, 5, J, [new k(null, 4, [wq, "view-profile", nt, cUa, pN, mL, WQ, new k(null, 1, [Hp, GZa], null)], null), r ? null : new k(null, 4, [
+            G = vg(Wf(Da, new H(null, 8, 5, J, [new k(null, 4, [wq, "view-profile", nt, PUa, pN, mL, WQ, new k(null, 1, [Hp, VZa], null)], null), r ? null : new k(null, 4, [
               wq,
               "direct-message",
               nt,
-              vWa,
+              GWa,
               pN,
-              DYa,
+              sZa,
               WQ,
-              new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [MTa, f], null)], null)
-            ], null), r ? null : p(K) ? new k(null, 4, [wq, "unblock-user", nt, JPa, pN, xZa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [nWa, f], null)], null)], null) : new k(null, 5, [wq, "block-user", nt, Y0a, pN, hRa, IQ, "text-danger", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [h_a, f], null)], null)], null), new k(null, 4, [wq, "copy-id", nt, CZa, pN, SQa, WQ, new k(null, 2, [Hp, SQa, Vl, f], null)], null), I ? new k(null, 2, [wq, "divider-mod", b7, true], null) : null, G ? new k(null, 4, [
+              new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [dUa, f], null)], null)
+            ], null), r ? null : p(K) ? new k(null, 4, [wq, "unblock-user", nt, PPa, pN, GZa, WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [xWa, f], null)], null)], null) : new k(null, 5, [wq, "block-user", nt, q1a, pN, DRa, IQ, "text-danger", WQ, new k(null, 2, [Hp, DQ, vF, new H(null, 2, 5, J, [s_a, f], null)], null)], null), new k(null, 4, [wq, "copy-id", nt, SZa, pN, fRa, WQ, new k(null, 2, [Hp, fRa, Vl, f], null)], null), I ? new k(null, 2, [wq, "divider-mod", b7, true], null) : null, G ? new k(null, 4, [
               wq,
               "manage-roles",
               nt,
-              dWa,
+              rWa,
               pN,
-              LHa,
+              QHa,
               WQ,
-              new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, J, [sZa, u, mL], null)], null)
-            ], null) : null, ba ? new k(null, 5, [wq, "kick", nt, W2a, pN, Wx, IQ, "text-danger", WQ, new k(null, 2, [Hp, CPa, av, Gz], null)], null) : null, F ? new k(null, 5, [wq, "ban", nt, p0a, pN, hRa, IQ, "text-danger", WQ, new k(null, 2, [Hp, CPa, av, Zx], null)], null) : null], null)));
+              new k(null, 2, [Hp, DQ, vF, new H(null, 3, 5, J, [EZa, u, mL], null)], null)
+            ], null) : null, ba ? new k(null, 5, [wq, "kick", nt, h3a, pN, Wx, IQ, "text-danger", WQ, new k(null, 2, [Hp, JPa, av, Gz], null)], null) : null, F ? new k(null, 5, [wq, "ban", nt, I0a, pN, DRa, IQ, "text-danger", WQ, new k(null, 2, [Hp, JPa, av, Zx], null)], null) : null], null)));
             return new k(null, 3, [P, it, aQ, G, T7, Di.A(od([G]))], null);
           })());
         } catch (x) {
@@ -76914,7 +76854,7 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
   return Pza(a);
 }, function(a) {
   a = jf(a);
-  var b = A(a, Js), c = A(a, KQa), d = A(a, QR), e = FI();
+  var b = A(a, Js), c = A(a, QQa), d = A(a, QR), e = FI();
   if (p(e)) {
     var f = q.g(b), l = q.g(c);
     return Ek((function() {
@@ -76955,7 +76895,7 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
   var b = FI();
   return p(b) ? Ek(O(HI(b, ["/_matrix/client/v3/rooms/", q.g(gl(q.g(a))), "/members?membership=ban"].join("")), function(c) {
     var d = (function() {
-      var e = FSa.g(c);
+      var e = OSa.g(c);
       return p(e) ? e : Yf;
     })();
     d = vg(Df(function(e) {
@@ -77068,7 +77008,7 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
                 return O(N(II(f, l, "m.room.join_rules")), function(r) {
                   try {
                     return O(N((function() {
-                      var u = w(lKa.g(d));
+                      var u = w(pKa.g(d));
                       return u ? u : p(e) ? new H(null, 1, 5, J, [e], null) : null;
                     })()), function(u) {
                       try {
@@ -77113,11 +77053,11 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
                   try {
                     return O(N(p((function() {
                       var n = Jd(d);
-                      return n ? ILa.g(d) : n;
+                      return n ? ZLa.g(d) : n;
                     })()) ? JI(f, l, "m.room.guest_access", new k(
                       null,
                       1,
-                      ["guest_access", q.g(ILa.g(d))],
+                      ["guest_access", q.g(ZLa.g(d))],
                       null
                     )) : N(null)), function() {
                       try {
@@ -77161,7 +77101,7 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
   ) : N(new k(null, 2, [P, vk, mk, "No active client"], null));
 }, function(a) {
   a = jf(a);
-  var b = A(a, Js), c = A(a, MRa), d = A(a, QR), e = FI();
+  var b = A(a, Js), c = A(a, VRa), d = A(a, QR), e = FI();
   if (p(e)) {
     var f = q.g(b), l = (function() {
       var v = hA.g(c);
@@ -77233,7 +77173,7 @@ var EUa = Ah([u9, uQa, W6, o0a, g4, WTa, MOa, k_a, A6, zNa, y8, JMa, e7], [funct
   return N(new k(null, 2, [P, vk, mk, "No active client"], null));
 }]);
 var yO = Dj.g(null);
-var FUa = new k(null, 1, [$P, new H(null, 3, 5, J, [new k(null, 4, [Sn, xt, Hp, Vl, nt, jPa, IOa, C1a], null), new k(null, 5, [Sn, rQ, Hp, Vl, nK, 60, nt, EQa, IOa, VPa], null), new k(null, 5, [Sn, vQ, Hp, k9, nK, 500, nt, lOa, IOa, g4a], null)], null)], null);
+var FUa = new k(null, 1, [$P, new H(null, 3, 5, J, [new k(null, 4, [Sn, xt, Hp, Vl, nt, wPa, WOa, W1a], null), new k(null, 5, [Sn, rQ, Hp, Vl, nK, 60, nt, KQa, WOa, kQa], null), new k(null, 5, [Sn, vQ, Hp, k9, nK, 500, nt, uOa, WOa, a4a], null)], null)], null);
 var dHa = new H(null, 9, 5, J, "gay.fomx.biography m.biography m.bio org.matrix.msc4440.biography org.matrix.msc4440.bio moe.sable.app.bio chat.commet.profile_bio biography bio".split(" "), null);
 var eHa = new H(
   null,
@@ -77428,7 +77368,7 @@ var C$ = function C$2(a) {
     return new H(null, 2, 5, J, ["string" === typeof d ? ni.g(d) : d, C$2.g ? C$2.g(c) : C$2.call(null, c)], null);
   }), a) : Ld(a) ? Zf(C$2, a) : a;
 };
-var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, RPa, eVa, nRa, Y2a, jXa, DRa, x4a, SRa, eSa, x0a, D4a, WWa, sSa, aSa], [
+var tLa = Ah([E2a, rVa, LYa, aVa, OUa, bWa, xSa, YPa, F_a, RYa, SRa, n4a, TZa, gQa, pVa, GRa, k3a, JXa, MRa, u4a, $Ra, nSa, P0a, A4a, jXa, FSa, jSa], [
   function(a) {
     a = jf(a);
     var b = A(a, gA);
@@ -77453,7 +77393,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   },
   function(a) {
     a = jf(a);
-    var b = A(a, HQ), c = A(a, POa), d = FI();
+    var b = A(a, HQ), c = A(a, gPa), d = FI();
     if (p(d)) {
       d = jf(d);
       d = A(d, wt);
@@ -77525,7 +77465,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
       return O(N(pCa(a)), function() {
         try {
           Ki.o(CQ, Ih, P, mD);
-          var b = new k(null, 2, [P, "success", A4, t(CQ)], null);
+          var b = new k(null, 2, [P, "success", e5, t(CQ)], null);
           return N(b);
         } catch (c) {
           return bk(c);
@@ -77543,25 +77483,25 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   },
   function(a) {
     a = jf(a);
-    var b = A(a, b0a), c = FI();
+    var b = A(a, n0a), c = FI();
     if (p(c)) {
       c = jf(c);
       c = A(c, wt);
       var d = ZKa(c, a);
       a = (function() {
-        var e = new k(null, 1, [B1a, Rd(b)], null);
+        var e = new k(null, 1, [O1a, Rd(b)], null);
         return p(d) ? Ih.l(e, xP, d) : e;
       })();
       try {
         return O(N(EQ("POST", "/_matrix/client/v3/account/deactivate", a)), function(e) {
           try {
-            return N(z.h(P.g(e), it) ? new k(null, 2, [P, "success", WNa, bg(e, new H(null, 2, 5, J, [Jp, CQa], null))], null) : z.h(wQ.g(e), 401) ? (function() {
+            return N(z.h(P.g(e), it) ? new k(null, 2, [P, "success", fOa, bg(e, new H(null, 2, 5, J, [Jp, IQa], null))], null) : z.h(wQ.g(e), 401) ? (function() {
               var f = JQ(e);
               if (p((function() {
                 var l = null == d;
                 return l ? (l = jQ.g(f), p(l) ? Ha(dQ.g(f)) : l) : l;
               })())) try {
-                return O(N(EQ("POST", "/_matrix/client/v3/account/deactivate", new k(null, 2, [B1a, Rd(b), xP, new k(null, 2, [Hp, "m.login.dummy", MP, kQ.g(f)], null)], null))), function(l) {
+                return O(N(EQ("POST", "/_matrix/client/v3/account/deactivate", new k(null, 2, [O1a, Rd(b), xP, new k(null, 2, [Hp, "m.login.dummy", MP, kQ.g(f)], null)], null))), function(l) {
                   try {
                     if (z.h(P.g(l), it)) var n = new k(null, 1, [P, "success"], null);
                     else {
@@ -77620,7 +77560,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   function(a) {
     a = jf(a);
     var b = A(a, w9);
-    a = A(a, mXa);
+    a = A(a, OXa);
     var c = (function() {
       var e = null == b ? null : q.g(b);
       e = null == e ? null : pj(e);
@@ -77629,9 +77569,9 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
     if (Ha(p(c) ? la(c, "@") : c)) return N(new k(null, 2, [P, "error", mk, "Enter a valid email address."], null));
     var d = rLa();
     try {
-      return O(N(EQ("POST", "/_matrix/client/v3/account/3pid/email/requestToken", new k(null, 3, [uQ, d, w9, c, o3a, p(a) ? a : 1], null))), function(e) {
+      return O(N(EQ("POST", "/_matrix/client/v3/account/3pid/email/requestToken", new k(null, 3, [uQ, d, w9, c, x3a, p(a) ? a : 1], null))), function(e) {
         try {
-          if (z.h(P.g(e), it)) var f = new k(null, 4, [P, "success", HQ, bg(e, new H(null, 2, 5, J, [Jp, HQ], null)), POa, d, nSa, bg(e, new H(null, 2, 5, J, [Jp, jYa], null))], null);
+          if (z.h(P.g(e), it)) var f = new k(null, 4, [P, "success", HQ, bg(e, new H(null, 2, 5, J, [Jp, HQ], null)), gPa, d, ySa, bg(e, new H(null, 2, 5, J, [Jp, zYa], null))], null);
           else {
             var l = P, n = mk.g(e);
             f = new k(null, 2, [l, "error", mk, p(n) ? n : "Could not send verification email."], null);
@@ -77738,7 +77678,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   },
   function(a) {
     a = jf(a);
-    var b = A(a, TFa), c = A(a, UFa);
+    var b = A(a, $Fa), c = A(a, aGa);
     a = FI();
     if (p(a)) {
       a = jf(a);
@@ -77779,7 +77719,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
       return O(N(p(a) ? Ek(oCa(a), wf(null)) : N(null)), function() {
         try {
           Gf(CQ, new k(null, 6, [P, Rx, XE, Yf, $E, Yf, nA, null, az, null, vk, null], null));
-          var b = new k(null, 2, [P, "success", A4, t(CQ)], null);
+          var b = new k(null, 2, [P, "success", e5, t(CQ)], null);
           return N(b);
         } catch (c) {
           return bk(c);
@@ -77791,7 +77731,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   },
   function(a) {
     var b = jf(a);
-    a = A(b, oQa);
+    a = A(b, vQa);
     b = A(b, tJ);
     if (qj(q.g(a))) return N(new k(null, 2, [P, "error", mk, "No key file content provided."], null));
     if (qj(q.g(b))) return N(new k(null, 2, [
@@ -77821,7 +77761,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
                             q.g(gl(q.g(f)))
                           ].join(""), new k(null, 1, [WI, l], null))), function(r) {
                             try {
-                              if (z.h(P.g(r), it)) var u = new k(null, 3, [P, "success", yTa, n, mk, ["Imported ", q.g(n), " encrypted room key sessions into backup version ", q.g(f), "."].join("")], null);
+                              if (z.h(P.g(r), it)) var u = new k(null, 3, [P, "success", aUa, n, mk, ["Imported ", q.g(n), " encrypted room key sessions into backup version ", q.g(f), "."].join("")], null);
                               else {
                                 var v = P, x = mk.g(r);
                                 u = new k(null, 2, [v, "error", mk, p(x) ? x : "Failed to upload imported keys."], null);
@@ -77842,7 +77782,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
                 } catch (e) {
                   return bk(e);
                 }
-              })() : Id(d) ? new k(null, 3, [P, "success", yTa, id(d), mk, ["Verified and decrypted ", q.g(id(d)), " Megolm sessions. Note: raw local Megolm store injection requires matrix-sdk-ffi import support; use Recovery Key to sync all backed-up sessions."].join("")], null) : new k(null, 2, [P, "error", mk, "Decrypted file is not a recognized Matrix Megolm key export."], null));
+              })() : Id(d) ? new k(null, 3, [P, "success", aUa, id(d), mk, ["Verified and decrypted ", q.g(id(d)), " Megolm sessions. Note: raw local Megolm store injection requires matrix-sdk-ffi import support; use Recovery Key to sync all backed-up sessions."].join("")], null) : new k(null, 2, [P, "error", mk, "Decrypted file is not a recognized Matrix Megolm key export."], null));
             } catch (e) {
               return bk(e);
             }
@@ -77862,7 +77802,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
           return N(z.h(
             P.g(a),
             it
-          ) ? new k(null, 3, [P, "success", pVa, vg(cg(a, new H(null, 2, 5, J, [Jp, pVa], null), Yf)), VK, bg(a, new H(null, 2, 5, J, [MP, ML], null))], null) : new k(null, 2, [P, "error", mk, mk.g(a)], null));
+          ) ? new k(null, 3, [P, "success", zVa, vg(cg(a, new H(null, 2, 5, J, [Jp, zVa], null), Yf)), VK, bg(a, new H(null, 2, 5, J, [MP, ML], null))], null) : new k(null, 2, [P, "error", mk, mk.g(a)], null));
         } catch (b) {
           return bk(b);
         }
@@ -77974,8 +77914,8 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   },
   function(a) {
     a = jf(a);
-    var b = A(a, V3a), c = A(a, k0a);
-    a = A(a, mXa);
+    var b = A(a, K3a), c = A(a, F0a);
+    a = A(a, OXa);
     var d = (function() {
       var l = null == b ? null : q.g(b);
       l = null == l ? null : pj(l);
@@ -77989,12 +77929,12 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
     if (Ha(p(d) ? e : d)) return N(new k(null, 2, [P, "error", mk, "Enter a 2-letter country code (e.g. US) and phone number."], null));
     var f = rLa();
     try {
-      return O(N(EQ("POST", "/_matrix/client/v3/account/3pid/msisdn/requestToken", new k(null, 4, [uQ, f, V3a, d, w4a, e, o3a, p(a) ? a : 1], null))), function(l) {
+      return O(N(EQ("POST", "/_matrix/client/v3/account/3pid/msisdn/requestToken", new k(null, 4, [uQ, f, K3a, d, t4a, e, x3a, p(a) ? a : 1], null))), function(l) {
         try {
           if (z.h(P.g(l), it)) var n = new k(
             null,
             4,
-            [P, "success", HQ, bg(l, new H(null, 2, 5, J, [Jp, HQ], null)), POa, f, nSa, bg(l, new H(null, 2, 5, J, [Jp, jYa], null))],
+            [P, "success", HQ, bg(l, new H(null, 2, 5, J, [Jp, HQ], null)), gPa, f, ySa, bg(l, new H(null, 2, 5, J, [Jp, zYa], null))],
             null
           );
           else {
@@ -78036,14 +77976,14 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
                       2,
                       5,
                       J,
-                      [Jp, hOa],
+                      [Jp, lOa],
                       null
                     )), "exported", (/* @__PURE__ */ new Date()).toISOString(), "rooms", f], null);
                     f = dl(f, false);
                     try {
                       return O(N(gLa(f, b)), function(n) {
                         try {
-                          return N(new k(null, 4, [P, "success", oQa, n, aWa, l, d9, d], null));
+                          return N(new k(null, 4, [P, "success", vQa, n, lWa, l, d9, d], null));
                         } catch (r) {
                           return bk(r);
                         }
@@ -78084,7 +78024,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
             return O(N(FQ("GET", ["/_matrix/client/v3/user/", q.g(gl(b)), "/account_data/", q.g(gl("moi.paradise.settings"))].join(""), null)), function(e) {
               try {
                 var f = z.h(P.g(e), it) ? Jp.g(e) : null, l = Rd(Jd(f) && Jd(A(f, "encrypted")));
-                var n = new k(null, 6, [P, "success", mYa, Rd(d), WRa, d, tQa, Jd(f), C8, l, Wu, Jd(f) ? A(f, "updated_at") : null], null);
+                var n = new k(null, 6, [P, "success", DYa, Rd(d), eSa, d, CQa, Jd(f), C8, l, Wu, Jd(f) ? A(f, "updated_at") : null], null);
                 return N(n);
               } catch (r) {
                 return bk(r);
@@ -78115,7 +78055,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
             try {
               return O(N(EQ("GET", ["/_matrix/client/v3/user/", q.g(gl(c)), "/account_data/m.secret_storage.default_key"].join(""), null)), function(n) {
                 try {
-                  return O(N(FQ("POST", "/_matrix/client/v3/keys/query", new k(null, 1, [J3a, gf([c, Yf])], null))), function(r) {
+                  return O(N(FQ("POST", "/_matrix/client/v3/keys/query", new k(null, 1, [I3a, gf([c, Yf])], null))), function(r) {
                     try {
                       return O(N(Ek(
                         gCa(f),
@@ -78127,7 +78067,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
                               return O(N(Ek(iCa(f), wf(false))), function(x) {
                                 try {
                                   var D = Jp.g(r);
-                                  var F = Ah([Q_a, rWa, rTa, gA, RQ, VK, r4a, KNa, wt, IQa, n0a, P, MNa, yXa, H0a, WRa, o4a], [Rd(bg(D, new H(null, 2, 5, J, ["master_keys", c], null))), z.h(P.g(l), it), Rd(bg(D, new H(null, 2, 5, J, ["user_signing_keys", c], null))), d, Sh(jLa(b)), e, Rd(bg(D, new H(null, 2, 5, J, ["self_signing_keys", c], null))), u, c, bg(l, new H(null, 2, 5, J, [Jp, d9], null)), Rd(x), "success", Sh(kLa(b)), bg(l, new H(
+                                  var F = Ah([a0a, CWa, MTa, gA, RQ, VK, o4a, QNa, wt, PQa, H0a, P, TNa, VXa, U0a, eSa, k4a], [Rd(bg(D, new H(null, 2, 5, J, ["master_keys", c], null))), z.h(P.g(l), it), Rd(bg(D, new H(null, 2, 5, J, ["user_signing_keys", c], null))), d, Sh(jLa(b)), e, Rd(bg(D, new H(null, 2, 5, J, ["self_signing_keys", c], null))), u, c, bg(l, new H(null, 2, 5, J, [Jp, d9], null)), Rd(x), "success", Sh(kLa(b)), bg(l, new H(
                                     null,
                                     2,
                                     5,
@@ -78170,9 +78110,9 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
     return N(new k(null, 2, [P, "error", mk, "No active Matrix session."], null));
   },
   function(a) {
-    var b = jf(a), c = A(b, iWa);
-    a = A(b, U0a);
-    var d = A(b, sQa);
+    var b = jf(a), c = A(b, tWa);
+    a = A(b, l1a);
+    var d = A(b, yQa);
     b = A(b, kQ);
     var e = FI();
     if (p(e)) {
@@ -78184,9 +78124,9 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
         [P, "error", mk, "New password is required."],
         null
       ));
-      var l = new k(null, 2, [y4a, a, v1a, Rd(d)], null);
+      var l = new k(null, 2, [v4a, a, K1a, Rd(d)], null);
       try {
-        return O(N(qj(q.g(b)) ? EQ("POST", "/_matrix/client/v3/account/password", l) : N(new k(null, 3, [P, vk, wQ, 401, Jp, new k(null, 2, [MP, b, nMa, new H(null, 1, 5, J, [new k(null, 1, [sMa, new H(null, 1, 5, J, ["m.login.password"], null)], null)], null)], null)], null))), function(n) {
+        return O(N(qj(q.g(b)) ? EQ("POST", "/_matrix/client/v3/account/password", l) : N(new k(null, 3, [P, vk, wQ, 401, Jp, new k(null, 2, [MP, b, DMa, new H(null, 1, 5, J, [new k(null, 1, [GMa, new H(null, 1, 5, J, ["m.login.password"], null)], null)], null)], null)], null))), function(n) {
           try {
             return N(z.h(P.g(n), it) ? new k(null, 1, [P, "success"], null) : z.h(wQ.g(n), 401) ? (function() {
               var r = JQ(n);
@@ -78237,7 +78177,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
     if (p(a)) try {
       return O(N(nCa(a)), function() {
         try {
-          return N(new k(null, 2, [P, "success", A4, t(CQ)], null));
+          return N(new k(null, 2, [P, "success", e5, t(CQ)], null));
         } catch (b) {
           return bk(b);
         }
@@ -78253,16 +78193,16 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
         try {
           return O(N(EQ("GET", "/_matrix/client/v1/auth_metadata", null)), function(b) {
             try {
-              var c = bg(a, new H(null, 4, 5, J, [Jp, FH, fOa, pE], null)), d = bg(b, new H(
+              var c = bg(a, new H(null, 4, 5, J, [Jp, FH, jOa, pE], null)), d = bg(b, new H(
                 null,
                 2,
                 5,
                 J,
-                [Jp, R_a],
+                [Jp, b0a],
                 null
               ));
-              var e = p(d) ? d : bg(b, new H(null, 2, 5, J, [Jp, INa], null));
-              return N(new k(null, 3, [P, "success", rVa, null == c ? null == e : Rd(c), w3a, e], null));
+              var e = p(d) ? d : bg(b, new H(null, 2, 5, J, [Jp, MNa], null));
+              return N(new k(null, 3, [P, "success", IVa, null == c ? null == e : Rd(c), C3a, e], null));
             } catch (f) {
               return bk(f);
             }
@@ -78280,7 +78220,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
     if (p(a)) try {
       return O(N(tCa(a)), function() {
         try {
-          return N(new k(null, 2, [P, "success", A4, t(CQ)], null));
+          return N(new k(null, 2, [P, "success", e5, t(CQ)], null));
         } catch (b) {
           return bk(b);
         }
@@ -78298,7 +78238,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
       try {
         return O(N(EQ("GET", "/_matrix/client/v3/devices", null)), function(f) {
           try {
-            return O(N(FQ("POST", "/_matrix/client/v3/keys/query", new k(null, 1, [J3a, gf([c, Yf])], null))), function(l) {
+            return O(N(FQ("POST", "/_matrix/client/v3/keys/query", new k(null, 1, [I3a, gf([c, Yf])], null))), function(l) {
               try {
                 return N(z.h(P.g(f), it) ? (function() {
                   var n = Jp.g(l), r = (function() {
@@ -78309,14 +78249,14 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
                     return p(D) ? D : hf;
                   })(), v = Ph(Eh(u)), x = jLa(b);
                   u = vg(be(function(D) {
-                    D = DOa.g(D);
+                    D = POa.g(D);
                     return qe(p(D) ? D : 0);
                   }, wp, Zf(function(D) {
-                    var F = iTa.g(D), G = A(r, F), I = Jd(A(G, "keys")) ? bg(G, new H(null, 2, 5, J, ["keys", ["ed25519:", q.g(F)].join("")], null)) : null;
-                    F = z.h(F, d) && z.h(x, IF) ? IF : p(lLa(c, v, G)) ? IF : Jd(G) ? LF : lXa;
-                    return Ih.A(D, RQ, Sh(F), od([kYa, I]));
-                  }, cg(f, new H(null, 2, 5, J, [Jp, gQa], null), Yf))));
-                  return new k(null, 6, [P, "success", gQa, u, gA, d, wt, c, VK, e, RQ, Sh(x)], null);
+                    var F = yTa.g(D), G = A(r, F), I = Jd(A(G, "keys")) ? bg(G, new H(null, 2, 5, J, ["keys", ["ed25519:", q.g(F)].join("")], null)) : null;
+                    F = z.h(F, d) && z.h(x, IF) ? IF : p(lLa(c, v, G)) ? IF : Jd(G) ? LF : MXa;
+                    return Ih.A(D, RQ, Sh(F), od([AYa, I]));
+                  }, cg(f, new H(null, 2, 5, J, [Jp, pQa], null), Yf))));
+                  return new k(null, 6, [P, "success", pQa, u, gA, d, wt, c, VK, e, RQ, Sh(x)], null);
                 })() : new k(null, 2, [P, "error", mk, mk.g(f)], null));
               } catch (n) {
                 return bk(n);
@@ -78345,12 +78285,12 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
         return O(N(qLa(a)), function(b) {
           try {
             return N((function() {
-              Gf(CQ, new k(null, 6, [P, W_a, XE, Yf, $E, Yf, nA, null, az, null, vk, null], null));
+              Gf(CQ, new k(null, 6, [P, g0a, XE, Yf, $E, Yf, nA, null, az, null, vk, null], null));
               try {
                 return O(N(qCa(b)), function() {
                   try {
-                    Ki.o(CQ, Ih, P, B0a);
-                    var c = new k(null, 2, [P, "success", A4, t(CQ)], null);
+                    Ki.o(CQ, Ih, P, S0a);
+                    var c = new k(null, 2, [P, "success", e5, t(CQ)], null);
                     return N(c);
                   } catch (d) {
                     return bk(d);
@@ -78377,14 +78317,14 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   function(a) {
     a = jf(a);
     var b = A(a, QA), c = A(a, Jp);
-    a = A(a, sTa);
+    a = A(a, XTa);
     var d = FI();
     if (p(d)) {
       d = jf(d);
       d = A(d, wt);
       var e = ["/_matrix/client/v3/user/", q.g(gl(d)), "/account_data/", q.g(gl("moi.paradise.settings"))].join("");
       if ("string" !== typeof b || qj(b)) if (p(a)) try {
-        return O(N(EQ("PUT", e, Ih.l(p(c) ? c : hf, A4a, xl()))), function(f) {
+        return O(N(EQ("PUT", e, Ih.l(p(c) ? c : hf, x4a, xl()))), function(f) {
           try {
             if (z.h(P.g(f), it)) var l = new k(null, 2, [P, "success", C8, false], null);
             else {
@@ -78424,7 +78364,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
                               try {
                                 return O(N(FQ("PUT", e, v)), function(x) {
                                   try {
-                                    if (z.h(P.g(x), it)) var D = new k(null, 3, [P, "success", C8, true, WRa, l], null);
+                                    if (z.h(P.g(x), it)) var D = new k(null, 3, [P, "success", C8, true, eSa, l], null);
                                     else {
                                       var F = P, G = mk.g(x);
                                       D = new k(null, 2, [F, "error", mk, p(G) ? G : "Failed to upload encrypted settings."], null);
@@ -78470,11 +78410,11 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   },
   function(a) {
     var b = jf(a);
-    a = A(b, I1a);
-    b = A(b, s3a);
+    a = A(b, B2a);
+    b = A(b, A3a);
     if (qj(q.g(a)) || qj(q.g(b))) return N(new k(null, 2, [P, "error", mk, "Missing medium or address."], null));
     try {
-      return O(N(EQ("POST", "/_matrix/client/v3/account/3pid/delete", new k(null, 2, [I1a, q.g(a), s3a, q.g(b)], null))), function(c) {
+      return O(N(EQ("POST", "/_matrix/client/v3/account/3pid/delete", new k(null, 2, [B2a, q.g(a), A3a, q.g(b)], null))), function(c) {
         try {
           if (z.h(P.g(c), it)) var d = new k(null, 1, [P, "success"], null);
           else {
@@ -78492,7 +78432,7 @@ var tLa = Ah([O1a, gVa, rYa, OUa, aUa, PVa, kSa, PPa, o_a, xYa, JRa, q4a, DZa, R
   },
   function() {
     var a = FI();
-    return p(a) ? (a = jf(a), a = A(a, oE), N(new k(null, 3, [P, "success", A4, t(CQ), RQ, Sh(jLa(a))], null))) : N(new k(null, 2, [P, "error", mk, "No active Matrix session."], null));
+    return p(a) ? (a = jf(a), a = A(a, oE), N(new k(null, 3, [P, "success", e5, t(CQ), RQ, Sh(jLa(a))], null))) : N(new k(null, 2, [P, "error", mk, "No active Matrix session."], null));
   }
 ]);
 var GUa = new k(null, 7, [
@@ -78503,7 +78443,7 @@ var GUa = new k(null, 7, [
         return O(N(iN.A(od([eu]))), function(a) {
           try {
             return N((function() {
-              return new k(null, 2, [P, it, G3a, vg(Df(function(b) {
+              return new k(null, 2, [P, it, F3a, vg(Df(function(b) {
                 var c = ud(b, 0, null);
                 b = ud(b, 1, null);
                 b = mHa(b);
@@ -78538,27 +78478,27 @@ var GUa = new k(null, 7, [
   UTa,
   function(a) {
     var b = jf(a);
-    a = A(b, JWa);
-    var c = A(b, $Qa), d = A(b, w1a), e = A(b, zF), f = A(b, WOa), l = A(b, JH), n = A(b, xP), r = A(b, D2), u = A(b, QPa), v = A(b, xF);
+    a = A(b, VWa);
+    var c = A(b, nRa), d = A(b, L1a), e = A(b, zF), f = A(b, iPa), l = A(b, JH), n = A(b, xP), r = A(b, L2), u = A(b, dQa), v = A(b, xF);
     b = FI();
-    return p(b) ? (a = p(p(u) ? z.h(d, "ios") : u) ? new k(null, 8, [vq, "http", NL, e, xF, v, o1a, f, dQa, "iOS Device", D2, r, DE, false, Jp, new k(null, 3, [Ql, l, fz, "event_id_only", kPa, new k(null, 1, [PLa, new k(null, 4, [KWa, new k(null, 1, [NRa, "New Message"], null), uVa, "default", ITa, 1, D_a, 1], null)], null)], null)], null) : p(p(u) ? z.h(d, "android") : u) ? new k(null, 8, [
+    return p(b) ? (a = p(p(u) ? z.h(d, "ios") : u) ? new k(null, 8, [vq, "http", NL, e, xF, v, w1a, f, oQa, "iOS Device", L2, r, DE, false, Jp, new k(null, 3, [Ql, l, fz, "event_id_only", zPa, new k(null, 1, [PLa, new k(null, 4, [WWa, new k(null, 1, [WRa, "New Message"], null), uVa, "default", ITa, 1, R_a, 1], null)], null)], null)], null) : p(p(u) ? z.h(d, "android") : u) ? new k(null, 8, [
       vq,
       "http",
       NL,
       e,
       xF,
       v,
-      o1a,
+      w1a,
       f,
-      dQa,
+      oQa,
       "Android Device",
-      D2,
+      L2,
       r,
       DE,
       false,
       Jp,
       new k(null, 2, [Ql, l, fz, "event_id_only"], null)
-    ], null) : new k(null, 8, [vq, "http", NL, e, xF, a, o1a, f, dQa, "Web Browser", D2, r, DE, false, Jp, new k(null, 5, [Ql, l, LPa, true, $Qa, c, JWa, a, xP, n], null)], null), Ek(O(GI(b, "/_matrix/client/v3/pushers/set", new k(null, 2, [Ol, "POST", El, a], null)), function() {
+    ], null) : new k(null, 8, [vq, "http", NL, e, xF, a, w1a, f, oQa, "Web Browser", L2, r, DE, false, Jp, new k(null, 5, [Ql, l, QPa, true, nRa, c, VWa, a, xP, n], null)], null), Ek(O(GI(b, "/_matrix/client/v3/pushers/set", new k(null, 2, [Ol, "POST", El, a], null)), function() {
       return new k(null, 1, [P, "success"], null);
     }), function(x) {
       return new k(null, 2, [P, "error", mk, Hl(x)], null);
@@ -78584,7 +78524,7 @@ var GUa = new k(null, 7, [
         return O(N(HI(a, "/_matrix/client/v3/pushers")), function(b) {
           try {
             return O(N(vg((function() {
-              var c = PXa.g(b);
+              var c = dYa.g(b);
               return p(c) ? c : Yf;
             })())), function(c) {
               try {
@@ -78856,41 +78796,41 @@ var YO = Dj.g(null);
 var VO = Dj.g(null);
 var ZO = Dj.g(false);
 var SHa = Dj.g(false);
-var IUa = new k(null, 1, [EZa, new k(null, 8, [X2a, new k(null, 5, [kl, new k(null, 4, [mK, "Search room...", vRa, "Search all rooms...", s_a, "This Room", X0a, "All Rooms"], null), wO, new k(null, 1, [t4a, "Start a thread from any message in this room to keep side conversations organized."], null), Vz, new k(null, 1, [Z1a, "Bridging room context..."], null), yN, new k(null, 1, [LNa, "Select a room to start chatting."], null), Ov, new k(null, 1, [bSa, "Room Chat"], null)], null), c4a, new k(
+var IUa = new k(null, 1, [UZa, new k(null, 8, [j3a, new k(null, 5, [kl, new k(null, 4, [mK, "Search room...", JRa, "Search all rooms...", I_a, "This Room", p1a, "All Rooms"], null), wO, new k(null, 1, [q4a, "Start a thread from any message in this room to keep side conversations organized."], null), Vz, new k(null, 1, [O2a, "Bridging room context..."], null), yN, new k(null, 1, [RNa, "Select a room to start chatting."], null), Ov, new k(null, 1, [kSa, "Room Chat"], null)], null), Y3a, new k(
   null,
   2,
-  [iu, new k(null, 7, [JNa, "Create Room", SZa, "Room Name", s0a, "Room Type", YZa, "Voice Chat", NPa, "Directory Visibility", O2a, "History Visibility", yVa, "Enable End-to-End Encryption"], null), dF, new k(null, 6, [JNa, "Create Space", SZa, "Space Name", lPa, "Topic", NPa, "Directory Visibility", O2a, "History Visibility", yVa, "Enable End-to-End Encryption"], null)],
+  [iu, new k(null, 7, [NNa, "Create Room", ZZa, "Room Name", J0a, "Room Type", j_a, "Voice Chat", RPa, "Directory Visibility", Z2a, "History Visibility", RVa, "Enable End-to-End Encryption"], null), dF, new k(null, 6, [NNa, "Create Space", ZZa, "Space Name", BPa, "Topic", RPa, "Directory Visibility", Z2a, "History Visibility", RVa, "Enable End-to-End Encryption"], null)],
   null
-), z4a, new k(null, 1, [gN, new k(null, 1, [mOa, "No emotes found for this space."], null)], null), AWa, new k(null, 6, [
-  qOa,
+), w4a, new k(null, 1, [gN, new k(null, 1, [zOa, "No emotes found for this space."], null)], null), AWa, new k(null, 6, [
+  COa,
   "No spaces or rooms found.",
-  U3a,
+  J3a,
   "Add room or space by ID / Alias",
   dF,
   "Space",
   iu,
   "Room",
-  dXa,
+  sXa,
   "Search or enter Matrix ID...",
-  FOa,
+  UOa,
   "Search for a Space or Room..."
-], null), T0a, new k(null, 3, [ZTa, Ah([I_a, OQa, iUa, l_a, mR, FWa, oZa, YLa, tVa, kTa, jOa, pOa], "Delete Room;Duplicate Room;Leave Space;Add Room to Space;Create Room;Delete Space;Join Space;Leave Room;Join Room;Knock Room;Create Space;Invite to Room".split(";")), HQa, new k(null, 2, [IVa, "Room Settings", C2a, new k(null, 1, [wWa, "No rooms here..."], null)], null), bJ, new k(
+], null), d1a, new k(null, 3, [ZTa, Ah([W_a, SQa, YUa, D_a, mR, OWa, DZa, YLa, tVa, kTa, pOa, AOa], "Delete Room;Duplicate Room;Leave Space;Add Room to Space;Create Room;Delete Space;Join Space;Leave Room;Join Room;Knock Room;Create Space;Invite to Room".split(";")), OQa, new k(null, 2, [aWa, "Room Settings", V2a, new k(null, 1, [JWa, "No rooms here..."], null)], null), bJ, new k(
   null,
   1,
-  [xQa, Ah([E4a, hYa, nQa, AF, S0a, XRa, XSa, k4a, K2a], "No spaces available.;Edit Space Group;Edit Space Group...;Create Group;Create New Space Group...;Included Spaces;Create Space Group;Group Name;Ungroup Spaces".split(";"))],
+  [GQa, Ah([B4a, yYa, tQa, AF, b1a, gSa, sTa, g4a, Y2a], "No spaces available.;Edit Space Group;Edit Space Group...;Create Group;Create New Space Group...;Included Spaces;Create Space Group;Group Name;Ungroup Spaces".split(";"))],
   null
-)], null), K1a, new k(null, 2, [mK, "Jump to a room...", wXa, "No rooms found."], null), XTa, new k(null, 3, [G3a, new k(null, 1, [zy, "Switch between your active Matrix sessions or add a new one."], null), v4a, new k(null, 1, [g_a, "%1 messages indexed \u2022 %2/%3 rooms scanned"], null), gN, new k(null, 2, [pTa, "Space", bVa, "Join or create a space to manage custom space emojis."], null)], null), IVa, Ah([p4a, d4a, vN, eu, UOa, PQa, TNa, d3a, B4a], [
+)], null), C2a, new k(null, 2, [mK, "Jump to a room...", wXa, "No rooms found."], null), iUa, new k(null, 3, [F3a, new k(null, 1, [zy, "Switch between your active Matrix sessions or add a new one."], null), s4a, new k(null, 1, [q_a, "%1 messages indexed \u2022 %2/%3 rooms scanned"], null), gN, new k(null, 2, [ETa, "Space", kVa, "Join or create a space to manage custom space emojis."], null)], null), aWa, Ah([m4a, $3a, vN, eu, hPa, UQa, XNa, o3a, y4a], [
   "Configure this space's name, topic, and icon.",
   "Configure this room's name, topic, and avatar.",
-  new k(null, 4, [g0a, "Define named role badges and numeric power levels for this room or space.", HRa, "Numeric Power Level", ARa, "Capabilities at This Power Level", gPa, "Edit Thresholds \u2192"], null),
-  Ah([BZa, PSa, Jz, D2a, O2a, EP, cOa, X3a, LSa, mVa, ZUa, W3a, OOa, $3a, jSa, q_a, V2a, c3a, W0a, GP, COa, WZa, c_a, OXa, iOa, q1a, H3a, m3a, h0a, YUa, tRa, Y3a, QNa, JP, $Ra, dUa, kWa, cRa, JZa, VWa, P0a, OP, LQa, LRa], "Minimum power level required to link or unlink rooms in a Space.;Minimum power level required to send timeline messages.;Modify Other Room State;Anyone can find and join.;Message History Visibility;Manage Custom Emojis;World Readable;Since Invited;Anyone can preview history without joining.;Anyone can request an invite.;Member (0);Messages visible only after a user joins.;Minimum power level required to remove users from the room.;Minimum power level required to edit room or space emoji packs.;Public;Admin (100);Mention @room;Co-Admin (75);Delete Others' Messages;Manage Roles & Power Levels;Members of the parent Space can join without an invite.;Since Joined;Members (Shared);Space Members;Minimum power level required to notify the entire room.;Minimum power level required to alter role tags and power levels.;Default power level required to send state events.;Send Messages;Ban Members;Messages visible from the moment a user is invited.;Only invited users can join.;Minimum power level required to invite new users.;Invite Only;Edit Name, Topic, & Avatar;Ask to Join (Knock);VIP (25);Mod (50);Invite Users;Messages visible to members from when they were sent.;Kick Members;Minimum power level required to ban users from the room.;Manage Space Rooms;Minimum power level required to modify room identity state.;Minimum power level required to redact messages sent by others.".split(";")),
+  new k(null, 4, [x0a, "Define named role badges and numeric power levels for this room or space.", ORa, "Numeric Power Level", LRa, "Capabilities at This Power Level", kPa, "Edit Thresholds \u2192"], null),
+  Ah([OZa, iTa, Jz, W2a, Z2a, EP, iOa, N3a, XSa, yVa, fVa, L3a, $Oa, V3a, uSa, H_a, d3a, n3a, o1a, GP, OOa, i_a, o_a, bYa, mOa, C1a, G3a, v3a, B0a, eVa, HRa, U3a, VNa, JP, hSa, TUa, vWa, tRa, WZa, iXa, Y0a, OP, RQa, URa], "Minimum power level required to link or unlink rooms in a Space.;Minimum power level required to send timeline messages.;Modify Other Room State;Anyone can find and join.;Message History Visibility;Manage Custom Emojis;World Readable;Since Invited;Anyone can preview history without joining.;Anyone can request an invite.;Member (0);Messages visible only after a user joins.;Minimum power level required to remove users from the room.;Minimum power level required to edit room or space emoji packs.;Public;Admin (100);Mention @room;Co-Admin (75);Delete Others' Messages;Manage Roles & Power Levels;Members of the parent Space can join without an invite.;Since Joined;Members (Shared);Space Members;Minimum power level required to notify the entire room.;Minimum power level required to alter role tags and power levels.;Default power level required to send state events.;Send Messages;Ban Members;Messages visible from the moment a user is invited.;Only invited users can join.;Minimum power level required to invite new users.;Invite Only;Edit Name, Topic, & Avatar;Ask to Join (Knock);VIP (25);Mod (50);Invite Users;Messages visible to members from when they were sent.;Kick Members;Minimum power level required to ban users from the room.;Manage Space Rooms;Minimum power level required to modify room identity state.;Minimum power level required to redact messages sent by others.".split(";")),
   "Room Settings",
   "Space Settings",
   "Define named power-level role badges for this room or space.",
   "Configure join rules, history visibility, and power-level thresholds.",
-  new k(null, 5, [g0a, "Configure who can join, history visibility, and power-level thresholds.", gXa, "Access & Visibility", zVa, "Who Can Join", wPa, "Action Power-Level Thresholds", n3a, "PL %1"], null)
+  new k(null, 5, [x0a, "Configure who can join, history visibility, and power-level thresholds.", yXa, "Access & Visibility", TVa, "Who Can Join", DPa, "Action Power-Level Thresholds", w3a, "PL %1"], null)
 ])], null)], null);
-var JUa = new k(null, 4, [hu, iu, gNa, true, OWa, false, $P, new H(null, 1, 5, J, [new k(null, 3, [Sn, qQ, Hp, Vl, nK, 255], null)], null)], null);
+var JUa = new k(null, 4, [hu, iu, rNa, true, dXa, false, $P, new H(null, 1, 5, J, [new k(null, 3, [Sn, qQ, Hp, Vl, nK, 255], null)], null)], null);
 var X$ = function X$2(a) {
   for (var c = [], d = arguments.length, e = 0; ; ) if (e < d) c.push(arguments[e]), e += 1;
   else break;
@@ -78991,7 +78931,7 @@ X$.K = 0;
 X$.O = function(a) {
   return this.A(w(a));
 };
-var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF, SWa, eWa, SXa, SYa, GNa, ZVa], [function(a) {
+var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF, SWa, eWa, SXa, BZa, GNa, ZVa], [function(a) {
   var b = jf(a);
   a = A(b, oQ);
   var c = A(b, Js), d = A(b, wt);
@@ -79004,7 +78944,7 @@ var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF
       l = null == l ? null : pj(l);
       return null == l ? null : kf(l);
     })();
-    return p(p(f) ? E(f, e) : f) ? N(new k(null, 2, [P, vk, mk, "Matrix only allows changing your own display name in a room."], null)) : O(RHa(new k(null, 3, [oQ, p(a) ? a : c, qQ, b, iNa, true], null)), function(l) {
+    return p(p(f) ? E(f, e) : f) ? N(new k(null, 2, [P, vk, mk, "Matrix only allows changing your own display name in a room."], null)) : O(RHa(new k(null, 3, [oQ, p(a) ? a : c, qQ, b, tNa, true], null)), function(l) {
       return z.h(P.g(l), it) ? new k(
         null,
         2,
@@ -79017,7 +78957,7 @@ var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF
 }, function(a) {
   var b = jf(a);
   a = A(b, Js);
-  var c = A(b, ZXa);
+  var c = A(b, kYa);
   return false !== wN.g(t(BJ)) ? (b = FI(), p(b) ? (c = null == c || Rd(c) ? new k(null, 2, [nR, true, XWa, 15e3], null) : new k(null, 1, [nR, false], null), a = ["/_matrix/client/v3/rooms/", q.g(gl(q.g(a))), "/typing/", q.g(gl(zq.g(b)))].join(""), O(Ek(GI(b, a, new k(null, 2, [Ol, "PUT", El, c], null)), wf(null)), wf(new k(null, 1, [P, it], null)))) : N(new k(
     null,
     2,
@@ -79058,7 +78998,7 @@ var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF
   });
 }, function(a) {
   a = jf(a);
-  var b = A(a, XNa);
+  var b = A(a, gOa);
   return Lk(new H(null, 1, 5, J, [2], null), function(c) {
     return Ek((function() {
       try {
@@ -79086,7 +79026,7 @@ var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF
                                             return Fsa(G, l);
                                           })), function(G) {
                                             try {
-                                              return Gf(UO, null), Gf(DI, G), Gf(VO, x), N(new k(null, 4, [P, it, wt, x, PI, v, dNa, new k(
+                                              return Gf(UO, null), Gf(DI, G), Gf(VO, x), N(new k(null, 4, [P, it, wt, x, PI, v, iNa, new k(
                                                 null,
                                                 5,
                                                 [XQ, D, PI, v, Yl, v, eI, x, YQ, F],
@@ -79235,10 +79175,10 @@ var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF
   });
 }, function(a) {
   a = jf(a);
-  var b = A(a, kMa), c = A(a, n4a), d = A(a, bMa), e = A(a, pNa), f = A(a, oNa), l = A(a, I0a), n = A(a, vt), r = A(a, rQ), u = A(a, J0a), v = A(a, UNa), x = A(a, vQ), D = A(a, rNa), F = A(a, F4a), G = A(a, xt), I = A(
+  var b = A(a, tMa), c = A(a, i4a), d = A(a, nMa), e = A(a, CNa), f = A(a, ANa), l = A(a, W0a), n = A(a, vt), r = A(a, rQ), u = A(a, X0a), v = A(a, ZNa), x = A(a, vQ), D = A(a, INa), F = A(a, C4a), G = A(a, xt), I = A(
     a,
-    tNa
-  ), K = A(a, cMa), ba = FI();
+    JNa
+  ), K = A(a, rMa), ba = FI();
   if (p(ba)) {
     var Y = oE.g(ba), ka = zq.g(ba), ha = gl(ka), Ca = CLa(f, e), Ea = CLa(c, F);
     return Ek(
@@ -79256,7 +79196,7 @@ var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF
                     return FB(Y, p(db) ? db : "image/png", Ea);
                   })() : null), function(db) {
                     try {
-                      return O(N(lHa(ba, new k(null, 6, [vQ, x, bMa, d, rQ, r, cMa, K, jMa, db, kMa, b], null))), function() {
+                      return O(N(lHa(ba, new k(null, 6, [vQ, x, nMa, d, rQ, r, rMa, K, sMa, db, tMa, b], null))), function() {
                         try {
                           return O(N(vB(Y, ka)), function(Mb) {
                             try {
@@ -79384,7 +79324,7 @@ var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF
                         try {
                           return O(N(gA.g(f)), function(u) {
                             try {
-                              return Gf(DI, e), Gf(UO, null), Gf(VO, l), N(new k(null, 4, [P, it, wt, l, PI, n, dNa, new k(
+                              return Gf(DI, e), Gf(UO, null), Gf(VO, l), N(new k(null, 4, [P, it, wt, l, PI, n, iNa, new k(
                                 null,
                                 5,
                                 [XQ, r, PI, n, Yl, n, eI, l, YQ, u],
@@ -79465,7 +79405,7 @@ var KUa = Ah([WUa, WVa, m0a, M0a, yNa, xI, ZMa, MZa, SOa, QXa, mRa, CMa, xOa, BF
   }) : N(new k(null, 2, [P, vk, mk, "No active Matrix client"], null));
 }, jHa, function() {
   return Ek(O(EHa(), function(a) {
-    return new k(null, 2, [P, it, O_a, Vg.l(hf, Mf.g(function(b) {
+    return new k(null, 2, [P, it, Z_a, Vg.l(hf, Mf.g(function(b) {
       var c = ud(b, 0, null);
       b = ud(b, 1, null);
       b = jf(b);
@@ -79539,11 +79479,11 @@ var LUa = (function() {
   oHa();
   return a;
 })();
-var $4a = xI.g(LUa);
+var i5a = xI.g(LUa);
 var Y$ = ["paradise", "engine", "matrix", "core", "bootstrap"];
 var Z$ = na;
 Y$[0] in Z$ || "undefined" == typeof Z$.execScript || Z$.execScript("var " + Y$[0]);
-for (; Y$.length && ($$ = Y$.shift()); ) Y$.length || void 0 === $4a ? Z$ = Z$[$$] && Z$[$$] !== Object.prototype[$$] ? Z$[$$] : Z$[$$] = {} : Z$[$$] = $4a;
+for (; Y$.length && ($$ = Y$.shift()); ) Y$.length || void 0 === i5a ? Z$ = Z$[$$] && Z$[$$] !== Object.prototype[$$] ? Z$[$$] : Z$[$$] = {} : Z$[$$] = i5a;
 var $$;
 export {
   $APP,
